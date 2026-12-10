@@ -1617,7 +1617,7 @@
   "exemple": "Wo le Lɔt, Abràm be àtàviyɔvia",
   "trad": "ils prirent Loth, le neveu d'Abram",
   "ref": "Genèse 14:11-12",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àtàvi yɔvi",
@@ -1626,7 +1626,7 @@
   "exemple": "ku àtàvi yɔvia Lɔt ɖo ŋuti",
   "trad": "et son neveu Loth avec lui",
   "ref": "Genèse 12:5",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àti",
@@ -7944,7 +7944,7 @@
   "exemple": "lè èvidjìdji be gàmè",
   "trad": "au moment d'enfanter",
   "ref": "Genèse 3:16",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "gàmènɔ̀tɔ",
@@ -9267,7 +9267,7 @@
   "exemple": "Èsìa sùgbɔ kaka",
   "trad": "l'eau augmenta tellement",
   "ref": "Genèse 7:17",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ka̰ka̰",
@@ -9330,7 +9330,7 @@
   "exemple": "so èdji kaka va djè yebe èkèwo dji",
   "trad": "depuis le haut jusqu'à ses racines",
   "ref": "Marc 11:20",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kàkla",
@@ -9996,7 +9996,7 @@
   "exemple": "Lè kuasiɖa gbè, ŋùdekɛ̰nyɛ fùtùua",
   "trad": "le dimanche, de très bon matin",
   "ref": "Marc 16:9",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kudo",
@@ -12255,7 +12255,7 @@
   "exemple": "kè be le pò nupoa",
   "trad": "où il parlait",
   "ref": "Cantique des cantiques 5:6",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "nupo pòpo",
@@ -14154,7 +14154,7 @@
   "exemple": "èkà èvè takpo",
   "trad": "cent",
   "ref": "Marc 4:8",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "tamè",
@@ -16170,7 +16170,7 @@
   "exemple": "àgbè yàkà yàkà za̰za̰",
   "trad": "une vie de désordre",
   "ref": "Marc 7:21-22",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "Yakobò-vi",
@@ -16891,5 +16891,41 @@
   "trad": "l'insultaient",
   "ref": "Marc 15:29",
   "statut": "attesté"
+ },
+ {
+  "mot": "kisì na",
+  "cat": "expression",
+  "sens": "embrasser, donner un baiser",
+  "exemple": "Àmè kè mù la kisì na a ye",
+  "trad": "celui que j'embrasserai, c'est lui",
+  "ref": "Marc 14:44",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "veveɖe",
+  "cat": "adverbe",
+  "sens": "vivement, fortement",
+  "exemple": "hɛ̰ ènyà ku Labàn veveɖe",
+  "trad": "se disputa vivement avec Laban",
+  "ref": "Genèse 31:36",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àpùtà",
+  "cat": "nom",
+  "sens": "plage, bord de mer",
+  "exemple": "àpùtà-kɔkuiwo",
+  "trad": "le sable du bord de mer",
+  "ref": "Genèse 22:17",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ètokukunɔ̀",
+  "cat": "nom",
+  "sens": "sourd",
+  "exemple": "gbɔ̰gbɔ̰ àmumui ku ètokukunɔ̀",
+  "trad": "esprit muet et sourd",
+  "ref": "Marc 9:25",
+  "statut": "confirmé"
  }
 ]

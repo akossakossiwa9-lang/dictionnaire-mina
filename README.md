@@ -13,6 +13,7 @@ Site : https://akossakossiwa9-lang.github.io/dictionnaire-mina/
 - Source : l'alignement mot à mot de la Bible Gɛ̃gbe avec la Bible en français courant (dépôt privé `Projetmina`).
 - On ne met que les sens sûrs (jamais ceux marqués « (?) »).
 - `statut` : `confirmé` = vérifié dans au moins deux passages ; `attesté` = sens sûr, vu dans un seul contexte.
+- La *Grammaire mina* d'Ako et de Barros (1969) compte comme second témoin : un sens vu dans la Bible et dans cette grammaire passe en `confirmé`. On ne reprend de la grammaire que le mot et son sens, jamais ses exemples, ses tableaux ou son texte (document à usage personnel).
 - Exemples : courts extraits (moins de 10 mots) de la Bible Gɛ̃gbe (© Bible Society of Togo, 2014), avec leur référence. Jamais de verset complet.
 - Graphie : *j* et *c* n'existent pas en mina. Là où la Bible Gɛ̃gbe écrit *j* et *c*, on écrit *dj* et *ts* (dans `mot`, `exemple` et les mots mina cités dans `sens`). Seuls les tons bas sont notés ; les syllabes sans accent sont lues provisoirement comme hautes, à valider par des locuteurs.
 - Après chaque nouveau chapitre aligné : ajouter les nouveaux mots sûrs, passer en `confirmé` ceux qui le deviennent.
