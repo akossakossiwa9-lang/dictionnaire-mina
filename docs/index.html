@@ -26,6 +26,7 @@
   .badge { font-size:.72rem; font-family:sans-serif; color:#2f6b3a; border:1px solid #b9d8bf; background:#eef7f0; border-radius:10px; padding:0 6px; vertical-align:2px; }
   .ex { color:var(--doux); font-size:.93rem; margin-top:2px; }
   .ex i { color:var(--texte); }
+  .trad { color:var(--texte); }
   footer { margin-top:34px; color:var(--doux); font-size:.85rem; }
 </style>
 </head>
@@ -39,8 +40,8 @@
     <p><b>Statut des sens.</b> Les sens viennent d'un alignement mot à mot de la Bible Gɛ̃gbe avec la Bible en français courant. Seuls les sens jugés sûrs figurent ici (les sens marqués « (?) » sont exclus). La mention <span class="badge">confirmé</span> signale un mot vérifié dans au moins deux passages. Tous restent à valider par des locuteurs.</p>
     <p><b>Orthographe.</b> Le <i>j</i> et le <i>c</i> n'existent pas en mina : là où la Bible Gɛ̃gbe écrit <i>j</i> et <i>c</i>, le dictionnaire écrit <i>dj</i> et <i>ts</i>, dans les mots comme dans les exemples. Ordre alphabétique : a, b, d, ɖ, dj, e, ɛ, f, g, gb, ɣ, h, x, i, k, kp, l, m, n, ny, ŋ, o, ɔ, p, r, s, t, ts, u, v, w, y, z (<i>dj</i>, <i>gb</i>, <i>kp</i>, <i>ny</i>, <i>ts</i> comptent comme une seule lettre ; <i>ɣ</i> est rare en mina, où l'on dit souvent <i>h</i>).</p>
     <p><b>Tons.</b> La Bible ne note que les tons bas (accent grave). Les syllabes sans accent sont lues ici, provisoirement, comme hautes. Les tons montants et descendants sont à trancher par des locuteurs. Les voyelles nasales portent un tilde <b>sous</b> la voyelle (<i>a̰, ɛ̰, ɔ̰…</i>) pour laisser le dessus libre pour les tons.</p>
-    <p><b>Catégories.</b> Abréviations : <i>n.</i> nom · <i>v.</i> verbe · <i>a.</i> adjectif · <i>adv.</i> adverbe · <i>pr.</i> pronom · <i>num.</i> numéral · <i>conj.</i> conjonction · <i>postp.</i> postposition · <i>part.</i> particule · <i>intj.</i> interjection · <i>id.</i> idéophone · <i>loc.</i> locution (tournure de plusieurs mots). En mina, beaucoup de qualités s'expriment par des verbes (<i>kèkè</i>, « être large ») : la catégorie suit l'emploi vu dans l'exemple. Un « ? » signale un doute, à trancher par des locuteurs.</p>
-    <p><b>Exemples.</b> Les exemples sont de courts extraits de la Bible Gɛ̃gbe (© Bible Society of Togo, 2014), avec leur référence ; seuls <i>j</i> et <i>c</i> y sont réécrits <i>dj</i> et <i>ts</i>.</p>
+    <p><b>Catégories.</b> Abréviations : <i>n.</i> nom · <i>v.</i> verbe · <i>a.</i> adjectif · <i>adv.</i> adverbe · <i>pr.</i> pronom · <i>num.</i> numéral · <i>conj.</i> conjonction · <i>postp.</i> postposition · <i>part.</i> particule · <i>intj.</i> interjection · <i>id.</i> idéophone · <i>loc.</i> locution (tournure de plusieurs mots) · <i>dét.</i> déterminant · <i>pers.</i> personnel · <i>poss.</i> possessif · <i>log.</i> logophorique · <i>réfl.</i> réfléchi · <i>dém.</i> démonstratif · <i>int.</i> interrogatif · <i>ind.</i> indéfini · <i>nég.</i> négation · <i>fut.</i> futur · <i>foc.</i> focalisateur. En mina, beaucoup de qualités s'expriment par des verbes (<i>kèkè</i>, « être large ») : la catégorie suit l'emploi vu dans l'exemple. Un « ? » signale un doute, à trancher par des locuteurs.</p>
+    <p><b>Exemples.</b> Les exemples sont de courts extraits de la Bible Gɛ̃gbe (© Bible Society of Togo, 2014), avec leur référence ; seuls <i>j</i> et <i>c</i> y sont réécrits <i>dj</i> et <i>ts</i>. La traduction entre guillemets vient de l'alignement mot à mot : elle suit le mina, pas le texte de la Bible en français courant.</p>
   </details>
 
   <input id="q" type="search" placeholder="Chercher un mot mina ou français…" autocomplete="off">
@@ -77,7 +78,7 @@ function comparer(a, b) {
   for (let i = 0; i < Math.min(x.length, y.length); i++) if (x[i] !== y[i]) return x[i] - y[i];
   return x.length - y.length;
 }
-const ABREV = { "nom":"n.", "verbe":"v.", "adjectif":"a.", "adverbe":"adv.", "pronom":"pr.", "numéral":"num.",
+const ABREV = { "nom":"n.", "verbe":"v.", "adjectif":"a.", "adverbe":"adv.", "pronom":"pr.", "numéral":"num.", "pronom possessif":"pr. poss.", "pronom personnel":"pr. pers.", "pronom logophorique":"pr. log.", "pronom réfléchi":"pr. réfl.", "pronom démonstratif":"pr. dém.", "pronom interrogatif":"pr. int.", "déterminant démonstratif":"dét. dém.", "déterminant indéfini":"dét. ind.", "déterminant interrogatif":"dét. int.", "particule du futur":"part. fut.", "particule de négation":"part. nég.", "particule interrogative":"part. int.", "particule de focalisation":"part. foc.",
   "conjonction":"conj.", "postposition":"postp.", "particule":"part.", "interjection":"intj.", "idéophone":"id.", "expression":"loc." };
 function abrev(cat) {
   const doute = cat.endsWith("?"), c = cat.replace(/\s*\?$/, "");
@@ -103,7 +104,7 @@ function afficher() {
   document.getElementById("liste").innerHTML = lettres.map(l =>
     `<h2 id="l-${l}">${maj(l)}</h2>` + groupes[l].map(m =>
       `<div class="entree"><span class="mot">${esc(m.mot)}</span>${m.cat ? ` <abbr class="cat" title="${esc(abrev(m.cat).long)}">${esc(abrev(m.cat).court)}</abbr>` : ""}${m.statut === "confirmé" ? ' <span class="badge">confirmé</span>' : ""} <span class="sens">: ${esc(m.sens)}</span>` +
-      `<div class="ex"><i>${esc(m.exemple)}</i> — ${esc(m.ref)}</div></div>`
+      `<div class="ex"><i>${esc(m.exemple)}</i>${m.trad ? ` <span class="trad">« ${esc(m.trad)} »</span>` : ""} — ${esc(m.ref)}</div></div>`
     ).join("")
   ).join("");
 }
