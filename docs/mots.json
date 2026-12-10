@@ -36,7 +36,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "àbɔ",
+  "mot": "àbɔ̌",
   "cat": "nom",
   "sens": "jardin, bras, coudée",
   "exemple": "àbɔmètiawo be èkusɛ̰sɛ̰",
@@ -45,7 +45,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "àbɔta",
+  "mot": "àbɔ̌tá",
   "cat": "nom",
   "sens": "épaule",
   "exemple": "E kɔ èvia Ismàɛl dà ɖo àbɔta na ɛ̀",
@@ -189,7 +189,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "àɖe",
+  "mot": "àɖě",
   "cat": "nom",
   "sens": "langue",
   "exemple": "sɔ tɔ yebe àɖe",
@@ -576,7 +576,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "àgbo",
+  "mot": "àgbó",
   "cat": "nom",
   "sens": "porte, entrée, portail",
   "exemple": "ɖo … be àgbo dji",
@@ -801,7 +801,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "àkpe",
+  "mot": "àkpé",
   "cat": "numéral",
   "sens": "mille, merci",
   "exemple": "àkpe àkpe",
@@ -1080,7 +1080,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "àmèga̰",
+  "mot": "àmègá̰",
   "cat": "nom",
   "sens": "grand personnage",
   "exemple": "Yudàviwo be àmèga̰wo",
@@ -1548,7 +1548,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "àsu",
+  "mot": "àsú",
   "cat": "nom",
   "sens": "mâle, mari",
   "exemple": "àsu ku àsì",
@@ -1629,7 +1629,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "àti",
+  "mot": "àtí",
   "cat": "nom",
   "sens": "arbre, bois",
   "exemple": "àtize",
@@ -1899,7 +1899,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "àza̰",
+  "mot": "àzǎ̰",
   "cat": "nom",
   "sens": "fête, jour, délai",
   "exemple": "ne àza̰wo",
@@ -1935,7 +1935,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "àzɔ̀ge",
+  "mot": "àzɔ̀gé",
   "cat": "adverbe",
   "sens": "au loin, dehors, à distance, à l'écart, à part",
   "exemple": "yì àzɔ̀ge",
@@ -2331,7 +2331,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "bùbu",
+  "mot": "bùbǔ",
   "cat": "nom",
   "sens": "honneur",
   "exemple": "bùbu mu nɔ̀nà e ŋuti lè ò",
@@ -2511,7 +2511,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "dìdimè",
+  "mot": "dìdǐmè",
   "cat": "nom",
   "sens": "longueur, distance",
   "exemple": "sìgbè èhua̰vi dàda ɖèka be dìdimè nène",
@@ -3357,7 +3357,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ɖèvi",
+  "mot": "ɖèví",
   "cat": "nom",
   "sens": "enfant",
   "exemple": "ɖèvi ɖe ɖo àpe pòpo tèpe",
@@ -4356,7 +4356,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ɖùɖu",
+  "mot": "ɖùɖǔ",
   "cat": "nom",
   "sens": "le fait de manger, nourriture, repas, « manger » = régner",
   "exemple": "ènu ɖekpekpe kè nyi ɖùɖua",
@@ -4401,7 +4401,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ɖùsimè",
+  "mot": "ɖùsímè",
   "cat": "nom",
   "sens": "à droite, côté droit",
   "exemple": "… la gbà ɖè zɔ̰do yì ɖùsimè àlo èmìɔ̰mè",
@@ -5067,7 +5067,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "djɔ̀djɔɛ",
+  "mot": "djɔ̀djɔ̌ɛ́",
   "cat": "adjectif",
   "sens": "droit, juste",
   "exemple": "Nɔà àmè djɔ̀djɔɛ",
@@ -5202,7 +5202,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "èdɔ",
+  "mot": "èdɔ̌",
   "cat": "nom",
   "sens": "travail, œuvre",
   "exemple": "èdɔ djiŋɔ kèawo",
@@ -5571,7 +5571,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ègbe",
+  "mot": "ègbě",
   "cat": "nom",
   "sens": "herbe, brousse, fourrage, plante",
   "exemple": "ègbemèla̰wo",
@@ -5661,7 +5661,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "ègbɔ",
+  "mot": "ègbɔ̌",
   "cat": "nom",
   "sens": "chèvre, bouc ici",
   "exemple": "tsa̰ ɖo ègbɔ ku àlɛ̰wo",
@@ -6174,7 +6174,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "èku",
+  "mot": "èkú",
   "cat": "nom",
   "sens": "fruit, grain, mort, graine",
   "exemple": "lè èkudonu",
@@ -6372,7 +6372,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "èmɔ",
+  "mot": "èmɔ́",
   "cat": "nom",
   "sens": "chemin, manière",
   "exemple": "wo sɔna èdɔ̀nɔ̀wo ɖo èmɔwo to",
@@ -6840,7 +6840,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "èta",
+  "mot": "ètǎ",
   "cat": "nom",
   "sens": "tête, sommet, dessus, haut",
   "exemple": "kaka zɛ̰ èta na ɛ̀",
@@ -6858,7 +6858,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "ètamè",
+  "mot": "ètǎmè",
   "cat": "nom",
   "sens": "intérieur de la tête",
   "exemple": "wo bù ètamè so ènu kè wo la …",
@@ -6948,7 +6948,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "ètɔ",
+  "mot": "ètɔ́",
   "cat": "nom",
   "sens": "père, ancêtre",
   "exemple": "àlo ètɔ̀ mè",
@@ -7299,7 +7299,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "èza̰",
+  "mot": "èzǎ̰",
   "cat": "nom",
   "sens": "nuit",
   "exemple": "Ne èza̰ do a",
@@ -7614,7 +7614,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "fikɛ",
+  "mot": "fíkɛ́",
   "cat": "adverbe",
   "sens": "où",
   "exemple": "fikɛ wò so",
@@ -7803,7 +7803,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "funu",
+  "mot": "fúnú",
   "cat": "adverbe",
   "sens": "là",
   "exemple": "eye so funua",
@@ -8181,7 +8181,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "gbalo",
+  "mot": "gbáló",
   "cat": "adjectif",
   "sens": "vide, vain, simple, nature, pour rien",
   "exemple": "gbà lè gbalo",
@@ -8892,7 +8892,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "xèvi",
+  "mot": "xèví",
   "cat": "nom",
   "sens": "oiseau",
   "exemple": "àyamè xèviwo",
@@ -8919,7 +8919,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "xixenu",
+  "mot": "xíxénú",
   "cat": "adverbe",
   "sens": "dehors",
   "exemple": "E kplɔ̀ ɛ̀ yì xixenu",
@@ -8946,7 +8946,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "xoma",
+  "mot": "xómá",
   "cat": "nom",
   "sens": "livre, papier",
   "exemple": "Ezayà be xoma mè",
@@ -9243,7 +9243,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "kaba",
+  "mot": "kábá",
   "cat": "adverbe",
   "sens": "vite",
   "exemple": "Si yì funu kaba",
@@ -9702,7 +9702,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "kòklo",
+  "mot": "kòklô",
   "cat": "nom",
   "sens": "poule, coq",
   "exemple": "àlo gà kè mè kòklo kuna àtɔa",
@@ -10197,7 +10197,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "kpata",
+  "mot": "kpátá",
   "cat": "déterminant indéfini",
   "sens": "toutes",
   "exemple": "ènu kèwo kpata be wɔ̀a",
@@ -11133,7 +11133,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "lɔ̀ge",
+  "mot": "lɔ̀gé",
   "cat": "postposition",
   "sens": "du côté de, vers, côté",
   "exemple": "lè Edɛ̀n be èwèzɛ̰pe lɔ̀ge",
@@ -12096,7 +12096,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "nɔ̀vi",
+  "mot": "nɔ̀ví",
   "cat": "nom",
   "sens": "frère, sœur, semblable, parent proche, parent",
   "exemple": "ku nɔ̀viawo",
@@ -12213,7 +12213,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "nukɛ",
+  "mot": "núkɛ́",
   "cat": "pronom interrogatif",
   "sens": "quoi",
   "exemple": "nukɛ ye",
@@ -12249,7 +12249,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "nupo",
+  "mot": "núpó",
   "cat": "nom",
   "sens": "parole",
   "exemple": "kè be le pò nupoa",
@@ -12465,7 +12465,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "nyɔ̰nù",
+  "mot": "nyɔ̰́nù",
   "cat": "nom",
   "sens": "femme",
   "exemple": "nɔ̀vi nyè nyɔ̰nù",
@@ -12474,7 +12474,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "nyɔ̰nùvi",
+  "mot": "nyɔ̰́nùví",
   "cat": "nom",
   "sens": "fille",
   "exemple": "Èvi nyè nyɔ̰nùvia",
@@ -12825,7 +12825,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "ŋusù",
+  "mot": "ŋúsù",
   "cat": "nom",
   "sens": "homme, mâle",
   "exemple": "ŋusù ɖe",
@@ -12843,7 +12843,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "ŋusùvi",
+  "mot": "ŋúsùví",
   "cat": "nom",
   "sens": "garçon, fils",
   "exemple": "yebe ŋusùvi woeɖèkawo",
@@ -13437,7 +13437,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "sìka",
+  "mot": "sìká",
   "cat": "nom",
   "sens": "or",
   "exemple": "lè klòsalò ku sìka gomè",
@@ -13446,7 +13446,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "sìkanu",
+  "mot": "sìkánú",
   "cat": "nom",
   "sens": "objet en or",
   "exemple": "Sumɔvia ɖè klòsalò ku sìkanuwo to",
@@ -13563,7 +13563,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "so",
+  "mot": "só",
   "cat": "verbe",
   "sens": "depuis, venir de, partir",
   "exemple": "Yesù so",
@@ -14013,7 +14013,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "sùgbɔ",
+  "mot": "sùgbɔ̌",
   "cat": "adverbe",
   "sens": "beaucoup, être nombreux, abondant, nombreux",
   "exemple": "èdɔ̀nɔ̀ sùgbɔ",
@@ -14148,7 +14148,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "takpo",
+  "mot": "tǎkpó",
   "cat": "numéral",
   "sens": "20, + 20",
   "exemple": "èkà èvè takpo",
@@ -14157,7 +14157,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "tamè",
+  "mot": "tǎmè",
   "cat": "nom",
   "sens": "tête, dessus",
   "exemple": "èsì kèwo lè lilikpoa be tamèa",
@@ -14229,7 +14229,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "tèpe",
+  "mot": "tèpé",
   "cat": "nom",
   "sens": "lieu, place, niveau, fois, endroit",
   "exemple": "tèpeawo",
@@ -14535,7 +14535,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "tɔgbe",
+  "mot": "tɔ́gbé",
   "cat": "nom",
   "sens": "grand-père, ancêtre, vieil homme",
   "exemple": "yebe tɔgbeyɔvi Lɔt",
@@ -14751,7 +14751,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "trɔ",
+  "mot": "trɔ̌",
   "cat": "verbe",
   "sens": "revenir, de nouveau, puis, devenir, tourner",
   "exemple": "Yesù gbà trɔva",
@@ -15147,7 +15147,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "tsutsugba̰",
+  "mot": "tsútsúgbá̰",
   "cat": "numéral",
   "sens": "premier, en premier",
   "exemple": "ŋùkèkè tsutsugba̰a",
@@ -15345,7 +15345,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "viɖe",
+  "mot": "víɖé",
   "cat": "adverbe",
   "sens": "un peu",
   "exemple": "Wo ne kù èsì viɖe va na mì",
@@ -16272,7 +16272,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "yeye",
+  "mot": "yéyé",
   "cat": "adjectif",
   "sens": "nouveau",
   "exemple": "Ènufiɔfiɔ yeye bu",
@@ -16488,7 +16488,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "yomè",
+  "mot": "yómè",
   "cat": "postposition",
   "sens": "après, derrière",
   "exemple": "Eŋua̰ yomè a",
@@ -16938,7 +16938,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "vivi",
+  "mot": "víví",
   "cat": "verbe",
   "sens": "être doux, sucré",
   "exemple": "",
@@ -16956,7 +16956,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "èdjègànuvì",
+  "mot": "èdjègànúvì",
   "cat": "nom",
   "sens": "salière",
   "exemple": "",
@@ -16965,7 +16965,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àhoe",
+  "mot": "àhóé",
   "cat": "nom",
   "sens": "maison, foyer",
   "exemple": "",
@@ -16974,7 +16974,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àhoefḭ",
+  "mot": "àhóéfḭ́",
   "cat": "nom",
   "sens": "souris domestique",
   "exemple": "",
@@ -16983,7 +16983,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ɖèti",
+  "mot": "ɖètí",
   "cat": "nom",
   "sens": "coton",
   "exemple": "",
@@ -16992,7 +16992,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ɖètigblè",
+  "mot": "ɖètígblè",
   "cat": "nom",
   "sens": "champ de coton",
   "exemple": "",
@@ -17010,7 +17010,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ètu",
+  "mot": "ètú",
   "cat": "nom",
   "sens": "fusil",
   "exemple": "",
@@ -17019,7 +17019,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ŋò̰ti",
+  "mot": "ŋò̰tí",
   "cat": "nom",
   "sens": "nez",
   "exemple": "",
@@ -17028,7 +17028,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "sḛsḛ",
+  "mot": "sḛ́sḛ́",
   "cat": "verbe",
   "sens": "être fort, être dur, être difficile",
   "exemple": "",
@@ -17046,7 +17046,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "èsrò̰ŋusù",
+  "mot": "èsrò̰ŋúsù",
   "cat": "nom",
   "sens": "époux, mari",
   "exemple": "",
@@ -17055,7 +17055,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "èsrò̰nyɔnù",
+  "mot": "èsrò̰nyɔ́nù",
   "cat": "nom",
   "sens": "épouse",
   "exemple": "",
@@ -17064,7 +17064,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àvṵ̌su",
+  "mot": "àvṵ̌sú",
   "cat": "nom",
   "sens": "chien (mâle)",
   "exemple": "",
@@ -17073,7 +17073,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àvṵ̌nɔ",
+  "mot": "àvṵ̌nɔ́",
   "cat": "nom",
   "sens": "chienne",
   "exemple": "",
@@ -17082,7 +17082,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nyaga̰",
+  "mot": "nyágá̰",
   "cat": "nom",
   "sens": "vieille femme",
   "exemple": "",
@@ -17091,7 +17091,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "pàpa",
+  "mot": "pàpá",
   "cat": "nom",
   "sens": "papa, père",
   "exemple": "",
@@ -17100,7 +17100,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àtàga̰",
+  "mot": "àtàgá̰",
   "cat": "nom",
   "sens": "oncle paternel aîné (frère aîné du père)",
   "exemple": "",
@@ -17109,7 +17109,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àtàvi",
+  "mot": "àtàví",
   "cat": "nom",
   "sens": "oncle paternel cadet (frère cadet du père), beau-frère",
   "exemple": "",
@@ -17118,7 +17118,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "tasiga̰",
+  "mot": "tásígá̰",
   "cat": "nom",
   "sens": "tante paternelle aînée",
   "exemple": "",
@@ -17127,7 +17127,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "tasivi",
+  "mot": "tásíví",
   "cat": "nom",
   "sens": "tante paternelle cadette",
   "exemple": "",
@@ -17136,7 +17136,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nyìnega̰",
+  "mot": "nyìnégá̰",
   "cat": "nom",
   "sens": "oncle maternel aîné",
   "exemple": "",
@@ -17145,7 +17145,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nyìnevi",
+  "mot": "nyìnéví",
   "cat": "nom",
   "sens": "oncle maternel cadet",
   "exemple": "",
@@ -17163,7 +17163,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nàvi",
+  "mot": "nàví",
   "cat": "nom",
   "sens": "tante maternelle cadette, belle-sœur",
   "exemple": "",
@@ -17172,7 +17172,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "tɔgbega̰",
+  "mot": "tɔ́gbégá̰",
   "cat": "nom",
   "sens": "grand-oncle (frère aîné d'un grand-parent)",
   "exemple": "",
@@ -17181,7 +17181,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "tɔgbevi",
+  "mot": "tɔ́gbéví",
   "cat": "nom",
   "sens": "grand-oncle (frère cadet d'un grand-parent)",
   "exemple": "",
@@ -17190,7 +17190,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "màma̰ga̰",
+  "mot": "màmá̰gá̰",
   "cat": "nom",
   "sens": "grand-tante (sœur aînée d'un grand-parent)",
   "exemple": "",
@@ -17208,7 +17208,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "lò̰ho",
+  "mot": "lò̰hó",
   "cat": "nom",
   "sens": "belle-mère",
   "exemple": "",
@@ -17217,7 +17217,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ètɔɖèka",
+  "mot": "ètɔ́ɖèká",
   "cat": "nom",
   "sens": "demi-frère ou demi-sœur de même père",
   "exemple": "",
@@ -17226,7 +17226,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ènɔ̀ɖèka",
+  "mot": "ènɔ̀ɖèká",
   "cat": "nom",
   "sens": "demi-frère ou demi-sœur de même mère",
   "exemple": "",
@@ -17235,7 +17235,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "yɔvi",
+  "mot": "yɔ́ví",
   "cat": "nom",
   "sens": "neveu, nièce (après le nom de l'oncle ou de la tante)",
   "exemple": "",
@@ -17244,7 +17244,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "Djoɖa",
+  "mot": "Djóɖá",
   "cat": "nom",
   "sens": "lundi",
   "exemple": "",
@@ -17253,7 +17253,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "Blaɖa",
+  "mot": "Bláɖá",
   "cat": "nom",
   "sens": "mardi",
   "exemple": "",
@@ -17262,7 +17262,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "Kuɖa",
+  "mot": "Kúɖá",
   "cat": "nom",
   "sens": "mercredi",
   "exemple": "",
@@ -17271,7 +17271,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "Yawòɖa",
+  "mot": "Yáwòɖá",
   "cat": "nom",
   "sens": "jeudi",
   "exemple": "",
@@ -17280,7 +17280,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "Fiɖa",
+  "mot": "Fíɖá",
   "cat": "nom",
   "sens": "vendredi",
   "exemple": "",
@@ -17289,7 +17289,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "Memleɖa",
+  "mot": "Mémléɖá",
   "cat": "nom",
   "sens": "samedi",
   "exemple": "",
@@ -17298,7 +17298,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "Kɔ̀siɖa",
+  "mot": "Kɔ̀síɖá",
   "cat": "nom",
   "sens": "dimanche",
   "exemple": "",
@@ -17316,7 +17316,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "mɔlu",
+  "mot": "mɔ́lú",
   "cat": "nom",
   "sens": "riz",
   "exemple": "",
@@ -17325,7 +17325,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àhědada",
+  "mot": "àhědádá",
   "cat": "nom",
   "sens": "pauvreté",
   "exemple": "",
@@ -17361,7 +17361,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "desì",
+  "mot": "désì",
   "cat": "nom",
   "sens": "sauce",
   "exemple": "",
@@ -17370,7 +17370,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kuvia̰tɔ",
+  "mot": "kúvíá̰tɔ́",
   "cat": "nom",
   "sens": "paresseux",
   "exemple": "",
@@ -17379,7 +17379,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àtikusḛsḛ",
+  "mot": "àtíkúsḛ́sḛ́",
   "cat": "nom",
   "sens": "fruit",
   "exemple": "",
@@ -17388,7 +17388,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "eyà",
+  "mot": "éyà",
   "cat": "pronom démonstratif",
   "sens": "ceci, celui-ci",
   "exemple": "",
@@ -17397,7 +17397,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "wo̰a",
+  "mot": "wó̰á",
   "cat": "déterminant démonstratif",
   "sens": "ce …-là, cette …-là",
   "exemple": "",
@@ -17424,7 +17424,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kɛyàò",
+  "mot": "kɛ́yàò",
   "cat": "interjection",
   "sens": "quel … ! (exclamation)",
   "exemple": "",
@@ -17433,7 +17433,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "dukù",
+  "mot": "dúkù",
   "cat": "nom",
   "sens": "foulard",
   "exemple": "",
@@ -17442,7 +17442,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "keŋkeŋm",
+  "mot": "kéŋkéŋm",
   "cat": "adverbe",
   "sens": "tout, entièrement",
   "exemple": "",
@@ -17451,7 +17451,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "èɖewo",
+  "mot": "èɖéwó",
   "cat": "pronom",
   "sens": "quelques-uns",
   "exemple": "",
@@ -17469,7 +17469,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "fṵ",
+  "mot": "fṵ́",
   "cat": "adverbe",
   "sens": "beaucoup",
   "exemple": "",
@@ -17478,7 +17478,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ŋɖe",
+  "mot": "ŋ́ɖé",
   "cat": "pronom",
   "sens": "quelque chose",
   "exemple": "",
@@ -17487,7 +17487,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àlòfa̰",
+  "mot": "àlòfá̰",
   "cat": "numéral",
   "sens": "cent",
   "exemple": "",
@@ -17496,7 +17496,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "blavè",
+  "mot": "blávè",
   "cat": "numéral",
   "sens": "vingt",
   "exemple": "",
@@ -17505,7 +17505,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "blatò̰",
+  "mot": "blátò̰",
   "cat": "numéral",
   "sens": "trente",
   "exemple": "",
@@ -17514,7 +17514,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "blanè",
+  "mot": "blánè",
   "cat": "numéral",
   "sens": "quarante",
   "exemple": "",
@@ -17559,7 +17559,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "èfa̰",
+  "mot": "èfá̰",
   "cat": "numéral",
   "sens": "moitié, demi",
   "exemple": "",
@@ -17586,7 +17586,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ŋtɔ",
+  "mot": "ŋ́tɔ́",
   "cat": "adverbe",
   "sens": "très, même",
   "exemple": "",
@@ -17595,7 +17595,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ɖokue",
+  "mot": "ɖókúé",
   "cat": "pronom",
   "sens": "soi-même",
   "exemple": "",
@@ -17613,7 +17613,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "mèkɛ",
+  "mot": "mèkɛ́",
   "cat": "pronom",
   "sens": "qui ?",
   "exemple": "",
@@ -17622,7 +17622,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àmèɖe",
+  "mot": "àmèɖé",
   "cat": "pronom",
   "sens": "quelqu'un",
   "exemple": "",
@@ -17631,7 +17631,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àmèsiamè",
+  "mot": "àmèsíámè",
   "cat": "pronom",
   "sens": "chacun, tout le monde",
   "exemple": "",
@@ -17640,7 +17640,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àmekè",
+  "mot": "àmékè",
   "cat": "pronom",
   "sens": "quiconque",
   "exemple": "",
@@ -17649,7 +17649,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "mlo̰ ànyi",
+  "mot": "mló̰ ànyí",
   "cat": "expression",
   "sens": "se coucher, être couché",
   "exemple": "",
@@ -17676,7 +17676,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "màɖoto",
+  "mot": "màɖótó",
   "cat": "adjectif",
   "sens": "désobéissant",
   "exemple": "",
@@ -17730,7 +17730,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "wɔ̀ ŋusù",
+  "mot": "wɔ̀ ŋúsù",
   "cat": "expression",
   "sens": "être courageux",
   "exemple": "",
@@ -17739,7 +17739,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "le dɔ̀",
+  "mot": "lé dɔ̀",
   "cat": "expression",
   "sens": "être malade",
   "exemple": "",
@@ -17793,7 +17793,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kròà … o",
+  "mot": "kròà … ò",
   "cat": "expression",
   "sens": "pas du tout",
   "exemple": "",
@@ -17802,7 +17802,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "hàɖe … o",
+  "mot": "hàɖé … ò",
   "cat": "expression",
   "sens": "pas encore",
   "exemple": "",
@@ -17811,7 +17811,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nukɛŋti",
+  "mot": "núkɛ́ŋtí",
   "cat": "adverbe",
   "sens": "pourquoi",
   "exemple": "",
@@ -17820,7 +17820,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "sùkulù",
+  "mot": "sùkúlù",
   "cat": "nom",
   "sens": "école",
   "exemple": "",
@@ -17838,7 +17838,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àlo",
+  "mot": "àló",
   "cat": "conjonction",
   "sens": "ou",
   "exemple": "",
@@ -17847,7 +17847,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ènukèŋti",
+  "mot": "ènúkèŋ́tí",
   "cat": "conjonction",
   "sens": "parce que",
   "exemple": "",
@@ -17856,7 +17856,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "eyeŋti",
+  "mot": "éyéŋtí",
   "cat": "conjonction",
   "sens": "c'est pourquoi",
   "exemple": "",
@@ -17865,7 +17865,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "keŋgbɔ̀ɛ̌",
+  "mot": "kéŋgbɔ̀ɛ̌",
   "cat": "conjonction",
   "sens": "avant que, d'abord",
   "exemple": "",
@@ -17874,7 +17874,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nufiɔtɔ",
+  "mot": "núfíɔ́tɔ́",
   "cat": "nom",
   "sens": "maître, enseignant",
   "exemple": "",
@@ -17883,7 +17883,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "hamà",
+  "mot": "hámà",
   "cat": "nom",
   "sens": "marteau",
   "exemple": "",
@@ -17892,7 +17892,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àbɔ̀bɔ",
+  "mot": "àbɔ̀bɔ́",
   "cat": "nom",
   "sens": "escargot",
   "exemple": "",
@@ -17919,7 +17919,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "èxɔ̀tɔ",
+  "mot": "èxɔ̀tɔ́",
   "cat": "nom",
   "sens": "propriétaire de la maison",
   "exemple": "",
@@ -17928,7 +17928,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kristòtɔ",
+  "mot": "krístòtɔ́",
   "cat": "nom",
   "sens": "chrétien",
   "exemple": "",
@@ -17937,7 +17937,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nubiɔtɔ",
+  "mot": "núbíɔ́tɔ́",
   "cat": "nom",
   "sens": "mendiant",
   "exemple": "",
@@ -17946,7 +17946,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ŋkuvi",
+  "mot": "ŋkúví",
   "cat": "nom",
   "sens": "œil",
   "exemple": "",
@@ -17955,7 +17955,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ŋkuviɖèkanɔ̀",
+  "mot": "ŋkúvíɖèkánɔ̀",
   "cat": "nom",
   "sens": "borgne",
   "exemple": "",
@@ -17964,7 +17964,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kpotɔnɔ̀",
+  "mot": "kpótɔ́nɔ̀",
   "cat": "nom",
   "sens": "bossu",
   "exemple": "",
@@ -17973,7 +17973,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "èsɔsu",
+  "mot": "èsɔ́sú",
   "cat": "nom",
   "sens": "étalon",
   "exemple": "",
@@ -17982,7 +17982,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "dɔ̌wɔ̀nu",
+  "mot": "dɔ̌wɔ̀nú",
   "cat": "nom",
   "sens": "outil",
   "exemple": "",
@@ -17991,7 +17991,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "èxɔ̀mɔnu",
+  "mot": "èxɔ̀mɔ́nú",
   "cat": "nom",
   "sens": "seuil de la chambre",
   "exemple": "",
@@ -18000,7 +18000,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "flesɛ̀",
+  "mot": "flésɛ̀",
   "cat": "nom",
   "sens": "fenêtre",
   "exemple": "",
@@ -18027,7 +18027,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "tɔ̌trɔmè",
+  "mot": "tɔ̌trɔ́mè",
   "cat": "nom",
   "sens": "retour",
   "exemple": "",
@@ -18045,7 +18045,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kugbè",
+  "mot": "kúgbè",
   "cat": "nom",
   "sens": "jour de la mort",
   "exemple": "",
@@ -18072,7 +18072,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "zòdope",
+  "mot": "zòdópé",
   "cat": "nom",
   "sens": "cuisine",
   "exemple": "",
@@ -18081,7 +18081,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àtikèsàpe",
+  "mot": "àtíkèsàpé",
   "cat": "nom",
   "sens": "pharmacie",
   "exemple": "",
@@ -18090,7 +18090,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "dìdìpe",
+  "mot": "dìdìpé",
   "cat": "nom",
   "sens": "lointain",
   "exemple": "",
@@ -18099,7 +18099,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àse",
+  "mot": "àsé",
   "cat": "nom",
   "sens": "chat",
   "exemple": "",
@@ -18108,7 +18108,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ŋtila̰",
+  "mot": "ŋ́tílá̰",
   "cat": "nom",
   "sens": "corps",
   "exemple": "",
@@ -18117,7 +18117,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kpeɖoŋti",
+  "mot": "kpéɖóŋtí",
   "cat": "nom",
   "sens": "aide",
   "exemple": "",
@@ -18126,7 +18126,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "Mawunyinyi",
+  "mot": "Máwúnyínyí",
   "cat": "nom",
   "sens": "divinité",
   "exemple": "",
@@ -18135,7 +18135,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kɔ̀kɔ̌enyinyi",
+  "mot": "kɔ̀kɔ̌ényínyí",
   "cat": "nom",
   "sens": "sainteté",
   "exemple": "",
@@ -18153,7 +18153,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àgɔ̀ti",
+  "mot": "àgɔ̀tí",
   "cat": "nom",
   "sens": "rônier",
   "exemple": "",
@@ -18162,7 +18162,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nuvo̰ḛ",
+  "mot": "núvó̰ḛ́",
   "cat": "nom",
   "sens": "péché, mal",
   "exemple": "",
@@ -18171,7 +18171,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àmèdjḛ",
+  "mot": "àmèdjḛ́",
   "cat": "nom",
   "sens": "albinos",
   "exemple": "",
@@ -18189,7 +18189,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nyànyuie",
+  "mot": "nyànyúíé",
   "cat": "nom",
   "sens": "bonne nouvelle, Évangile",
   "exemple": "",
@@ -18198,7 +18198,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "wòètrɔ",
+  "mot": "wòètrɔ́",
   "cat": "nom",
   "sens": "après-midi, soir",
   "exemple": "",
@@ -18207,7 +18207,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "djìku",
+  "mot": "djìkú",
   "cat": "nom",
   "sens": "colère",
   "exemple": "",
@@ -18216,7 +18216,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "fḛ̀tu",
+  "mot": "fḛ̀tú",
   "cat": "nom",
   "sens": "salaire",
   "exemple": "",
@@ -18234,7 +18234,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "wlidodo",
+  "mot": "wlídódó",
   "cat": "nom",
   "sens": "cri",
   "exemple": "",
@@ -18243,7 +18243,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kḛ̀lele",
+  "mot": "kḛ̀lélé",
   "cat": "nom",
   "sens": "haine",
   "exemple": "",
@@ -18252,7 +18252,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nukpakpla",
+  "mot": "núkpákplá",
   "cat": "nom",
   "sens": "leçon",
   "exemple": "",
@@ -18261,7 +18261,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nufiɔfiɔ",
+  "mot": "núfíɔ́fíɔ́",
   "cat": "nom",
   "sens": "enseignement",
   "exemple": "",
@@ -18270,7 +18270,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "djìfafa",
+  "mot": "djìfáfá",
   "cat": "nom",
   "sens": "consolation",
   "exemple": "",
@@ -18279,7 +18279,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "tètěkpɔ",
+  "mot": "tètěkpɔ́",
   "cat": "nom",
   "sens": "tentation, épreuve",
   "exemple": "",
@@ -18288,7 +18288,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "sɔ̌sɔkè",
+  "mot": "sɔ̌sɔ́kè",
   "cat": "nom",
   "sens": "pardon",
   "exemple": "",
@@ -18297,7 +18297,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "gbèdodoɖa",
+  "mot": "gbèdódóɖá",
   "cat": "nom",
   "sens": "prière",
   "exemple": "",
@@ -18306,7 +18306,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "yɔ̀do",
+  "mot": "yɔ̀dó",
   "cat": "nom",
   "sens": "tombe",
   "exemple": "",
@@ -18351,7 +18351,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kɔ̀kɔ̌e",
+  "mot": "kɔ̀kɔ̌é",
   "cat": "adjectif",
   "sens": "saint",
   "exemple": "",
@@ -18360,7 +18360,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nyo",
+  "mot": "nyó",
   "cat": "verbe",
   "sens": "être bon",
   "exemple": "",
@@ -18369,7 +18369,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nyuie",
+  "mot": "nyúíé",
   "cat": "adjectif",
   "sens": "bon, beau",
   "exemple": "",
@@ -18378,7 +18378,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nyanu",
+  "mot": "nyánú",
   "cat": "adjectif",
   "sens": "savant",
   "exemple": "",
@@ -18387,7 +18387,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "wɔ̀àda̰",
+  "mot": "wɔ̀àdá̰",
   "cat": "adjectif",
   "sens": "féroce",
   "exemple": "",
@@ -18432,7 +18432,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ɖǐɖɔ",
+  "mot": "ɖǐɖɔ́",
   "cat": "verbe",
   "sens": "lécher",
   "exemple": "",
@@ -18441,7 +18441,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kisì",
+  "mot": "kísì",
   "cat": "verbe",
   "sens": "embrasser",
   "exemple": "",
@@ -18450,7 +18450,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "fiè",
+  "mot": "fíè",
   "cat": "adverbe",
   "sens": "ici",
   "exemple": "",
@@ -18459,7 +18459,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "edjiedji",
+  "mot": "édjíédjí",
   "cat": "adverbe",
   "sens": "souvent",
   "exemple": "",
@@ -18468,7 +18468,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "enuenu",
+  "mot": "énúénú",
   "cat": "adverbe",
   "sens": "fréquemment",
   "exemple": "",
@@ -18486,7 +18486,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "fǎfaɖe",
+  "mot": "fǎfáɖé",
   "cat": "adverbe",
   "sens": "facilement",
   "exemple": "",
@@ -18495,7 +18495,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nyuieɖe",
+  "mot": "nyúíéɖé",
   "cat": "adverbe",
   "sens": "bien",
   "exemple": "",
@@ -18504,7 +18504,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "hò̰tru",
+  "mot": "hò̰trú",
   "cat": "nom",
   "sens": "porte",
   "exemple": "",
@@ -18531,7 +18531,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kloe",
+  "mot": "klóé",
   "cat": "adverbe",
   "sens": "presque",
   "exemple": "",
@@ -18549,7 +18549,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "gàsìagàmè",
+  "mot": "gàsìágàmè",
   "cat": "adverbe",
   "sens": "toujours, chaque fois",
   "exemple": "",
@@ -18576,7 +18576,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "gàɖewomè",
+  "mot": "gàɖéwómè",
   "cat": "adverbe",
   "sens": "parfois",
   "exemple": "",
@@ -18585,7 +18585,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "hoho",
+  "mot": "hóhó",
   "cat": "adverbe",
   "sens": "il y a longtemps, déjà",
   "exemple": "",
@@ -18612,7 +18612,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "emè",
+  "mot": "émè",
   "cat": "adverbe",
   "sens": "dedans",
   "exemple": "",
@@ -18621,7 +18621,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "egodo",
+  "mot": "égódó",
   "cat": "adverbe",
   "sens": "derrière",
   "exemple": "",
@@ -18639,7 +18639,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àfiɖe",
+  "mot": "àfíɖé",
   "cat": "adverbe",
   "sens": "quelque part",
   "exemple": "",
@@ -18648,7 +18648,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ŋtɔŋtɔ̌",
+  "mot": "ŋtɔ́ŋtɔ̌",
   "cat": "adverbe",
   "sens": "vraiment",
   "exemple": "",
@@ -18657,7 +18657,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "tǎmunyoòà",
+  "mot": "tǎmúnyóòà",
   "cat": "adverbe",
   "sens": "peut-être",
   "exemple": "",
@@ -18675,7 +18675,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ŋti",
+  "mot": "ŋ́tí",
   "cat": "postposition",
   "sens": "autour de, à cause de, contre",
   "exemple": "",
@@ -18684,7 +18684,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ŋkumè",
+  "mot": "ŋkúmè",
   "cat": "nom",
   "sens": "visage ; devant, en présence de",
   "exemple": "",
@@ -18693,7 +18693,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "mgbedòmè",
+  "mot": "mgbédòmè",
   "cat": "postposition",
   "sens": "derrière",
   "exemple": "",
@@ -18702,7 +18702,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kuku",
+  "mot": "kúkú",
   "cat": "nom",
   "sens": "chapeau",
   "exemple": "",
@@ -18747,7 +18747,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nɔ̀viŋusù",
+  "mot": "nɔ̀víŋúsù",
   "cat": "nom",
   "sens": "frère",
   "exemple": "",
@@ -18756,7 +18756,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "nɔ̀vinyɔnù",
+  "mot": "nɔ̀vínyɔ́nù",
   "cat": "nom",
   "sens": "sœur",
   "exemple": "",
@@ -18765,7 +18765,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "èvǐŋusù",
+  "mot": "èvǐŋúsù",
   "cat": "nom",
   "sens": "fils",
   "exemple": "",
@@ -18774,7 +18774,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "èvǐnyɔnù",
+  "mot": "èvǐnyɔ́nù",
   "cat": "nom",
   "sens": "fille",
   "exemple": "",
@@ -18783,7 +18783,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ɖesìàɖè",
+  "mot": "ɖésìàɖè",
   "cat": "déterminant",
   "sens": "chaque",
   "exemple": "",
@@ -18801,7 +18801,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àfikè",
+  "mot": "àfíkè",
   "cat": "adverbe",
   "sens": "là où",
   "exemple": "",
@@ -18810,7 +18810,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "gàkɛmè",
+  "mot": "gàkɛ́mè",
   "cat": "adverbe",
   "sens": "quand ?",
   "exemple": "",
@@ -18819,7 +18819,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ɖǒ to",
+  "mot": "ɖǒ tó",
   "cat": "expression",
   "sens": "écouter, prêter l'oreille",
   "exemple": "",
@@ -18828,7 +18828,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "pò xla",
+  "mot": "pò xlá",
   "cat": "expression",
   "sens": "entourer",
   "exemple": "",
@@ -18837,7 +18837,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ɖèvimè",
+  "mot": "ɖèvímè",
   "cat": "nom",
   "sens": "enfance",
   "exemple": "",
@@ -18855,7 +18855,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "màma̰",
+  "mot": "màmá̰",
   "cat": "nom",
   "sens": "grand-mère",
   "exemple": "",
@@ -18864,7 +18864,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "tasi",
+  "mot": "tásí",
   "cat": "nom",
   "sens": "belle-sœur, tante paternelle",
   "exemple": "",
@@ -18891,7 +18891,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "èkpo",
+  "mot": "èkpó",
   "cat": "nom",
   "sens": "bosse",
   "exemple": "",
@@ -18909,7 +18909,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "kɔ̌kɔ",
+  "mot": "kɔ̌kɔ́",
   "cat": "adjectif",
   "sens": "haut",
   "exemple": "",
@@ -18945,7 +18945,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "fǎfa",
+  "mot": "fǎfá",
   "cat": "adjectif",
   "sens": "froid",
   "exemple": "",
@@ -18963,7 +18963,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "akpa",
+  "mot": "ákpá",
   "cat": "adverbe",
   "sens": "trop",
   "exemple": "",
@@ -18972,7 +18972,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "enu",
+  "mot": "énú",
   "cat": "adverbe",
   "sens": "tout de suite",
   "exemple": "",
@@ -19044,7 +19044,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ètomè",
+  "mot": "ètómè",
   "cat": "nom",
   "sens": "tempe",
   "exemple": "",
@@ -19053,7 +19053,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "èto",
+  "mot": "ètó",
   "cat": "nom",
   "sens": "beau-père",
   "exemple": "",
