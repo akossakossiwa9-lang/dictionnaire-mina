@@ -22,6 +22,7 @@
   .entree { padding:9px 0; border-bottom:1px dotted var(--trait); }
   .mot { font-weight:bold; font-size:1.08rem; }
   .sens { margin-left:4px; }
+  .cat { font-style:italic; color:var(--doux); font-size:.9rem; }
   .badge { font-size:.72rem; font-family:sans-serif; color:#2f6b3a; border:1px solid #b9d8bf; background:#eef7f0; border-radius:10px; padding:0 6px; vertical-align:2px; }
   .ex { color:var(--doux); font-size:.93rem; margin-top:2px; }
   .ex i { color:var(--texte); }
@@ -38,6 +39,7 @@
     <p><b>Statut des sens.</b> Les sens viennent d'un alignement mot à mot de la Bible Gɛ̃gbe avec la Bible en français courant. Seuls les sens jugés sûrs figurent ici (les sens marqués « (?) » sont exclus). La mention <span class="badge">confirmé</span> signale un mot vérifié dans au moins deux passages. Tous restent à valider par des locuteurs.</p>
     <p><b>Orthographe.</b> Les mots suivent la graphie de la Bible Gɛ̃gbe : <i>j</i> s'y lit « dj » et <i>c</i> se lit « ts ».</p>
     <p><b>Tons.</b> La Bible ne note que les tons bas (accent grave). Les syllabes sans accent sont lues ici, provisoirement, comme hautes. Les tons montants et descendants sont à trancher par des locuteurs.</p>
+    <p><b>Catégories.</b> Chaque mot porte sa catégorie grammaticale (nom, verbe, adjectif, adverbe, pronom, numéral, conjonction, postposition, particule, interjection, idéophone, expression). En mina, beaucoup de qualités s'expriment par des verbes (<i>kèkè</i>, « être large ») : la catégorie suit l'emploi vu dans l'exemple. Un « ? » signale un doute, à trancher par des locuteurs.</p>
     <p><b>Exemples.</b> Les exemples sont de courts extraits de la Bible Gɛ̃gbe (© Bible Society of Togo, 2014), avec leur référence.</p>
   </details>
 
@@ -75,7 +77,7 @@ function afficher() {
   const q = base(document.getElementById("q").value.trim());
   const liste = MOTS.filter(m => !q || base(m.mot).includes(q) || base(m.sens).includes(q));
   document.getElementById("compte").textContent =
-    liste.length + (liste.length > 1 ? " mots" : " mot") + (q ? " trouvés" : " dans le dictionnaire");
+    liste.length + (liste.length > 1 ? " mots" : " mot") + (q ? (liste.length > 1 ? " trouvés" : " trouvé") : " dans le dictionnaire");
   const groupes = {};
   liste.forEach(m => { const l = initiale(m.mot); (groupes[l] = groupes[l] || []).push(m); });
   const lettres = ALPHA.filter(l => groupes[l]);
@@ -83,7 +85,7 @@ function afficher() {
     lettres.map(l => `<a href="#l-${l}">${l.toUpperCase()}</a>`).join("");
   document.getElementById("liste").innerHTML = lettres.map(l =>
     `<h2 id="l-${l}">${l.toUpperCase()}</h2>` + groupes[l].map(m =>
-      `<div class="entree"><span class="mot">${esc(m.mot)}</span>${m.statut === "confirmé" ? ' <span class="badge">confirmé</span>' : ""} <span class="sens">: ${esc(m.sens)}</span>` +
+      `<div class="entree"><span class="mot">${esc(m.mot)}</span>${m.cat ? ` <span class="cat">${esc(m.cat)}</span>` : ""}${m.statut === "confirmé" ? ' <span class="badge">confirmé</span>' : ""} <span class="sens">: ${esc(m.sens)}</span>` +
       `<div class="ex"><i>${esc(m.exemple)}</i> — ${esc(m.ref)}</div></div>`
     ).join("")
   ).join("");
