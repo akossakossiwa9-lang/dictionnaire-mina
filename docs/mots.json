@@ -35,17 +35,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "àbɔ ɖèka",
-  "sens": "une coudée",
-  "exemple": "eye e la dà èsì àbɔ ɖèka",
-  "ref": "Genèse 6:16",
-  "statut": "attesté"
- },
- {
   "mot": "àbɔta",
   "sens": "épaule",
   "exemple": "… kɔ èvia Ismàɛl dà ɖo àbɔta na ɛ̀",
   "ref": "Genèse 21:14",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àbɔ ɖèka",
+  "sens": "une coudée",
+  "exemple": "eye e la dà èsì àbɔ ɖèka",
+  "ref": "Genèse 6:16",
   "statut": "attesté"
  },
  {
@@ -203,6 +203,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "àfi ɖekpekpe",
+  "sens": "n’importe où, partout où",
+  "exemple": "Àfi ɖekpekpe kè gbɔ̃gbɔ̃a jè e ji lèa",
+  "ref": "Marc 9:18",
+  "statut": "confirmé"
+ },
+ {
   "mot": "àfi kè",
   "sens": "là où",
   "exemple": "àfi kè wo ɖènà sìka lèa",
@@ -238,13 +245,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "àfɔ̀ gɔ̃mè",
-  "sens": "sous les pieds",
-  "exemple": "… la sɔ kɛ̃tɔ wòwo ɖo àpo àfɔ̀wo gɔ̃mèaa",
-  "ref": "Marc 12:36",
-  "statut": "attesté"
- },
- {
   "mot": "àfɔ̀kpa",
   "sens": "sandale",
   "exemple": "àfɔ̀kpa be èkà ɖekpe ŋutɔ cã",
@@ -257,6 +257,13 @@
   "exemple": "eye wò la ɖù àfɔ̀kpoji na ɛ̀",
   "ref": "Genèse 3:15",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àfɔ̀ gɔ̃mè",
+  "sens": "sous les pieds",
+  "exemple": "… la sɔ kɛ̃tɔ wòwo ɖo àpo àfɔ̀wo gɔ̃mèaa",
+  "ref": "Marc 12:36",
+  "statut": "attesté"
  },
  {
   "mot": "àgbã",
@@ -301,34 +308,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "àgbè gbɔ̃gbɔ̃",
-  "sens": "souffle de vie",
-  "exemple": "ènuɖoɖo kè mè àgbè gbɔ̃gbɔ̃ … lè",
-  "ref": "Genèse 7:15",
-  "statut": "attesté"
- },
- {
-  "mot": "àgbè lè … mè",
-  "sens": "la vie est dedans",
-  "exemple": "… bèa crɔ̃ ènu ɖekpekpe kè mè àgbè lè",
-  "ref": "Genèse 6:17",
-  "statut": "attesté"
- },
- {
-  "mot": "àgbè nɔ̀ zã",
-  "sens": "jours de vie",
-  "exemple": "Adàm be àgbè nɔ̀ zã kpata",
-  "ref": "Genèse 5:5",
-  "statut": "attesté"
- },
- {
-  "mot": "àgbè nɔ̀zã",
-  "sens": "jours de vie, « jours où l'on reste en vie »",
-  "exemple": "Vɔ̀a, lè yebe àgbè nɔ̀zãwo mèa",
-  "ref": "Genèse 25:6",
-  "statut": "attesté"
- },
- {
   "mot": "àgbènɔ̀zã",
   "sens": "jours de vie",
   "exemple": "Izàk be àgbènɔ̀zãa kpata nyi èpè èkà ènè …",
@@ -347,6 +326,34 @@
   "sens": "vivant",
   "exemple": "ku èlã àgbè-àgbè kèwo kpata",
   "ref": "Genèse 1:21",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àgbè gbɔ̃gbɔ̃",
+  "sens": "souffle de vie",
+  "exemple": "ènuɖoɖo kè mè àgbè gbɔ̃gbɔ̃ … lè",
+  "ref": "Genèse 7:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àgbè lè … mè",
+  "sens": "la vie est dedans",
+  "exemple": "… bèa crɔ̃ ènu ɖekpekpe kè mè àgbè lè",
+  "ref": "Genèse 6:17",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àgbè nɔ̀zã",
+  "sens": "jours de vie, « jours où l'on reste en vie »",
+  "exemple": "Vɔ̀a, lè yebe àgbè nɔ̀zãwo mèa",
+  "ref": "Genèse 25:6",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àgbè nɔ̀ zã",
+  "sens": "jours de vie",
+  "exemple": "Adàm be àgbè nɔ̀ zã kpata",
+  "ref": "Genèse 5:5",
   "statut": "attesté"
  },
  {
@@ -371,18 +378,18 @@
   "statut": "attesté"
  },
  {
-  "mot": "àgblè nyigbã",
-  "sens": "terrain, champ",
-  "exemple": "e plè àgblè nyigbã",
-  "ref": "Genèse 33:19",
-  "statut": "attesté"
- },
- {
   "mot": "àgblèta",
   "sens": "la campagne",
   "exemple": "lè àgblèta",
   "ref": "Genèse 24:63",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àgblè nyigbã",
+  "sens": "terrain, champ",
+  "exemple": "e plè àgblè nyigbã",
+  "ref": "Genèse 33:19",
+  "statut": "attesté"
  },
  {
   "mot": "àgbo",
@@ -406,17 +413,17 @@
   "statut": "confirmé"
  },
  {
-  "mot": "àgbo ji",
-  "sens": "à la porte, entrée, portail",
-  "exemple": "Petrò tùtà àxuea be àgbo ji lɔ̀ge",
-  "ref": "Marc 14:68",
-  "statut": "attesté"
- },
- {
   "mot": "àgbonu",
   "sens": "entrée, porte",
   "exemple": "lè … be àgbonu",
   "ref": "Marc 3:31",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àgbo ji",
+  "sens": "à la porte, entrée, portail",
+  "exemple": "Petrò tùtà àxuea be àgbo ji lɔ̀ge",
+  "ref": "Marc 14:68",
   "statut": "attesté"
  },
  {
@@ -497,17 +504,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "àhùa be ènyà",
-  "sens": "nouvelle de guerre",
-  "exemple": "… le gblɔ̃ àhùa be ènyà lè àfi ɖe",
-  "ref": "Marc 13:7",
-  "statut": "attesté"
- },
- {
   "mot": "àhùaga",
   "sens": "chef d'armée",
   "exemple": "gbàkudo Pikɔ̀l yebe àhùaga",
   "ref": "Genèse 26:26",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àhùa be ènyà",
+  "sens": "nouvelle de guerre",
+  "exemple": "… le gblɔ̃ àhùa be ènyà lè àfi ɖe",
+  "ref": "Marc 13:7",
   "statut": "attesté"
  },
  {
@@ -536,6 +543,20 @@
   "sens": "promesse, serment",
   "exemple": "Tɔhonɔ̀ ɖo ŋùku àjɔ̀gbè … ji",
   "ref": "Genèse 21:1",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àjrè",
+  "sens": "dispute, querelle",
+  "exemple": "Àjrè ɖe va jè Abràm be èlãha ji-kpɔtɔwo …",
+  "ref": "Genèse 13:7",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àklo",
+  "sens": "barque, pirogue",
+  "exemple": "Àklo buwo cã bɔ̀ ɖo woa ŋuti",
+  "ref": "Marc 4:36",
   "statut": "attesté"
  },
  {
@@ -679,13 +700,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "àlɔ̀ mè",
-  "sens": "dans les bras",
-  "exemple": "e xɔ̀ ɖèviawo ɖo àlɔ̀ mè",
-  "ref": "Marc 10:16",
-  "statut": "attesté"
- },
- {
   "mot": "àlɔ̀ti",
   "sens": "bras",
   "exemple": "ŋusù èvèawo le yebe àlɔ̀tinu kplɔ̀ɛ",
@@ -711,6 +725,13 @@
   "sens": "branche, bras",
   "exemple": "sò àti be àlɔ̀zɛ̃ fɛ̃fɛ̃wo",
   "ref": "Marc 11:8",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àlɔ̀ mè",
+  "sens": "dans les bras",
+  "exemple": "e xɔ̀ ɖèviawo ɖo àlɔ̀ mè",
+  "ref": "Marc 10:16",
   "statut": "attesté"
  },
  {
@@ -763,13 +784,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "àmè ɖèka",
-  "sens": "une seule personne",
-  "exemple": "àmè ɖèka bèa nɔ̀ ànyi",
-  "ref": "Genèse 2:18",
-  "statut": "attesté"
- },
- {
   "mot": "àmèfùflu",
   "sens": "tromper les gens",
   "exemple": "àdɔ̀kùnuwo be àmèfùflu",
@@ -784,17 +798,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "àmègã kuku",
-  "sens": "grande vieillesse",
-  "exemple": "lè yebe àmègã kuku ku àgbènɔ̀zã fuu mè",
-  "ref": "Genèse 35:29",
-  "statut": "attesté"
- },
- {
   "mot": "àmègãxo",
   "sens": "l'aîné, le plus grand",
   "exemple": "Sɛm, Jafɛ̀t be fòfo àmègãxoa",
   "ref": "Genèse 10:21",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àmègãxotɔ",
+  "sens": "l'aîné, le plus âgé",
+  "exemple": "Àmègãxotɔa ɖè èsrɔ̃",
+  "ref": "Marc 12:20",
   "statut": "confirmé"
  },
  {
@@ -805,11 +819,11 @@
   "statut": "attesté"
  },
  {
-  "mot": "àmègãxotɔ",
-  "sens": "l'aîné, le plus âgé",
-  "exemple": "Àmègãxotɔa ɖè èsrɔ̃",
-  "ref": "Marc 12:20",
-  "statut": "confirmé"
+  "mot": "àmègã kuku",
+  "sens": "grande vieillesse",
+  "exemple": "lè yebe àmègã kuku ku àgbènɔ̀zã fuu mè",
+  "ref": "Genèse 35:29",
+  "statut": "attesté"
  },
  {
   "mot": "àmèha",
@@ -847,6 +861,34 @@
   "statut": "attesté"
  },
  {
+  "mot": "àmèta",
+  "sens": "crâne (litt. « tête d’homme »)",
+  "exemple": "Àmèta tèpea",
+  "ref": "Marc 15:22",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àmèti",
+  "sens": "corps, cadavre",
+  "exemple": "Wo sɔ yebe àmètia dãŋùgbe",
+  "ref": "Marc 12:8",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àmè ɖèka",
+  "sens": "une seule personne",
+  "exemple": "àmè ɖèka bèa nɔ̀ ànyi",
+  "ref": "Genèse 2:18",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àmè kɛ",
+  "sens": "qui ? (question)",
+  "exemple": "Àmè kɛ gblɔ̃ na wò be …",
+  "ref": "Genèse 3:11",
+  "statut": "confirmé"
+ },
+ {
   "mot": "àmè ŋùkuta",
   "sens": "personne importante",
   "exemple": "E nyi àmè ŋùkuta ɖèka lè ètɔa be àxomè",
@@ -861,10 +903,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "àmèti",
-  "sens": "corps, cadavre",
-  "exemple": "Wo sɔ yebe àmètia dãŋùgbe",
-  "ref": "Marc 12:8",
+  "mot": "àmè xɔ̀asì",
+  "sens": "homme de valeur, héros",
+  "exemple": "xoxotɔwo be àmè xɔ̀asìwo",
+  "ref": "Genèse 6:4",
   "statut": "attesté"
  },
  {
@@ -959,6 +1001,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "ào",
+  "sens": "non",
+  "exemple": "Ào ɖe! Èsrɔ̃ wò Sarà la jì ŋusùvi",
+  "ref": "Genèse 17:19",
+  "statut": "attesté"
+ },
+ {
   "mot": "àpa",
   "sens": "cri",
   "exemple": "àpadodo",
@@ -980,13 +1029,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "àpe ènyà",
-  "sens": "mon affaire, moi, de moi",
-  "exemple": "Mì crì àpe ènyà",
-  "ref": "Genèse 26:27",
-  "statut": "attesté"
- },
- {
   "mot": "àpetɔ",
   "sens": "maître, maître de maison, mari, seigneur",
   "exemple": "àpetɔ nyèwo",
@@ -998,6 +1040,13 @@
   "sens": "le Maître, le Seigneur",
   "exemple": "Àpetɔa gblɔ̃ na Abràham be",
   "ref": "Genèse 18:13",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àpe ènyà",
+  "sens": "mon affaire, moi, de moi",
+  "exemple": "Mì crì àpe ènyà",
+  "ref": "Genèse 26:27",
   "statut": "attesté"
  },
  {
@@ -1162,11 +1211,11 @@
   "statut": "confirmé"
  },
  {
-  "mot": "àtàvi yɔvi",
-  "sens": "neveu",
-  "exemple": "ku àtàvi yɔvia Lɔt ɖo ŋuti",
-  "ref": "Genèse 12:5",
-  "statut": "attesté"
+  "mot": "àtãŋukãkã",
+  "sens": "serment",
+  "exemple": "Àtãŋukãkã be vudo",
+  "ref": "Genèse 26:33",
+  "statut": "confirmé"
  },
  {
   "mot": "àtàviyɔvi",
@@ -1176,24 +1225,17 @@
   "statut": "attesté"
  },
  {
+  "mot": "àtàvi yɔvi",
+  "sens": "neveu",
+  "exemple": "ku àtàvi yɔvia Lɔt ɖo ŋuti",
+  "ref": "Genèse 12:5",
+  "statut": "attesté"
+ },
+ {
   "mot": "àti",
   "sens": "arbre, bois",
   "exemple": "àtize",
   "ref": "Marc 4:21",
-  "statut": "attesté"
- },
- {
-  "mot": "àti gã",
-  "sens": "grand arbre",
-  "exemple": "ɖo àti gãa kè Yakɔb yɔ be Àvi …",
-  "ref": "Genèse 35:8",
-  "statut": "attesté"
- },
- {
-  "mot": "àti kpàkpa",
-  "sens": "bois taillé, idole",
-  "exemple": "ètɔa Labàn be àti kpàkpawo",
-  "ref": "Genèse 31:19",
   "statut": "attesté"
  },
  {
@@ -1207,7 +1249,7 @@
   "mot": "àtikplɔ",
   "sens": "canne",
   "exemple": "àtikplɔtɔ",
-  "ref": "Job 33:22-23",
+  "ref": "Job 33:23",
   "statut": "attesté"
  },
  {
@@ -1222,6 +1264,20 @@
   "sens": "croix",
   "exemple": "ne sɔ yebe àtisòga",
   "ref": "Marc 8:34",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àti gã",
+  "sens": "grand arbre",
+  "exemple": "ɖo àti gãa kè Yakɔb yɔ be Àvi …",
+  "ref": "Genèse 35:8",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àti kpàkpa",
+  "sens": "bois taillé, idole",
+  "exemple": "ètɔa Labàn be àti kpàkpawo",
+  "ref": "Genèse 31:19",
   "statut": "attesté"
  },
  {
@@ -1561,6 +1617,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "biɔhlɔ̃",
+  "sens": "se venger",
+  "exemple": "… le ji la biɔhlɔ̃ ne bèa wù wò",
+  "ref": "Genèse 27:42",
+  "statut": "attesté"
+ },
+ {
   "mot": "biɔ èhlɔ̃",
   "sens": "venger, demander compte",
   "exemple": "mù la biɔ yebe èhlɔ̃ èlã ɖekpekpe",
@@ -1579,13 +1642,6 @@
   "sens": "demander pour comprendre",
   "exemple": "yebe nukplaviwo biɔ ɛ̀ ènyà sè",
   "ref": "Marc 7:17",
-  "statut": "attesté"
- },
- {
-  "mot": "biɔhlɔ̃",
-  "sens": "se venger",
-  "exemple": "… le ji la biɔhlɔ̃ ne bèa wù wò",
-  "ref": "Genèse 27:42",
   "statut": "attesté"
  },
  {
@@ -1701,6 +1757,20 @@
   "statut": "attesté"
  },
  {
+  "mot": "bɔ̀ɖodu",
+  "sens": "tas",
+  "exemple": "Kpɔɖa èkpe bɔ̀ɖodu kèa",
+  "ref": "Genèse 31:51",
+  "statut": "attesté"
+ },
+ {
+  "mot": "bɔ̀nu",
+  "sens": "se taire",
+  "exemple": "be ne bɔ̀nu",
+  "ref": "Marc 10:48",
+  "statut": "attesté"
+ },
+ {
   "mot": "bɔ̀ do",
   "sens": "se rassembler auprès de, se rassembler autour",
   "exemple": "àmèha gã ɖe va bɔ̀ do è",
@@ -1715,13 +1785,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "bɔ̀ɖodu",
-  "sens": "tas",
-  "exemple": "Kpɔɖa èkpe bɔ̀ɖodu kèa",
-  "ref": "Genèse 31:51",
-  "statut": "attesté"
- },
- {
   "mot": "bɔ̀ ɖodu",
   "sens": "se rassembler en masse ; bɔ̀ɖodu : tas",
   "exemple": "wo la bɔ̀ ɖodu ɖo ŋuti nyè",
@@ -1733,13 +1796,6 @@
   "sens": "accompagner, se joindre à, être avec, joindre à",
   "exemple": "bɔ̀ ɖo woa ŋuti",
   "ref": "Marc 4:36",
-  "statut": "attesté"
- },
- {
-  "mot": "bɔ̀nu",
-  "sens": "se taire",
-  "exemple": "be ne bɔ̀nu",
-  "ref": "Marc 10:48",
   "statut": "attesté"
  },
  {
@@ -1764,13 +1820,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "bù ènu",
-  "sens": "penser",
-  "exemple": "… wo mu bùnà ènu sìgbè Mawu nène ò",
-  "ref": "Marc 8:33",
-  "statut": "attesté"
- },
- {
   "mot": "bùsu",
   "sens": "malheur, mal, blasphème",
   "exemple": "ne bùsu mu gbà va ò",
@@ -1782,6 +1831,13 @@
   "sens": "blasphème",
   "exemple": "bùsunya gbɔ̃gblɔ̃",
   "ref": "Marc 7:21-22",
+  "statut": "attesté"
+ },
+ {
+  "mot": "bù ènu",
+  "sens": "penser",
+  "exemple": "… wo mu bùnà ènu sìgbè Mawu nène ò",
+  "ref": "Marc 8:33",
   "statut": "attesté"
  },
  {
@@ -1904,6 +1960,27 @@
   "statut": "attesté"
  },
  {
+  "mot": "dàda",
+  "sens": "le fait de lancer, grande sœur",
+  "exemple": "eye mù ɖù dàda nyèa ji",
+  "ref": "Genèse 30:8",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dãgbã",
+  "sens": "errant, vagabond",
+  "exemple": "eye wò la nɔ dãgbã",
+  "ref": "Genèse 4:12",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "dãŋùgbe",
+  "sens": "au loin, jeter loin",
+  "exemple": "Wo tùtù Lɔt dãŋùgbe",
+  "ref": "Genèse 19:9",
+  "statut": "attesté"
+ },
+ {
   "mot": "dà àdè",
   "sens": "chasser",
   "exemple": "… eye wòa dà àdè, wù èlã na mù",
@@ -1925,13 +2002,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "dàda",
-  "sens": "le fait de lancer, grande sœur",
-  "exemple": "eye mù ɖù dàda nyèa ji",
-  "ref": "Genèse 30:8",
-  "statut": "attesté"
- },
- {
   "mot": "dà ɖo",
   "sens": "poser, placer",
   "exemple": "dà ɖo woabe ŋùkɔ̀",
@@ -1941,7 +2011,7 @@
  {
   "mot": "dà ɖo … ji",
   "sens": "poser sur",
-  "exemple": "… susu kpata dà ɖo Dinà, Yakɔb be èvi …",
+  "exemple": "… kpata dà ɖo Dinà, Yakɔb be èvi nyɔ̃nùa ji …",
   "ref": "Genèse 34:3",
   "statut": "attesté"
  },
@@ -1950,20 +2020,6 @@
   "sens": "guérir",
   "exemple": "Yesù dà èdɔ̀ … na",
   "ref": "Marc 1:34",
-  "statut": "attesté"
- },
- {
-  "mot": "dãgbã",
-  "sens": "errant, vagabond",
-  "exemple": "eye wò la nɔ dãgbã",
-  "ref": "Genèse 4:12",
-  "statut": "confirmé"
- },
- {
-  "mot": "dãŋùgbe",
-  "sens": "au loin, jeter loin",
-  "exemple": "Wo tùtù Lɔt dãŋùgbe",
-  "ref": "Genèse 19:9",
   "statut": "attesté"
  },
  {
@@ -2016,6 +2072,83 @@
   "statut": "attesté"
  },
  {
+  "mot": "doàmì",
+  "sens": "gras",
+  "exemple": "yì le ènyìvi doàmì ɖèka",
+  "ref": "Genèse 18:7",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dòdòmè",
+  "sens": "milieu, entre",
+  "exemple": "le àmèawo be dòdòmè",
+  "ref": "Marc 3:3",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dogò",
+  "sens": "rencontrer",
+  "exemple": "ne bèa yì dogò Abràm",
+  "ref": "Genèse 14:17",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dohùɛ do",
+  "sens": "accuser",
+  "exemple": "la dohùɛ do è",
+  "ref": "Marc 3:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dojì",
+  "sens": "prendre courage, endurer, oser",
+  "exemple": "Kè wò dojì wɔ̀ ènu kèa",
+  "ref": "Genèse 22:16",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dòmè",
+  "sens": "entre, au milieu, milieu, parmi",
+  "exemple": "èsìwo dòmè",
+  "ref": "Genèse 1:6",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dòmètɔ",
+  "sens": "l'un d'entre, parmi",
+  "exemple": "Àmèjroawo dòmètɔ ɖèka gblɔ̃ be",
+  "ref": "Genèse 18:10",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dòmètɔ ɖèka",
+  "sens": "l'un d'entre",
+  "exemple": "gblɔ̃ɖɛtɔ xoxoawo dòmètɔ ɖèka",
+  "ref": "Marc 6:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dòmètɔ ɖewo",
+  "sens": "quelques-uns d'entre",
+  "exemple": "Yesù be nukplaviwo dòmètɔ ɖewo",
+  "ref": "Marc 7:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "doŋùkpɛ̃",
+  "sens": "faire souffrir, maltraiter",
+  "exemple": "Ne wò le doŋùkpɛ̃ èvi nyè nyɔ̃nùawoa",
+  "ref": "Genèse 31:50",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dovlo",
+  "sens": "mépriser",
+  "exemple": "Nène a ye Esaò dovlo yebe àmègãxo nyinyia",
+  "ref": "Genèse 25:34",
+  "statut": "confirmé"
+ },
+ {
   "mot": "do àbì",
   "sens": "blesser",
   "exemple": "dona àbì ye ɖokoe ŋuti",
@@ -2055,13 +2188,6 @@
   "sens": "produire des feuilles",
   "exemple": "funua do àmà",
   "ref": "Genèse 13:10",
-  "statut": "attesté"
- },
- {
-  "mot": "doàmì",
-  "sens": "gras",
-  "exemple": "yì le ènyìvi doàmì ɖèka",
-  "ref": "Genèse 18:7",
   "statut": "attesté"
  },
  {
@@ -2132,13 +2258,6 @@
   "sens": "respecter",
   "exemple": "Wo la do bùbu èvi nyèa ŋuti",
   "ref": "Marc 12:6",
-  "statut": "attesté"
- },
- {
-  "mot": "dòdòmè",
-  "sens": "milieu, entre",
-  "exemple": "le àmèawo be dòdòmè",
-  "ref": "Marc 3:3",
   "statut": "attesté"
  },
  {
@@ -2219,31 +2338,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "dogò",
-  "sens": "rencontrer",
-  "exemple": "ne bèa yì dogò Abràm",
-  "ref": "Genèse 14:17",
-  "statut": "attesté"
- },
- {
-  "mot": "dohùɛ do",
-  "sens": "accuser",
-  "exemple": "la dohùɛ do è",
-  "ref": "Marc 3:2",
-  "statut": "attesté"
- },
- {
   "mot": "do jèsìdo",
   "sens": "mettre un signe",
   "exemple": "Eye Tɔhonɔ̀ do jèsìdo Kaɛ̃ ŋuti",
   "ref": "Genèse 4:15",
-  "statut": "attesté"
- },
- {
-  "mot": "dojì",
-  "sens": "prendre courage, endurer, oser",
-  "exemple": "Kè wò dojì wɔ̀ ènu kèa",
-  "ref": "Genèse 22:16",
   "statut": "attesté"
  },
  {
@@ -2261,34 +2359,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "dòmè",
-  "sens": "entre, au milieu, milieu, parmi",
-  "exemple": "èsìwo dòmè",
-  "ref": "Genèse 1:6",
-  "statut": "attesté"
- },
- {
-  "mot": "dòmètɔ",
-  "sens": "l'un d'entre, parmi",
-  "exemple": "Àmèjroawo dòmètɔ ɖèka gblɔ̃ be",
-  "ref": "Genèse 18:10",
-  "statut": "attesté"
- },
- {
-  "mot": "dòmètɔ ɖèka",
-  "sens": "l'un d'entre",
-  "exemple": "gblɔ̃ɖɛtɔ xoxoawo dòmètɔ ɖèka",
-  "ref": "Marc 6:15",
-  "statut": "attesté"
- },
- {
-  "mot": "dòmètɔ ɖewo",
-  "sens": "quelques-uns d'entre",
-  "exemple": "Yesù be nukplaviwo dòmètɔ ɖewo",
-  "ref": "Marc 7:2",
-  "statut": "attesté"
- },
- {
   "mot": "do na",
   "sens": "habiller",
   "exemple": "do na Adàm ku èsrɔ̃a Evà",
@@ -2301,13 +2371,6 @@
   "exemple": "ne wo do nupo na woa",
   "ref": "Genèse 33:13",
   "statut": "confirmé"
- },
- {
-  "mot": "doŋùkpɛ̃",
-  "sens": "faire souffrir, maltraiter",
-  "exemple": "Ne wò le doŋùkpɛ̃ èvi nyè nyɔ̃nùawoa",
-  "ref": "Genèse 31:50",
-  "statut": "attesté"
  },
  {
   "mot": "do ŋùkpɛ̃",
@@ -2329,13 +2392,6 @@
   "exemple": "èwè la do vìvìti",
   "ref": "Marc 13:24",
   "statut": "attesté"
- },
- {
-  "mot": "dovlo",
-  "sens": "mépriser",
-  "exemple": "Nène a ye Esaò dovlo yebe àmègãxo nyinyia",
-  "ref": "Genèse 25:34",
-  "statut": "confirmé"
  },
  {
   "mot": "do … àsi",
@@ -2387,17 +2443,24 @@
   "statut": "attesté"
  },
  {
-  "mot": "dɔ̃ àlɔ̃",
-  "sens": "dormir, « coucher le sommeil »",
-  "exemple": "dɔ̃ àlɔ̃ yì emè",
-  "ref": "Genèse 2:21",
-  "statut": "attesté"
- },
- {
   "mot": "dɔ̃dɔ̃",
   "sens": "le fait de se coucher, envoyer",
   "exemple": "… mu nya yebe dɔ̃dɔ̃ ku yebe fɔ̃fɔ̃ ò",
   "ref": "Genèse 19:33",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dɔ̃ŋùkusu",
+  "sens": "chaleur du soleil, saison sèche ; soleil",
+  "exemple": "Dɔ̃ŋùkusu ɖùnà mù lè ŋùkèkè",
+  "ref": "Genèse 31:40",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "dɔ̃ àlɔ̃",
+  "sens": "dormir, « coucher le sommeil »",
+  "exemple": "dɔ̃ àlɔ̃ yì emè",
+  "ref": "Genèse 2:21",
   "statut": "attesté"
  },
  {
@@ -2413,13 +2476,6 @@
   "exemple": "Yì dɔ̃ ku àpe sumɔ̃via",
   "ref": "Genèse 16:2",
   "statut": "attesté"
- },
- {
-  "mot": "dɔ̃ŋùkusu",
-  "sens": "chaleur du soleil, saison sèche ; soleil",
-  "exemple": "Dɔ̃ŋùkusu ɖùnà mù lè ŋùkèkè",
-  "ref": "Genèse 31:40",
-  "statut": "confirmé"
  },
  {
   "mot": "dɔ̃ … ɖoɖa",
@@ -2520,17 +2576,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "ɖà ènu",
-  "sens": "cuisiner",
-  "exemple": "Gbè ɖèka, Yakɔb le ɖà ènu",
-  "ref": "Genèse 25:29",
-  "statut": "attesté"
- },
- {
   "mot": "ɖase",
   "sens": "témoignage",
   "exemple": "Wo la nyi ɖase na mù",
   "ref": "Genèse 21:30",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖà ènu",
+  "sens": "cuisiner",
+  "exemple": "Gbè ɖèka, Yakɔb le ɖà ènu",
+  "ref": "Genèse 25:29",
   "statut": "attesté"
  },
  {
@@ -2546,27 +2602,6 @@
   "exemple": "sɔ ɖè",
   "ref": "Marc 6:17",
   "statut": "attesté"
- },
- {
-  "mot": "ɖè àlɔmè lè … ŋuti",
-  "sens": "se moquer de",
-  "exemple": "le ɖè àlɔmè lè Yesù ŋuti",
-  "ref": "Marc 15:31",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖè àsi lè … na",
-  "sens": "lâcher pour, céder à",
-  "exemple": "ne bèa ɖè àsi lè Màkpelà be àkpãdo …",
-  "ref": "Genèse 23:9",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖè àsi lè … ŋuti",
-  "sens": "lâcher, laisser partir",
-  "exemple": "Ɖè àsi lè ŋuti nyè",
-  "ref": "Genèse 32:27",
-  "statut": "confirmé"
  },
  {
   "mot": "ɖèbla",
@@ -2588,6 +2623,146 @@
   "exemple": "Woawo ɖèɖe kpò ye lè funua",
   "ref": "Marc 9:2",
   "statut": "attesté"
+ },
+ {
+  "mot": "ɖèfiɔ",
+  "sens": "montrer",
+  "exemple": "la ɖèfiɔ be",
+  "ref": "Genèse 17:7",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖèka",
+  "sens": "un, une quarantaine, seul",
+  "exemple": "zè ɖèkaa",
+  "ref": "Marc 1:18",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖèkajɛ",
+  "sens": "jeune homme",
+  "exemple": "ɖèkajɛ nyèwo",
+  "ref": "Genèse 14:24",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖèkajɛvi",
+  "sens": "jeune garçon",
+  "exemple": "ne ènyè ŋutɔ kudo ɖèkajɛvi nyèa",
+  "ref": "Genèse 22:5",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖèkatɔ",
+  "sens": "qui en a un seul",
+  "exemple": "Ne wò nyi ŋùkuvi ɖèkatɔ",
+  "ref": "Marc 9:47",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖèka-ɖèka",
+  "sens": "un à un, un par un",
+  "exemple": "le to jɛ̃gbɔ̃pewo ɖèka-ɖèka",
+  "ref": "Genèse 12:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖèka kpò",
+  "sens": "un seul",
+  "exemple": "wò ɖèka kpò ye nyi àmè jɔ̀jɔɛ",
+  "ref": "Genèse 7:1",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖèkɔ̀",
+  "sens": "lever la tête, regarder vers",
+  "exemple": "e ɖèkɔ̀ kpɔ Sodɔ̀m ku Gòmɔrà",
+  "ref": "Genèse 19:28",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖekpe",
+  "sens": "aucun",
+  "exemple": "mì mu gbà wɔ̀ èvuɛ̃ ɖekpe ò",
+  "ref": "Genèse 19:7",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖekpekpe",
+  "sens": "chaque, tout, quelconque, n'importe quel",
+  "exemple": "gà ɖekpekpe gàmèa",
+  "ref": "Marc 3:11",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖekpe ŋutɔ",
+  "sens": "absolument aucun",
+  "exemple": "… gbà gblɔ̃ ènyà ɖekpe ŋutɔ na Yakɔb ò",
+  "ref": "Genèse 31:24",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖèkuku",
+  "sens": "supplication, prière",
+  "exemple": "Mù ɖèkuku na wò",
+  "ref": "Genèse 12:13",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖève",
+  "sens": "bien-aimé",
+  "exemple": "ɖève a",
+  "ref": "Marc 1:11",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖèvi",
+  "sens": "enfant",
+  "exemple": "ɖèvi ɖe ɖo àpe pòpo tèpe",
+  "ref": "Genèse 4:23",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖèvi mè",
+  "sens": "enfance",
+  "exemple": "So yebe ɖèvi mè ke",
+  "ref": "Marc 9:21",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖewo",
+  "sens": "quelques",
+  "exemple": "Ŋùkèkè ɖewo yomè a",
+  "ref": "Marc 2:1",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖè àlɔmè lè … ŋuti",
+  "sens": "se moquer de",
+  "exemple": "le ɖè àlɔmè lè Yesù ŋuti",
+  "ref": "Marc 15:31",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖè àsi lè … na",
+  "sens": "lâcher pour, céder à",
+  "exemple": "… ne bèa ɖè àsi lè e ŋuti na mù …",
+  "ref": "Genèse 23:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖè àsi lè … ŋuti",
+  "sens": "lâcher, laisser partir",
+  "exemple": "Ɖè àsi lè ŋuti nyè",
+  "ref": "Genèse 32:27",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖè èfũ na",
+  "sens": "tourmenter, faire souffrir",
+  "exemple": "wo la ɖèfũ na mì",
+  "ref": "Marc 13:9",
+  "statut": "confirmé"
  },
  {
   "mot": "ɖè ègà",
@@ -2639,94 +2814,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "ɖèfiɔ",
-  "sens": "montrer",
-  "exemple": "la ɖèfiɔ be",
-  "ref": "Genèse 17:7",
-  "statut": "attesté"
- },
- {
   "mot": "ɖè gɔ̃mè",
   "sens": "« sortir le fond » = expliquer",
   "exemple": "ne ɖè … gɔ̃mè na yèwo",
   "ref": "Marc 4:10",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖèka",
-  "sens": "un, une quarantaine, seul",
-  "exemple": "zè ɖèkaa",
-  "ref": "Marc 1:18",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖèkajɛ",
-  "sens": "jeune homme",
-  "exemple": "ɖèkajɛ nyèwo",
-  "ref": "Genèse 14:24",
-  "statut": "confirmé"
- },
- {
-  "mot": "ɖèkajɛvi",
-  "sens": "jeune garçon",
-  "exemple": "ne ènyè ŋutɔ kudo ɖèkajɛvi nyèa",
-  "ref": "Genèse 22:5",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖèka kpò",
-  "sens": "un seul",
-  "exemple": "wò ɖèka kpò ye nyi àmè jɔ̀jɔɛ",
-  "ref": "Genèse 7:1",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖèkatɔ",
-  "sens": "qui en a un seul",
-  "exemple": "Ne wò nyi ŋùkuvi ɖèkatɔ",
-  "ref": "Marc 9:47",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖèka-ɖèka",
-  "sens": "un à un, un par un",
-  "exemple": "le to jɛ̃gbɔ̃pewo ɖèka-ɖèka",
-  "ref": "Genèse 12:9",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖèkɔ̀",
-  "sens": "lever la tête, regarder vers",
-  "exemple": "e ɖèkɔ̀ kpɔ Sodɔ̀m ku Gòmɔrà",
-  "ref": "Genèse 19:28",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖekpe",
-  "sens": "aucun",
-  "exemple": "mì mu gbà wɔ̀ èvuɛ̃ ɖekpe ò",
-  "ref": "Genèse 19:7",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖekpekpe",
-  "sens": "chaque, tout, quelconque, n'importe quel",
-  "exemple": "gà ɖekpekpe gàmèa",
-  "ref": "Marc 3:11",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖekpe ŋutɔ",
-  "sens": "absolument aucun",
-  "exemple": "… gbà gblɔ̃ ènyà ɖekpe ŋutɔ na Yakɔb ò",
-  "ref": "Genèse 31:24",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖèkuku",
-  "sens": "supplication, prière",
-  "exemple": "Mù ɖèkuku na wò",
-  "ref": "Genèse 12:13",
   "statut": "attesté"
  },
  {
@@ -2765,38 +2856,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "ɖève",
-  "sens": "bien-aimé",
-  "exemple": "ɖève a",
-  "ref": "Marc 1:11",
-  "statut": "confirmé"
- },
- {
-  "mot": "ɖèvi",
-  "sens": "enfant",
-  "exemple": "ɖèvi ɖe ɖo àpe pòpo tèpe",
-  "ref": "Genèse 4:23",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖèvi mè",
-  "sens": "enfance",
-  "exemple": "So yebe ɖèvi mè ke",
-  "ref": "Marc 9:21",
-  "statut": "attesté"
- },
- {
   "mot": "ɖè vudo",
   "sens": "creuser un puits",
   "exemple": "be ènyè ye ɖè vudo kèa",
   "ref": "Genèse 21:30",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖewo",
-  "sens": "quelques",
-  "exemple": "Ŋùkèkè ɖewo yomè a",
-  "ref": "Marc 2:1",
   "statut": "attesté"
  },
  {
@@ -2961,13 +3024,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "ɖì ègbɔ",
-  "sens": "humilier ; ègbɔɖìamè : humiliation",
-  "exemple": "Mawu kpɔ àlekè wò ɖì ègbɔ mù ɖoa",
-  "ref": "Genèse 31:42",
-  "statut": "confirmé"
- },
- {
   "mot": "ɖìnyi",
   "sens": "puissant, illustre, respecté, honorable",
   "exemple": "àsàfɔ̀cɛ̀ ɖìnyi ɖe",
@@ -2979,6 +3035,13 @@
   "sens": "parcourir, se promener ; ɖìnàsà : planer, se mouvoir",
   "exemple": "Mù la ɖìsà to àlɛ̃ha kpata mè",
   "ref": "Genèse 30:32",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖì ègbɔ",
+  "sens": "humilier ; ègbɔɖìamè : humiliation",
+  "exemple": "Mawu kpɔ àlekè wò ɖì ègbɔ mù ɖoa",
+  "ref": "Genèse 31:42",
   "statut": "confirmé"
  },
  {
@@ -2994,6 +3057,83 @@
   "exemple": "ɖo",
   "ref": "Genèse 1:1",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ɖodu",
+  "sens": "ensemble, aussi",
+  "exemple": "kèwo nyi àmèjrowoa ɖodu",
+  "ref": "Genèse 17:26-27",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖoɖa",
+  "sens": "au loin, là-bas",
+  "exemple": "e kpɔ tèpea ɖoɖa",
+  "ref": "Genèse 22:4",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖoɖa lè àzɔ̀ge",
+  "sens": "au loin",
+  "exemple": "… ènu kè le jɔ̀ a ɖoɖa lè àzɔ̀ge",
+  "ref": "Marc 15:40",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖoɖo",
+  "sens": "disposition, ordre, création, coutume, règle",
+  "exemple": "lè Tɔhonɔ̀ be ɖoɖowo ji",
+  "ref": "Genèse 6:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖokoe",
+  "sens": "soi, soi-même",
+  "exemple": "Hlùɛ̃ ɖokoe wò gã",
+  "ref": "Marc 15:30",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖokoewo",
+  "sens": "toi-même",
+  "exemple": "sɔ ɖokoewo fiɔ",
+  "ref": "Marc 1:44",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖoŋù",
+  "sens": "se souvenir, penser à",
+  "exemple": "Mì mu gbà ɖoŋù",
+  "ref": "Marc 8:18",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖoŋùku … ji",
+  "sens": "se souvenir de",
+  "exemple": "e ɖoŋùku Abràham ji",
+  "ref": "Genèse 19:29",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖotè",
+  "sens": "mettre debout, tenir prêt",
+  "exemple": "wo ne sɔ … ɖotè",
+  "ref": "Marc 3:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖoto",
+  "sens": "écouter",
+  "exemple": "Abràm ɖoto Saraì be ètopòɖoa",
+  "ref": "Genèse 16:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖovò",
+  "sens": "à part",
+  "exemple": "Abràham ɖè àlɛ̃nɔvi adrɛ̃ ɖovò",
+  "ref": "Genèse 21:28",
+  "statut": "attesté"
  },
  {
   "mot": "ɖo àdã",
@@ -3045,41 +3185,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "ɖodu",
-  "sens": "ensemble, aussi",
-  "exemple": "kèwo nyi àmèjrowoa ɖodu",
-  "ref": "Genèse 17:26-27",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖoɖa",
-  "sens": "au loin, là-bas",
-  "exemple": "e kpɔ tèpea ɖoɖa",
-  "ref": "Genèse 22:4",
-  "statut": "confirmé"
- },
- {
-  "mot": "ɖoɖa lè àzɔ̀ge",
-  "sens": "au loin",
-  "exemple": "… ènu kè le jɔ̀ a ɖoɖa lè àzɔ̀ge",
-  "ref": "Marc 15:40",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖoɖo",
-  "sens": "disposition, ordre, création, coutume, règle",
-  "exemple": "lè Tɔhonɔ̀ be ɖoɖowo ji",
-  "ref": "Genèse 6:12",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖo e be",
-  "sens": "avoir à",
-  "exemple": "mù ɖo e be ma tu sì na …",
-  "ref": "Genèse 22:17",
-  "statut": "attesté"
- },
- {
   "mot": "ɖo èkpe",
   "sens": "sceller, confirmer",
   "exemple": "ma sɔ ɖo èkpe zòɖùɖu",
@@ -3091,13 +3196,6 @@
   "sens": "« poser la pierre dessus », confirmer, garantir",
   "exemple": "… be vi ŋusùawo ɖo èkpe ji na Abràham",
   "ref": "Genèse 23:20",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖo e ŋuti",
-  "sens": "répondre",
-  "exemple": "Wò ɖo ènu ɖe la ɖo e ŋuti …",
-  "ref": "Marc 14:60",
   "statut": "attesté"
  },
  {
@@ -3143,24 +3241,24 @@
   "statut": "attesté"
  },
  {
+  "mot": "ɖo e be",
+  "sens": "avoir à",
+  "exemple": "mù ɖo e be ma tu sì na …",
+  "ref": "Genèse 22:17",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖo e ŋuti",
+  "sens": "répondre",
+  "exemple": "Wò ɖo ènu ɖe la ɖo e ŋuti …",
+  "ref": "Marc 14:60",
+  "statut": "attesté"
+ },
+ {
   "mot": "ɖo ji",
   "sens": "s'ajouter",
   "exemple": "Mì jì ɖo ji",
   "ref": "Genèse 1:28",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖokoe",
-  "sens": "soi, soi-même",
-  "exemple": "Hlùɛ̃ ɖokoe wò gã",
-  "ref": "Marc 15:30",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖokoewo",
-  "sens": "toi-même",
-  "exemple": "sɔ ɖokoewo fiɔ",
-  "ref": "Marc 1:44",
   "statut": "attesté"
  },
  {
@@ -3199,13 +3297,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "ɖoŋù",
-  "sens": "se souvenir, penser à",
-  "exemple": "Mì mu gbà ɖoŋù",
-  "ref": "Marc 8:18",
-  "statut": "attesté"
- },
- {
   "mot": "ɖo ŋùkɔ̀",
   "sens": "mettre devant",
   "exemple": "… sumɔ̃vi nyɔ̃nù èvèawo ku woabe èviawo ɖo ŋùkɔ̀",
@@ -3224,13 +3315,6 @@
   "sens": "« poser l'œil sur », se souvenir, se souvenir de, rappeler",
   "exemple": "Mawu ɖo ŋùkuvi Raxɛ̀l ji",
   "ref": "Genèse 30:22",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖoŋùku … ji",
-  "sens": "se souvenir de",
-  "exemple": "e ɖoŋùku Abràham ji",
-  "ref": "Genèse 19:29",
   "statut": "attesté"
  },
  {
@@ -3255,31 +3339,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "ɖotè",
-  "sens": "mettre debout, tenir prêt",
-  "exemple": "wo ne sɔ … ɖotè",
-  "ref": "Marc 3:9",
-  "statut": "attesté"
- },
- {
   "mot": "ɖo tèpe",
   "sens": "avoir une place, une propriété",
   "exemple": "eye mìa ɖo tèpe ne mìa ɖokoe",
   "ref": "Genèse 34:10",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖoto",
-  "sens": "écouter",
-  "exemple": "Abràm ɖoto Saraì be ètopòɖoa",
-  "ref": "Genèse 16:2",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖovò",
-  "sens": "à part",
-  "exemple": "Abràham ɖè àlɛ̃nɔvi adrɛ̃ ɖovò",
-  "ref": "Genèse 21:28",
   "statut": "attesté"
  },
  {
@@ -3301,6 +3364,13 @@
   "sens": "à la place de X, pour X",
   "exemple": "ɖo Abɛ̀l tèpe",
   "ref": "Genèse 4:25",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖo (è)to",
+  "sens": "prêter l'oreille",
+  "exemple": "Mì Lemèk be èsrɔ̃wo mì ɖoto mù",
+  "ref": "Genèse 4:23",
   "statut": "attesté"
  },
  {
@@ -3334,15 +3404,8 @@
  {
   "mot": "ɖo … ɖo … ŋuti",
   "sens": "avoir contre",
-  "exemple": "ne mì ɖo ènu ɖe ɖo àmè ɖe …",
+  "exemple": "… ne mì ɖo ènu ɖe ɖo àmè ɖe ŋutia …",
   "ref": "Marc 11:25",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖo (è)to",
-  "sens": "prêter l'oreille",
-  "exemple": "Mì Lemèk be èsrɔ̃wo mì ɖoto mù",
-  "ref": "Genèse 4:23",
   "statut": "attesté"
  },
  {
@@ -3402,13 +3465,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "ɖɔ ku",
-  "sens": "se remplir de, être plein de",
-  "exemple": "Èsìwo ne ɖɔ ku",
-  "ref": "Genèse 1:20",
-  "statut": "attesté"
- },
- {
   "mot": "ɖɔ̀lì",
   "sens": "changer, transvaser",
   "exemple": "e ɖɔ̀lì àwòbanu nyèwo zè èwo",
@@ -3423,31 +3479,17 @@
   "statut": "attesté"
  },
  {
+  "mot": "ɖɔ ku",
+  "sens": "se remplir de, être plein de",
+  "exemple": "Èsìwo ne ɖɔ ku",
+  "ref": "Genèse 1:20",
+  "statut": "attesté"
+ },
+ {
   "mot": "ɖù",
   "sens": "manger, mordre, « manger », fêter",
   "exemple": "Herod le ɖù yebe jìgbèzã",
   "ref": "Marc 6:21",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖù àɖuklui",
-  "sens": "grincer des dents",
-  "exemple": "eye e ɖùnà àɖuklui",
-  "ref": "Marc 9:18",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖù àgbè",
-  "sens": "« manger la vie », jouir de la vie",
-  "exemple": "ne wò ɖù àgbè lè àpo sĩsĩ mè …",
-  "ref": "Genèse 15:15",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖù àzã",
-  "sens": "célébrer une fête, faire la fête",
-  "exemple": "Abràham ɖù àzã gã ɖe",
-  "ref": "Genèse 21:8",
   "statut": "attesté"
  },
  {
@@ -3458,45 +3500,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "ɖù ɖase",
-  "sens": "témoigner",
-  "exemple": "ɖù àjè ɖase so Yesù ŋuti",
-  "ref": "Marc 14:56",
-  "statut": "attesté"
- },
- {
   "mot": "ɖùɖu",
   "sens": "le fait de manger, nourriture, repas, « manger » = régner",
   "exemple": "ènu ɖekpekpe kè nyi ɖùɖua",
   "ref": "Genèse 6:21",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖù ècrɔ̃",
-  "sens": "hériter",
-  "exemple": "Àmè kè la ɖù ècrɔ̃a",
-  "ref": "Marc 12:7",
-  "statut": "confirmé"
- },
- {
-  "mot": "ɖù ècrɔ̃nu",
-  "sens": "hériter, « manger l'héritage »",
-  "exemple": "… àxomè tɔ ɖèka ɖo la ɖù ècrɔ̃nu nyè",
-  "ref": "Genèse 15:3",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖù ènu",
-  "sens": "manger",
-  "exemple": "le ɖù ènu",
-  "ref": "Marc 2:15",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖù èwè",
-  "sens": "danser",
-  "exemple": "tɔ èwè ɖùɖu",
-  "ref": "Marc 6:22",
   "statut": "attesté"
  },
  {
@@ -3511,13 +3518,6 @@
   "sens": "vaincre",
   "exemple": "eye wò ɖùji",
   "ref": "Genèse 32:29",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖù kpɔ̀tɔ̀",
-  "sens": "restes du repas",
-  "exemple": "kpɔ̃nɔ ku tɔ̀mèlã kèwo àmèawo ɖù kpɔ̀tɔ̀a",
-  "ref": "Marc 6:43",
   "statut": "attesté"
  },
  {
@@ -3549,6 +3549,69 @@
   "statut": "attesté"
  },
  {
+  "mot": "ɖù àɖuklui",
+  "sens": "grincer des dents",
+  "exemple": "eye e ɖùnà àɖuklui",
+  "ref": "Marc 9:18",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖù àgbè",
+  "sens": "« manger la vie », jouir de la vie",
+  "exemple": "ne wò ɖù àgbè lè àpo sĩsĩ mè …",
+  "ref": "Genèse 15:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖù àzã",
+  "sens": "célébrer une fête, faire la fête",
+  "exemple": "Abràham ɖù àzã gã ɖe",
+  "ref": "Genèse 21:8",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖù ɖase",
+  "sens": "témoigner",
+  "exemple": "ɖù àjè ɖase so Yesù ŋuti",
+  "ref": "Marc 14:56",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖù ècrɔ̃",
+  "sens": "hériter",
+  "exemple": "Àmè kè la ɖù ècrɔ̃a",
+  "ref": "Marc 12:7",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖù ècrɔ̃nu",
+  "sens": "hériter, « manger l'héritage »",
+  "exemple": "… àxomè tɔ ɖèka ɖo la ɖù ècrɔ̃nu nyè",
+  "ref": "Genèse 15:3",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖù ènu",
+  "sens": "manger",
+  "exemple": "le ɖù ènu",
+  "ref": "Marc 2:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖù èwè",
+  "sens": "danser",
+  "exemple": "tɔ èwè ɖùɖu",
+  "ref": "Marc 6:22",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖù kpɔ̀tɔ̀",
+  "sens": "restes du repas",
+  "exemple": "kpɔ̃nɔ ku tɔ̀mèlã kèwo àmèawo ɖù kpɔ̀tɔ̀a",
+  "ref": "Marc 6:43",
+  "statut": "attesté"
+ },
+ {
   "mot": "ɖù … ji",
   "sens": "dominer, « manger sur », vaincre, l'emporter sur, « manger sur » = dominer",
   "exemple": "Mì ɖù … ji",
@@ -3567,6 +3630,13 @@
   "sens": "le, la",
   "exemple": "le ɖo èto è",
   "ref": "Marc 1:22",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èbli",
+  "sens": "maïs, céréale",
+  "exemple": "Cucugbãa, èblitia tona",
+  "ref": "Marc 4:28",
   "statut": "attesté"
  },
  {
@@ -3622,7 +3692,7 @@
   "mot": "èdɔ̀",
   "sens": "maladie",
   "exemple": "do èdɔ̀",
-  "ref": "Cantique des cantiques 5:6-10",
+  "ref": "Cantique des cantiques 5:8",
   "statut": "attesté"
  },
  {
@@ -3675,17 +3745,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "èɖe ji",
-  "sens": "sur une autre",
-  "exemple": "… ɖèka ŋutɔ mu la kpɔ̀tɔ̀ lè èɖe ji",
-  "ref": "Marc 13:2",
-  "statut": "attesté"
- },
- {
   "mot": "èɖewo … èbuwo",
   "sens": "les uns … les autres",
   "exemple": "Wo pò èɖewo, wù èbuwo",
   "ref": "Marc 12:5",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èɖe ji",
+  "sens": "sur une autre",
+  "exemple": "… ɖèka ŋutɔ mu la kpɔ̀tɔ̀ lè èɖe ji",
+  "ref": "Marc 13:2",
   "statut": "attesté"
  },
  {
@@ -3710,17 +3780,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "èfĩ fìfi",
-  "sens": "vol, « voler un vol »",
-  "exemple": "… gbɔ nyèa, la nyi èfĩ fìfi be nyà",
-  "ref": "Genèse 30:33",
-  "statut": "attesté"
- },
- {
   "mot": "èfìɔ",
   "sens": "roi",
   "exemple": "Vɔ̀a, Sinèa be èfìɔ Àmàràfɛ̀l be hùenua",
   "ref": "Genèse 14:1-2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èfĩ fìfi",
+  "sens": "vol, « voler un vol »",
+  "exemple": "… gbɔ nyèa, la nyi èfĩ fìfi be nyà",
+  "ref": "Genèse 30:33",
   "statut": "attesté"
  },
  {
@@ -3745,6 +3815,20 @@
   "statut": "confirmé"
  },
  {
+  "mot": "èfũlò",
+  "sens": "souffrance, peine",
+  "exemple": "… yɔ ɛ̀ be Bɛn-Onì, kè gɔ̃mè nyi èfũlò-vi",
+  "ref": "Genèse 35:18",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èfume",
+  "sens": "poilu, « dans les poils »",
+  "exemple": "Vɔ̀, Esaò fòfo nyèa, èfume be nyi",
+  "ref": "Genèse 27:11",
+  "statut": "attesté"
+ },
+ {
   "mot": "èfu gɛ̃",
   "sens": "avorter",
   "exemple": "… ɖe be èfu mu gɛ̃ kpɔ ò !",
@@ -3763,20 +3847,6 @@
   "sens": "souffrance endurée",
   "exemple": "lè àyà ku èfũ kpekpe",
   "ref": "Genèse 5:29",
-  "statut": "attesté"
- },
- {
-  "mot": "èfũlò",
-  "sens": "souffrance, peine",
-  "exemple": "… yɔ ɛ̀ be Bɛn-Onì, kè gɔ̃mè nyi èfũlò-vi",
-  "ref": "Genèse 35:18",
-  "statut": "attesté"
- },
- {
-  "mot": "èfume",
-  "sens": "poilu, « dans les poils »",
-  "exemple": "Vɔ̀, Esaò fòfo nyèa, èfume be nyi",
-  "ref": "Genèse 27:11",
   "statut": "attesté"
  },
  {
@@ -3829,17 +3899,31 @@
   "statut": "attesté"
  },
  {
-  "mot": "ègbè dodo",
-  "sens": "langue, manière de parler",
-  "exemple": "ànyigbã kpata be ègbè dodoa",
-  "ref": "Genèse 11:9",
-  "statut": "attesté"
- },
- {
   "mot": "ègbèdodo",
   "sens": "langue",
   "exemple": "sɔ zɔ̃ woabe hɛ̃nuwo kudo woabe ègbèdodowo ji",
   "ref": "Genèse 10:20",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ègbèjinɔ̀nɔ",
+  "sens": "fidélité",
+  "exemple": "lɔ̃lɔ̃ ku ègbèjinɔ̀nɔ",
+  "ref": "Genèse 24:27",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ègbemè",
+  "sens": "brousse, nature sauvage",
+  "exemple": "Ègbemè be àmàkpawo la nyi àpo ènuɖùɖu",
+  "ref": "Genèse 3:18",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ègbè dodo",
+  "sens": "langue, manière de parler",
+  "exemple": "ànyigbã kpata be ègbè dodoa",
+  "ref": "Genèse 11:9",
   "statut": "attesté"
  },
  {
@@ -3855,13 +3939,6 @@
   "exemple": "eye ŋuti wo gblɔ̃nà egbè egbè be",
   "ref": "Genèse 22:14",
   "statut": "attesté"
- },
- {
-  "mot": "ègbèjinɔ̀nɔ",
-  "sens": "fidélité",
-  "exemple": "lɔ̃lɔ̃ ku ègbèjinɔ̀nɔ",
-  "ref": "Genèse 24:27",
-  "statut": "confirmé"
  },
  {
   "mot": "ègbe mumu",
@@ -3889,6 +3966,13 @@
   "sens": "chèvre",
   "exemple": "… wò, àlo ègbɔnɔ wò ɖe be èfu mu …",
   "ref": "Genèse 31:38",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èglì",
+  "sens": "mur (èglìkpa : rempart)",
+  "exemple": "Èglìkpaa ɖiatɔ kèawo",
+  "ref": "Cantique des cantiques 5:7",
   "statut": "attesté"
  },
  {
@@ -3924,6 +4008,13 @@
   "sens": "groupe",
   "exemple": "lè èhasòso vòvò mè",
   "ref": "Marc 6:39",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èhã",
+  "sens": "porc, cochon",
+  "exemple": "Èhãwo be èha gã ɖe",
+  "ref": "Marc 5:11",
   "statut": "confirmé"
  },
  {
@@ -3997,10 +4088,24 @@
   "statut": "attesté"
  },
  {
-  "mot": "e ji",
-  "sens": "sur elle",
-  "exemple": "to e jia",
-  "ref": "Genèse 16:2",
+  "mot": "èjìmè",
+  "sens": "cœur, intérieur",
+  "exemple": "Mù wɔ̀ ekèa ku èjìmè kɔ̀kɔ̀ɛ",
+  "ref": "Genèse 20:5",
+  "statut": "attesté"
+ },
+ {
+  "mot": "Ejiptètɔ",
+  "sens": "Égyptien, Égyptienne",
+  "exemple": "E ɖo sumɔ̃vi nyɔ̃nù Ejiptètɔ",
+  "ref": "Genèse 16:1",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èji-hũitɔ",
+  "sens": "Très-Haut, « celui d'en haut »",
+  "exemple": "E nyi Mawu èji-hũitɔa be hũbonɔ",
+  "ref": "Genèse 14:18",
   "statut": "attesté"
  },
  {
@@ -4018,31 +4123,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "èjìmè",
-  "sens": "cœur, intérieur",
-  "exemple": "Mù wɔ̀ ekèa ku èjìmè kɔ̀kɔ̀ɛ",
-  "ref": "Genèse 20:5",
-  "statut": "attesté"
- },
- {
-  "mot": "Ejiptètɔ",
-  "sens": "Égyptien, Égyptienne",
-  "exemple": "E ɖo sumɔ̃vi nyɔ̃nù Ejiptètɔ",
-  "ref": "Genèse 16:1",
-  "statut": "attesté"
- },
- {
   "mot": "èjì tìtri",
   "sens": "dureté de cœur",
   "exemple": "so woabe mà xɔ̀sè ku èjì tìtri ŋuti",
   "ref": "Marc 16:14",
-  "statut": "attesté"
- },
- {
-  "mot": "èji-hũitɔ",
-  "sens": "Très-Haut, « celui d'en haut »",
-  "exemple": "E nyi Mawu èji-hũitɔa be hũbonɔ",
-  "ref": "Genèse 14:18",
   "statut": "attesté"
  },
  {
@@ -4270,6 +4354,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "ekèa ŋuti",
+  "sens": "c’est pourquoi, à cause de cela",
+  "exemple": "Ekèa ŋuti ye ŋusù la gble ètɔa …",
+  "ref": "Genèse 2:24",
+  "statut": "confirmé"
+ },
+ {
   "mot": "èkɛ̃tɔ",
   "sens": "ennemi",
   "exemple": "Àpo jìjimèviwo la xɔ̀ woabe èkɛ̃tɔwo be èdù",
@@ -4396,13 +4487,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "èku ke … ku",
-  "sens": "mourir de mort, tournure d'insistance",
-  "exemple": "nya be èku ke wò la ku",
-  "ref": "Genèse 20:7",
-  "statut": "attesté"
- },
- {
   "mot": "èkusɛ̃sɛ̃",
   "sens": "fruit",
   "exemple": "eye woabe èkusɛ̃sɛ̃wo nyɔ ne woa ɖù a",
@@ -4410,17 +4494,17 @@
   "statut": "attesté"
  },
  {
+  "mot": "èku ke … ku",
+  "sens": "mourir de mort, tournure d'insistance",
+  "exemple": "nya be èku ke wò la ku",
+  "ref": "Genèse 20:7",
+  "statut": "attesté"
+ },
+ {
   "mot": "èlã",
   "sens": "animal, chair, viande, bête, muscle",
   "exemple": "lè èlãha gomè",
   "ref": "Genèse 13:2",
-  "statut": "attesté"
- },
- {
-  "mot": "èlã ɖù kpɔ̀tɛ",
-  "sens": "reste de ce qu'une bête sauvage a mangé",
-  "exemple": "… mu sɔ èlã ɖù kpɔ̀tɛ ɖe va na …",
-  "ref": "Genèse 31:39",
   "statut": "attesté"
  },
  {
@@ -4443,6 +4527,20 @@
   "exemple": "E va trɔ èlãkpa gã ɖe be àpetɔ",
   "ref": "Genèse 26:14",
   "statut": "confirmé"
+ },
+ {
+  "mot": "èlãvi",
+  "sens": "petit poisson, petit animal",
+  "exemple": "Èlãvi wuiwli ɖewo cã lè woa si",
+  "ref": "Marc 8:7",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èlã ɖù kpɔ̀tɛ",
+  "sens": "reste de ce qu'une bête sauvage a mangé",
+  "exemple": "… mu sɔ èlã ɖù kpɔ̀tɛ ɖe va na …",
+  "ref": "Genèse 31:39",
+  "statut": "attesté"
  },
  {
   "mot": "èlã kuku",
@@ -4473,13 +4571,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "e mè kpɔkpɔ",
-  "sens": "bienveillance, faveur",
-  "exemple": "… ègbèjinɔ̀nɔ kudo e mè kpɔkpɔ kè wò wɔ̀ …",
-  "ref": "Genèse 32:11",
-  "statut": "attesté"
- },
- {
   "mot": "èmìɔ̃",
   "sens": "gauche",
   "exemple": "ɖùsimè àlo èmìɔ̃mè",
@@ -4497,7 +4588,7 @@
   "mot": "èmɔ",
   "sens": "chemin, manière",
   "exemple": "wo sɔna èdɔ̀nɔ̀wo ɖo èmɔwo to",
-  "ref": "Marc 6:55",
+  "ref": "Marc 6:56",
   "statut": "attesté"
  },
  {
@@ -4505,6 +4596,13 @@
   "sens": "chemin, possibilité, place",
   "exemple": "gbɔ̃jɛ̃ lè èmɔ̃a ji",
   "ref": "Genèse 13:3",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èmɔ̃nu",
+  "sens": "ouverture",
+  "exemple": "Fifìa èmɔ̃nu ɖèɖe lè",
+  "ref": "Genèse 11:6",
   "statut": "attesté"
  },
  {
@@ -4519,13 +4617,6 @@
   "sens": "entrée",
   "exemple": "lè àɖakàhũa be èmɔ̃ nu",
   "ref": "Genèse 8:9",
-  "statut": "attesté"
- },
- {
-  "mot": "èmɔ̃nu",
-  "sens": "ouverture",
-  "exemple": "Fifìa èmɔ̃nu ɖèɖe lè",
-  "ref": "Genèse 11:6",
   "statut": "attesté"
  },
  {
@@ -4571,24 +4662,10 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ènu ɖekpekpe",
-  "sens": "n'importe quelle chose",
-  "exemple": "ènu ɖekpekpe ènu kè mì la biɔ Mawu",
-  "ref": "Marc 11:24",
-  "statut": "attesté"
- },
- {
   "mot": "ènuɖùɖu",
   "sens": "nourriture",
   "exemple": "ekèawo ye la nyi mìabe ènuɖùɖu",
   "ref": "Genèse 1:29",
-  "statut": "attesté"
- },
- {
-  "mot": "ènu ɖùɖu",
-  "sens": "« chose, nourriture, repas",
-  "exemple": "ènu ɖùɖu",
-  "ref": "Marc 2:26",
   "statut": "attesté"
  },
  {
@@ -4603,13 +4680,6 @@
   "sens": "enseignement",
   "exemple": "Yesù gbà tɔ ènufiɔfiɔ",
   "ref": "Marc 4:1",
-  "statut": "attesté"
- },
- {
-  "mot": "ènu kèwo",
-  "sens": "les choses que",
-  "exemple": "ènu kèwo kpata be wɔ̀a",
-  "ref": "Genèse 1:31",
   "statut": "attesté"
  },
  {
@@ -4634,24 +4704,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "ènu nana",
-  "sens": "cadeau, chose donnée",
-  "exemple": "ènu nana kè wo cã ɖɛ na Mawu …",
-  "ref": "Marc 7:11-12",
-  "statut": "attesté"
- },
- {
   "mot": "ènunana",
   "sens": "cadeau",
   "exemple": "wò la lɔ̃-xɔ̀ ènunana nyèwo",
   "ref": "Genèse 33:10",
-  "statut": "attesté"
- },
- {
-  "mot": "ènu nɔ̀ àmèsi",
-  "sens": "bien, possession",
-  "exemple": "ènu nɔ̀ àmèsiwo le sùgbɔ na ɛ̀",
-  "ref": "Genèse 26:13",
   "statut": "attesté"
  },
  {
@@ -4676,6 +4732,48 @@
   "statut": "attesté"
  },
  {
+  "mot": "ènuwo",
+  "sens": "biens",
+  "exemple": "la hlà yebe ènuwo",
+  "ref": "Marc 3:27",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ènu ɖekpekpe",
+  "sens": "n'importe quelle chose",
+  "exemple": "ènu ɖekpekpe ènu kè mì la biɔ Mawu",
+  "ref": "Marc 11:24",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ènu ɖùɖu",
+  "sens": "« chose, nourriture, repas",
+  "exemple": "ènu ɖùɖu",
+  "ref": "Marc 2:26",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ènu kèwo",
+  "sens": "les choses que",
+  "exemple": "ènu kèwo kpata be wɔ̀a",
+  "ref": "Genèse 1:31",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ènu nana",
+  "sens": "cadeau, chose donnée",
+  "exemple": "ènu nana kè wo cã ɖɛ na Mawu …",
+  "ref": "Marc 7:11-12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ènu nɔ̀ àmèsi",
+  "sens": "bien, possession",
+  "exemple": "ènu nɔ̀ àmèsiwo le sùgbɔ na ɛ̀",
+  "ref": "Genèse 26:13",
+  "statut": "attesté"
+ },
+ {
   "mot": "ènu sia ènu",
   "sens": "chaque chose, tout, toute chose",
   "exemple": "ènu sia ènu lè àsi nyè",
@@ -4688,13 +4786,6 @@
   "exemple": "Petrò tɔ ènu tàta",
   "ref": "Marc 14:71",
   "statut": "confirmé"
- },
- {
-  "mot": "ènuwo",
-  "sens": "biens",
-  "exemple": "la hlà yebe ènuwo",
-  "ref": "Marc 3:27",
-  "statut": "attesté"
  },
  {
   "mot": "ènyà",
@@ -4816,17 +4907,24 @@
   "statut": "attesté"
  },
  {
-  "mot": "èsɔ kpovè",
-  "sens": "chameau",
-  "exemple": "Sumɔvia sɔ èsɔ kpovè èwo",
-  "ref": "Genèse 24:10",
-  "statut": "attesté"
- },
- {
   "mot": "èsɔkpovènɔ̀",
   "sens": "chameau",
   "exemple": "… kplɔ̀ èvia ku èsrɔ̃awo ɖo èsɔkpovènɔ̀wo ji jo",
   "ref": "Genèse 31:17",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èsɔ-àkɛtɛ",
+  "sens": "âne",
+  "exemple": "èsɔ-àkɛtɛwo",
+  "ref": "Genèse 12:16",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èsɔ kpovè",
+  "sens": "chameau",
+  "exemple": "Sumɔvia sɔ èsɔ kpovè èwo",
+  "ref": "Genèse 24:10",
   "statut": "attesté"
  },
  {
@@ -4835,13 +4933,6 @@
   "exemple": "kudo èsɔ kpovènɔ̀wo",
   "ref": "Genèse 12:16",
   "statut": "confirmé"
- },
- {
-  "mot": "èsɔ-àkɛtɛ",
-  "sens": "âne",
-  "exemple": "èsɔ-àkɛtɛwo",
-  "ref": "Genèse 12:16",
-  "statut": "attesté"
  },
  {
   "mot": "èsrɔ̃",
@@ -4872,17 +4963,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "èta mè",
-  "sens": "dans la tête",
-  "exemple": "wo le bù èta mè",
-  "ref": "Marc 2:6",
-  "statut": "attesté"
- },
- {
   "mot": "ètamè",
   "sens": "intérieur de la tête",
   "exemple": "wo bù ètamè so ènu kè wo la …",
   "ref": "Marc 15:1",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èta mè",
+  "sens": "dans la tête",
+  "exemple": "wo le bù èta mè",
+  "ref": "Marc 2:6",
   "statut": "attesté"
  },
  {
@@ -4907,13 +4998,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "èto mè",
-  "sens": "dans la montagne, une grotte",
-  "exemple": "eye e sò àxue ɖo èto mè",
-  "ref": "Genèse 19:30",
-  "statut": "attesté"
- },
- {
   "mot": "ètopòɖotɔ",
   "sens": "conseiller, « celui qui donne l'avis »",
   "exemple": "ku yebe ètopòɖotɔ Àhuzàt",
@@ -4926,6 +5010,13 @@
   "exemple": "ku ètoyɔvia Saraì",
   "ref": "Genèse 11:31",
   "statut": "confirmé"
+ },
+ {
+  "mot": "èto mè",
+  "sens": "dans la montagne, une grotte",
+  "exemple": "eye e sò àxue ɖo èto mè",
+  "ref": "Genèse 19:30",
+  "statut": "attesté"
  },
  {
   "mot": "ètɔ̃",
@@ -4998,13 +5089,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "èvè takpo",
-  "sens": "100",
-  "exemple": "… èkà èwì vɔ èvè takpo ci woèvè (912)",
-  "ref": "Genèse 5:8",
-  "statut": "attesté"
- },
- {
   "mot": "èvè-èvè",
   "sens": "deux par deux",
   "exemple": "Sɔ ènu àgbèagbèwo ku ŋutilãwo kpata be èvè-èvè",
@@ -5012,17 +5096,17 @@
   "statut": "attesté"
  },
  {
+  "mot": "èvè takpo",
+  "sens": "100",
+  "exemple": "… èkà èwì vɔ èvè takpo ci woèvè (912)",
+  "ref": "Genèse 5:8",
+  "statut": "attesté"
+ },
+ {
   "mot": "èvi",
   "sens": "enfant",
   "exemple": "lè èvijìji be gàmè",
   "ref": "Genèse 3:16",
-  "statut": "attesté"
- },
- {
-  "mot": "èvi jìji",
-  "sens": "enfantement",
-  "exemple": "e na ɛ̀ èvi jìji mɔnu",
-  "ref": "Genèse 29:31",
   "statut": "attesté"
  },
  {
@@ -5037,6 +5121,13 @@
   "sens": "sage-femme",
   "exemple": "èvijìtɔa gblɔ̃ na ɛ̀ be",
   "ref": "Genèse 35:17",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èvi jìji",
+  "sens": "enfantement",
+  "exemple": "e na ɛ̀ èvi jìji mɔnu",
+  "ref": "Genèse 29:31",
   "statut": "attesté"
  },
  {
@@ -5089,24 +5180,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "e vɔ̀",
-  "sens": "c'est fini, ça suffit",
-  "exemple": "… kpɔ ɖo e mè na mù kpòa, e …",
-  "ref": "Genèse 33:15",
-  "statut": "attesté"
- },
- {
   "mot": "èvuɛ̃",
   "sens": "le mal, mal",
   "exemple": "woa wɔ̀ èvuɛ̃",
   "ref": "Marc 3:4",
-  "statut": "attesté"
- },
- {
-  "mot": "èvuɛ̃ susu",
-  "sens": "pensée mauvaise",
-  "exemple": "mu jìjɔ èvuɛ̃ susu òa",
-  "ref": "Genèse 6:5",
   "statut": "attesté"
  },
  {
@@ -5117,6 +5194,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "èvuɛ̃ susu",
+  "sens": "pensée mauvaise",
+  "exemple": "mu jìjɔ èvuɛ̃ susu òa",
+  "ref": "Genèse 6:5",
+  "statut": "attesté"
+ },
+ {
   "mot": "èwè",
   "sens": "soleil",
   "exemple": "èwè ɖoxɔ̀",
@@ -5124,17 +5208,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "èwè ɖo èxɔ̀",
-  "sens": "« le soleil entre dans la maison », se coucher",
-  "exemple": "Ekè èwèa le ɖo èxɔ̀a",
-  "ref": "Genèse 15:12",
-  "statut": "attesté"
- },
- {
   "mot": "èwèzɛ̃pe",
   "sens": "est",
   "exemple": "le Àsirìa be èwèzɛ̃pe",
   "ref": "Genèse 2:14",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èwè ɖo èxɔ̀",
+  "sens": "« le soleil entre dans la maison », se coucher",
+  "exemple": "Ekè èwèa le ɖo èxɔ̀a",
+  "ref": "Genèse 15:12",
   "statut": "attesté"
  },
  {
@@ -5201,20 +5285,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "e ye",
-  "sens": "lui",
-  "exemple": "e ye ku èviawo",
-  "ref": "Genèse 7:7",
-  "statut": "attesté"
- },
- {
-  "mot": "e yomè",
-  "sens": "derrière lui, après, après lui, ensuite",
-  "exemple": "Eye e yomè a",
-  "ref": "Genèse 1:6",
-  "statut": "attesté"
- },
- {
   "mot": "èyɔ̀",
   "sens": "tombe",
   "exemple": "to lè èyɔ̀dowo mè",
@@ -5271,6 +5341,48 @@
   "statut": "attesté"
  },
  {
+  "mot": "èzũ",
+  "sens": "injure, insulte (zũ : injurier)",
+  "exemple": "Èzũ kè wo le zũ na mù a",
+  "ref": "Genèse 16:5",
+  "statut": "attesté"
+ },
+ {
+  "mot": "e ji",
+  "sens": "sur elle",
+  "exemple": "to e jia",
+  "ref": "Genèse 16:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "e mè kpɔkpɔ",
+  "sens": "bienveillance, faveur",
+  "exemple": "… ègbèjinɔ̀nɔ kudo e mè kpɔkpɔ kè wò wɔ̀ …",
+  "ref": "Genèse 32:11",
+  "statut": "attesté"
+ },
+ {
+  "mot": "e vɔ̀",
+  "sens": "c'est fini, ça suffit",
+  "exemple": "… kpɔ ɖo e mè na mù kpòa, e vɔ̀",
+  "ref": "Genèse 33:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "e ye",
+  "sens": "lui",
+  "exemple": "e ye ku èviawo",
+  "ref": "Genèse 7:7",
+  "statut": "attesté"
+ },
+ {
+  "mot": "e yomè",
+  "sens": "derrière lui, après, après lui, ensuite",
+  "exemple": "Eye e yomè a",
+  "ref": "Genèse 1:6",
+  "statut": "attesté"
+ },
+ {
   "mot": "fa",
   "sens": "être frais",
   "exemple": "Àmè kèa la fa àkɔ na mi",
@@ -5299,13 +5411,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "fã àvi",
-  "sens": "pleurer",
-  "exemple": "le fã àvi",
-  "ref": "Marc 5:38",
-  "statut": "attesté"
- },
- {
   "mot": "fàfa",
   "sens": "fraîcheur, paix, ombre",
   "exemple": "fàfa ku zòzo",
@@ -5317,6 +5422,13 @@
   "sens": "prier",
   "exemple": "fãkue na ɛ̀",
   "ref": "Marc 5:18",
+  "statut": "attesté"
+ },
+ {
+  "mot": "fã àvi",
+  "sens": "pleurer",
+  "exemple": "le fã àvi",
+  "ref": "Marc 5:38",
   "statut": "attesté"
  },
  {
@@ -5355,17 +5467,24 @@
   "statut": "attesté"
  },
  {
-  "mot": "fìã àjɔ̀gbè",
-  "sens": "faire une promesse, promettre, faire un vœu",
-  "exemple": "eye wò fìã àjɔ̀gbè na mù",
-  "ref": "Genèse 31:13",
-  "statut": "attesté"
- },
- {
   "mot": "fìãfì",
   "sens": "voleur",
   "exemple": "mì sɔ ɛ̀ wɔ̀ fìãfìwo be èdo",
   "ref": "Marc 11:17",
+  "statut": "attesté"
+ },
+ {
+  "mot": "fìãfìtɔ",
+  "sens": "voleur, brigand",
+  "exemple": "Wo ka fìãfìtɔ èvè cã bɔ̀ ɖo e ŋuti",
+  "ref": "Marc 15:27",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "fìã àjɔ̀gbè",
+  "sens": "faire une promesse, promettre, faire un vœu",
+  "exemple": "eye wò fìã àjɔ̀gbè na mù",
+  "ref": "Genèse 31:13",
   "statut": "attesté"
  },
  {
@@ -5402,6 +5521,13 @@
   "exemple": "mù gbà fìfĩ ò",
   "ref": "Marc 10:19",
   "statut": "attesté"
+ },
+ {
+  "mot": "fifìa",
+  "sens": "maintenant, à présent",
+  "exemple": "Fifìa, sɔ ŋusù kèa be èsrɔ̃a na ɛ̀",
+  "ref": "Genèse 20:7",
+  "statut": "confirmé"
  },
  {
   "mot": "figì",
@@ -5446,13 +5572,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "fiɔ àsi na",
-  "sens": "indiquer",
-  "exemple": "… èdù kè ma fiɔ àsi na wòa mè",
-  "ref": "Genèse 26:2",
-  "statut": "attesté"
- },
- {
   "mot": "fìɔdu",
   "sens": "royaume",
   "exemple": "Yebe fìɔdua be èdù cucugbãwo",
@@ -5471,6 +5590,13 @@
   "sens": "couronne",
   "exemple": "eye wo sɔ àŋùja lɔ̃ fìɔkuku ɖe",
   "ref": "Marc 15:17",
+  "statut": "attesté"
+ },
+ {
+  "mot": "fiɔ àsi na",
+  "sens": "indiquer",
+  "exemple": "… èdù kè ma fiɔ àsi na wòa mè",
+  "ref": "Genèse 26:2",
   "statut": "attesté"
  },
  {
@@ -5635,20 +5761,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "gà ɖekpekpe",
-  "sens": "n'importe quel moment",
-  "exemple": "eye ne mì jro gà ɖekpekpe gàmèa",
-  "ref": "Marc 14:7",
-  "statut": "attesté"
- },
- {
-  "mot": "gà ètɔ̃",
-  "sens": "trois heures",
-  "exemple": "kaka va na wètrɔ gà ètɔ̃ mè",
-  "ref": "Marc 15:33",
-  "statut": "attesté"
- },
- {
   "mot": "gãgã",
   "sens": "grand, très grand, gros",
   "exemple": "wuwlui ku gãgãwo",
@@ -5667,13 +5779,6 @@
   "sens": "le moment où, au moment où, pendant que",
   "exemple": "kaka va ɖo gàkèmè",
   "ref": "Genèse 8:7",
-  "statut": "attesté"
- },
- {
-  "mot": "gà kɛ",
-  "sens": "quelle heure, quel moment",
-  "exemple": "kaka va na gà kɛ mè",
-  "ref": "Marc 9:19",
   "statut": "attesté"
  },
  {
@@ -5709,6 +5814,27 @@
   "sens": "le temps est arrivé",
   "exemple": "Enyɔ, gàmè sù ne mia ɖùzò",
   "ref": "Genèse 31:44",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gà ɖekpekpe",
+  "sens": "n'importe quel moment",
+  "exemple": "eye ne mì jro gà ɖekpekpe gàmèa",
+  "ref": "Marc 14:7",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gà ètɔ̃",
+  "sens": "trois heures",
+  "exemple": "kaka va na wètrɔ gà ètɔ̃ mè",
+  "ref": "Marc 15:33",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gà kɛ",
+  "sens": "quelle heure, quel moment",
+  "exemple": "kaka va na gà kɛ mè",
+  "ref": "Marc 9:19",
   "statut": "attesté"
  },
  {
@@ -5775,13 +5901,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "gbà tɔ",
-  "sens": "recommencer",
-  "exemple": "Yesù gbà tɔ ènufiɔfiɔ yebe nukplaviwo",
-  "ref": "Marc 8:31",
-  "statut": "attesté"
- },
- {
   "mot": "gbàze",
   "sens": "peau",
   "exemple": "… sɔ àlɛ̃ gbàze tre ɖo Yakɔb be àlɔ̀wo …",
@@ -5789,9 +5908,23 @@
   "statut": "attesté"
  },
  {
+  "mot": "gbã èta",
+  "sens": "se tracasser (litt. « se casser la tête »)",
+  "exemple": "mì mu gbà nɔ gbã èta",
+  "ref": "Marc 13:11",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gbà tɔ",
+  "sens": "recommencer",
+  "exemple": "Yesù gbà tɔ ènufiɔfiɔ yebe nukplaviwo",
+  "ref": "Marc 8:31",
+  "statut": "attesté"
+ },
+ {
   "mot": "gbà … cã",
   "sens": "aussi, en plus",
-  "exemple": "e gbà xɔ̀ àmè kè dɔ̃ mù ɖoɖaa …",
+  "exemple": "… e gbà xɔ̀ àmè kè dɔ̃ mù ɖoɖaa cã …",
   "ref": "Marc 9:37",
   "statut": "attesté"
  },
@@ -5817,17 +5950,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "gbè ɖèka",
-  "sens": "un jour",
-  "exemple": "va le yì gbè ɖèka",
-  "ref": "Marc 1:16",
-  "statut": "attesté"
- },
- {
   "mot": "gbèɖe … ò",
   "sens": "jamais",
   "exemple": "eye gbèɖe àlɛ̃nɔ wò, àlo ègbɔnɔ wò ɖe …",
   "ref": "Genèse 31:38",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gbè ɖèka",
+  "sens": "un jour",
+  "exemple": "va le yì gbè ɖèka",
+  "ref": "Marc 1:16",
   "statut": "attesté"
  },
  {
@@ -5922,17 +6055,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "gblɔ̃ be",
-  "sens": "dire que",
-  "exemple": "Mawu gblɔ̃ be",
-  "ref": "Genèse 1:3",
-  "statut": "attesté"
- },
- {
   "mot": "gblɔ̃ɖɛtɔ",
   "sens": "prophète",
   "exemple": "ɖo Mawu be gblɔ̃ɖɛtɔ … ye be nyi",
   "ref": "Genèse 20:7",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gblɔ̃ be",
+  "sens": "dire que",
+  "exemple": "Mawu gblɔ̃ be",
+  "ref": "Genèse 1:3",
   "statut": "attesté"
  },
  {
@@ -6006,13 +6139,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "gbɔ̃ jɛ̃",
-  "sens": "se reposer",
-  "exemple": "le gbɔ̃ jɛ̃a !",
-  "ref": "Marc 14:41",
-  "statut": "attesté"
- },
- {
   "mot": "gbɔjɔ",
   "sens": "s'affaiblir, défaillir",
   "exemple": "wo la gbɔjɔ lè èmɔ ji",
@@ -6034,13 +6160,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "gbɔ̀ va",
-  "sens": "revenir",
-  "exemple": "be zrò le yì le gbɔ̀ va",
-  "ref": "Genèse 8:7",
-  "statut": "attesté"
- },
- {
   "mot": "gbɔ̀xue",
   "sens": "avant, d'abord",
   "exemple": "gbɔ̀xue la kpɔ",
@@ -6052,6 +6171,20 @@
   "sens": "avant que",
   "exemple": "keŋu gbɔ̀xue … la … a",
   "ref": "Marc 7:3",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gbɔ̃ jɛ̃",
+  "sens": "se reposer",
+  "exemple": "le gbɔ̃ jɛ̃a !",
+  "ref": "Marc 14:41",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gbɔ̀ va",
+  "sens": "revenir",
+  "exemple": "be zrò le yì le gbɔ̀ va",
+  "ref": "Genèse 8:7",
   "statut": "attesté"
  },
  {
@@ -6125,17 +6258,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "gɔ̃mè jèje",
-  "sens": "commencement",
-  "exemple": "… ekèawo ye la nyi vevesèsewo be gɔ̃mè jèje",
-  "ref": "Marc 13:8",
-  "statut": "attesté"
- },
- {
   "mot": "gɔ̃mèjèje be",
   "sens": "du commencement",
   "exemple": "gɔ̃mèjèje be àpù gbàjàa",
   "ref": "Genèse 1:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gɔ̃mè jèje",
+  "sens": "commencement",
+  "exemple": "… ekèawo ye la nyi vevesèsewo be gɔ̃mè jèje",
+  "ref": "Marc 13:8",
   "statut": "attesté"
  },
  {
@@ -6151,6 +6284,13 @@
   "exemple": "wo la gũ ènyè ku àxuedo nyèa",
   "ref": "Genèse 34:30",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ɣe",
+  "sens": "blanc",
+  "exemple": "ɣe peŋu-peŋu",
+  "ref": "Marc 9:3",
+  "statut": "attesté"
  },
  {
   "mot": "ha",
@@ -6188,6 +6328,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "hɛ̃nu",
+  "sens": "clan",
+  "exemple": "ɖo yebe hɛ̃nu nu",
+  "ref": "Genèse 10:5",
+  "statut": "confirmé"
+ },
+ {
   "mot": "hɛ̃ èfu",
   "sens": "porter une grossesse",
   "exemple": "… na àpo àdɔ̀ bèa hɛ̃ èfu òa !",
@@ -6200,13 +6347,6 @@
   "exemple": "eye be hɛ̃ ènyà ku Labàn veveɖe",
   "ref": "Genèse 31:36",
   "statut": "attesté"
- },
- {
-  "mot": "hɛ̃nu",
-  "sens": "clan",
-  "exemple": "ɖo yebe hɛ̃nu nu",
-  "ref": "Genèse 10:5",
-  "statut": "confirmé"
  },
  {
   "mot": "hiã",
@@ -6314,6 +6454,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "hùãŋu",
+  "sens": "jalouser",
+  "exemple": "e hùãŋu dàdaa Leà",
+  "ref": "Genèse 30:1",
+  "statut": "attesté"
+ },
+ {
   "mot": "hùã ɖo ji",
   "sens": "se répandre, s'accroître",
   "exemple": "le hùã ɖo ji",
@@ -6328,13 +6475,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "hùãŋu",
-  "sens": "jalouser",
-  "exemple": "e hùãŋu dàdaa Leà",
-  "ref": "Genèse 30:1",
-  "statut": "attesté"
- },
- {
   "mot": "hùe",
   "sens": "manquer, être insuffisant",
   "exemple": "mù hùe ŋutɔ ne …",
@@ -6342,17 +6482,17 @@
   "statut": "confirmé"
  },
  {
-  "mot": "hùe do",
-  "sens": "manquer à",
-  "exemple": "Ènu ɖèka kpò ye hùe do wò",
-  "ref": "Marc 10:21",
-  "statut": "attesté"
- },
- {
   "mot": "hùenu",
   "sens": "temps, saison, moment",
   "exemple": "Lè … hùenua",
   "ref": "Marc 2:26",
+  "statut": "attesté"
+ },
+ {
+  "mot": "hùe do",
+  "sens": "manquer à",
+  "exemple": "Ènu ɖèka kpò ye hùe do wò",
+  "ref": "Marc 10:21",
   "statut": "attesté"
  },
  {
@@ -6426,6 +6566,41 @@
   "statut": "confirmé"
  },
  {
+  "mot": "jèklò",
+  "sens": "s'agenouiller (klò : genou)",
+  "exemple": "Abràm jèklò",
+  "ref": "Genèse 17:3",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "jèŋùkɔ̀",
+  "sens": "d'avance, à l'avance, « prendre le devant »",
+  "exemple": "E jèŋùkɔ̀ sì àmì na ŋutilã nyè",
+  "ref": "Marc 14:8",
+  "statut": "attesté"
+ },
+ {
+  "mot": "jèsi",
+  "sens": "connaître, reconnaître",
+  "exemple": "sɔ jèsi ènyuɛ̃ ku èvuɛ̃",
+  "ref": "Genèse 3:5",
+  "statut": "attesté"
+ },
+ {
+  "mot": "jèsì",
+  "sens": "signe, marque",
+  "exemple": "Kpɔɖa jèsì kè",
+  "ref": "Genèse 9:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "jèsìdo",
+  "sens": "signe",
+  "exemple": "ekèa ye la nyi … be jèsìdo",
+  "ref": "Genèse 17:11",
+  "statut": "attesté"
+ },
+ {
   "mot": "jè àgɔ̀",
   "sens": "commettre une faute",
   "exemple": "Eye wo ŋlɔ̀ àgɔ̀ kè be jè a",
@@ -6475,13 +6650,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "jè e ji",
-  "sens": "réussir, « tomber dessus »",
-  "exemple": "… la na èmɔ̃zɔ̃zɔ̃ wòa la jè e ji",
-  "ref": "Genèse 24:40",
-  "statut": "attesté"
- },
- {
   "mot": "jè èklò",
   "sens": "tomber à genoux",
   "exemple": "E na èkpovè-sɔawo jè èklò",
@@ -6510,11 +6678,11 @@
   "statut": "attesté"
  },
  {
-  "mot": "jèklò",
-  "sens": "s'agenouiller (klò : genou)",
-  "exemple": "Abràm jèklò",
-  "ref": "Genèse 17:3",
-  "statut": "confirmé"
+  "mot": "jè e ji",
+  "sens": "réussir, « tomber dessus »",
+  "exemple": "… la na èmɔ̃zɔ̃zɔ̃ wòa la jè e ji",
+  "ref": "Genèse 24:40",
+  "statut": "attesté"
  },
  {
   "mot": "jè na",
@@ -6531,13 +6699,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "jèŋùkɔ̀",
-  "sens": "d'avance, à l'avance, « prendre le devant »",
-  "exemple": "E jèŋùkɔ̀ sì àmì na ŋutilã nyè",
-  "ref": "Marc 14:8",
-  "statut": "attesté"
- },
- {
   "mot": "jè ŋùkɔ̀ na",
   "sens": "précéder, passer devant, devancer, être devant",
   "exemple": "jè ŋùkɔ̀ na wo",
@@ -6549,27 +6710,6 @@
   "sens": "plaire à, trouver grâce auprès de",
   "exemple": "jè ŋùmè na Tɔhonɔ̀",
   "ref": "Genèse 4:4",
-  "statut": "attesté"
- },
- {
-  "mot": "jèsi",
-  "sens": "connaître, reconnaître",
-  "exemple": "sɔ jèsi ènyuɛ̃ ku èvuɛ̃",
-  "ref": "Genèse 3:5",
-  "statut": "attesté"
- },
- {
-  "mot": "jèsì",
-  "sens": "signe, marque",
-  "exemple": "Kpɔɖa jèsì kè",
-  "ref": "Genèse 9:12",
-  "statut": "attesté"
- },
- {
-  "mot": "jèsìdo",
-  "sens": "signe",
-  "exemple": "ekèa ye la nyi … be jèsìdo",
-  "ref": "Genèse 17:11",
   "statut": "attesté"
  },
  {
@@ -6597,7 +6737,7 @@
   "mot": "jè … ji",
   "sens": "tomber sur, saisir, attaquer",
   "exemple": "jè nukplaviawo ji",
-  "ref": "Marc 4:40",
+  "ref": "Marc 4:41",
   "statut": "attesté"
  },
  {
@@ -6650,6 +6790,69 @@
   "statut": "confirmé"
  },
  {
+  "mot": "jìgbèzã",
+  "sens": "jour de naissance",
+  "exemple": "Herod le ɖù yebe jìgbèzã",
+  "ref": "Marc 6:21",
+  "statut": "attesté"
+ },
+ {
+  "mot": "jije",
+  "sens": "mesure, mesurer",
+  "exemple": "jijenu kè mì sɔ jijena ènu na àmèa",
+  "ref": "Marc 4:24",
+  "statut": "attesté"
+ },
+ {
+  "mot": "jìji",
+  "sens": "enfanter, naissance",
+  "exemple": "jìjimè kèa",
+  "ref": "Marc 8:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "jìjimè",
+  "sens": "génération, descendance",
+  "exemple": "jìjimè vuɛ̃, gbòlòwɔ̀tɔ kèa",
+  "ref": "Marc 8:38",
+  "statut": "attesté"
+ },
+ {
+  "mot": "jìjimèvi",
+  "sens": "descendant",
+  "exemple": "àpo jìjimèviwo ku nyɔ̃nù be jìjimèviwo dòmè",
+  "ref": "Genèse 3:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "jìjɔɛ",
+  "sens": "joie",
+  "exemple": "ku èhàwo lè jìjɔɛ mè",
+  "ref": "Genèse 31:27",
+  "statut": "attesté"
+ },
+ {
+  "mot": "jiŋɔ",
+  "sens": "terrible, redoutable",
+  "exemple": "vɔ̃vɔ̃ jiŋɔ",
+  "ref": "Genèse 35:5",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "jiŋùkusi",
+  "sens": "ciel, hauteurs",
+  "exemple": "Hozanà na Mawu lè jiŋùkusi",
+  "ref": "Marc 11:10",
+  "statut": "attesté"
+ },
+ {
+  "mot": "jiŋùkusi be gɔ̃mè",
+  "sens": "le dessous du ciel",
+  "exemple": "Èsì kèwo lè jiŋùkusi be gɔ̃mèawo",
+  "ref": "Genèse 1:9",
+  "statut": "attesté"
+ },
+ {
   "mot": "ji cɔ̃",
   "sens": "se couvrir",
   "exemple": "yebe ŋùkuviwo ji cɔ̃ eye mu gbà le …",
@@ -6699,45 +6902,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "jìgbèzã",
-  "sens": "jour de naissance",
-  "exemple": "Herod le ɖù yebe jìgbèzã",
-  "ref": "Marc 6:21",
-  "statut": "attesté"
- },
- {
-  "mot": "jije",
-  "sens": "mesure, mesurer",
-  "exemple": "jijenu kè mì sɔ jijena ènu na àmèa",
-  "ref": "Marc 4:24",
-  "statut": "attesté"
- },
- {
-  "mot": "jìji",
-  "sens": "enfanter, naissance",
-  "exemple": "jìjimè kèa",
-  "ref": "Marc 8:12",
-  "statut": "attesté"
- },
- {
-  "mot": "jìjimè",
-  "sens": "génération, descendance",
-  "exemple": "jìjimè vuɛ̃, gbòlòwɔ̀tɔ kèa",
-  "ref": "Marc 8:38",
-  "statut": "attesté"
- },
- {
-  "mot": "jìjimèvi",
-  "sens": "descendant",
-  "exemple": "àpo jìjimèviwo ku nyɔ̃nù be jìjimèviwo dòmè",
-  "ref": "Genèse 3:15",
-  "statut": "attesté"
- },
- {
-  "mot": "jìjɔɛ",
-  "sens": "joie",
-  "exemple": "ku èhàwo lè jìjɔɛ mè",
-  "ref": "Genèse 31:27",
+  "mot": "ji-kpɔtɔ",
+  "sens": "gardien, « celui qui veille sur »",
+  "exemple": "Abràm be èlãha ji-kpɔtɔwo",
+  "ref": "Genèse 13:7",
   "statut": "attesté"
  },
  {
@@ -6748,38 +6916,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "jiŋɔ",
-  "sens": "terrible, redoutable",
-  "exemple": "vɔ̃vɔ̃ jiŋɔ",
-  "ref": "Genèse 35:5",
-  "statut": "confirmé"
- },
- {
-  "mot": "jiŋùkusi",
-  "sens": "ciel, hauteurs",
-  "exemple": "Hozanà na Mawu lè jiŋùkusi",
-  "ref": "Marc 11:10",
-  "statut": "attesté"
- },
- {
-  "mot": "jiŋùkusi be gɔ̃mè",
-  "sens": "le dessous du ciel",
-  "exemple": "Èsì kèwo lè jiŋùkusi be gɔ̃mèawo",
-  "ref": "Genèse 1:9",
-  "statut": "attesté"
- },
- {
-  "mot": "ji-kpɔtɔ",
-  "sens": "gardien, « celui qui veille sur »",
-  "exemple": "Abràm be èlãha ji-kpɔtɔwo",
-  "ref": "Genèse 13:7",
-  "statut": "attesté"
- },
- {
   "mot": "jo",
   "sens": "partir",
   "exemple": "jo lè e ji",
   "ref": "Marc 1:31",
+  "statut": "attesté"
+ },
+ {
+  "mot": "jònu",
+  "sens": "perle",
+  "exemple": "sìgbè jònukuiwo nène",
+  "ref": "Cantique des cantiques 5:12",
   "statut": "attesté"
  },
  {
@@ -6788,13 +6935,6 @@
   "exemple": "Izàk jo gbɔ̃gbɔ̃a ɖɛ, e ku",
   "ref": "Genèse 35:29",
   "statut": "confirmé"
- },
- {
-  "mot": "jònu",
-  "sens": "perle",
-  "exemple": "sìgbè jònukuiwo nène",
-  "ref": "Cantique des cantiques 5:11-12",
-  "statut": "attesté"
  },
  {
   "mot": "jo yì",
@@ -6811,25 +6951,11 @@
   "statut": "attesté"
  },
  {
-  "mot": "jɔ̀ ɖo … ji",
-  "sens": "arriver sur, à, arriver à quelqu'un, arriver à",
-  "exemple": "ènu kè jɔ̀ ɖo … jia",
-  "ref": "Marc 5:16",
-  "statut": "attesté"
- },
- {
   "mot": "jɔ̀jì na",
   "sens": "plaire à, être aimé de",
   "exemple": "Yebe ènu jɔ̀jì na",
   "ref": "Marc 6:22",
   "statut": "attesté"
- },
- {
-  "mot": "jɔ̀ ji na",
-  "sens": "plaire à",
-  "exemple": "Esaò be nu jɔ̀nàjì na Izàk",
-  "ref": "Genèse 25:28",
-  "statut": "confirmé"
  },
  {
   "mot": "jɔ̀jɔ",
@@ -6851,6 +6977,20 @@
   "exemple": "… ɖekpekpe kè xɔ̀ ŋùkèkè ènyi lè àpo jɔ̀jɔmèa",
   "ref": "Genèse 17:12",
   "statut": "attesté"
+ },
+ {
+  "mot": "jɔ̀ ɖo … ji",
+  "sens": "arriver sur, à, arriver à quelqu'un, arriver à",
+  "exemple": "ènu kè jɔ̀ ɖo … jia",
+  "ref": "Marc 5:16",
+  "statut": "attesté"
+ },
+ {
+  "mot": "jɔ̀ ji na",
+  "sens": "plaire à",
+  "exemple": "Esaò be nu jɔ̀nàjì na Izàk",
+  "ref": "Genèse 25:28",
+  "statut": "confirmé"
  },
  {
   "mot": "jɔ̀ so",
@@ -6888,13 +7028,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "kã àtãŋu",
-  "sens": "jurer",
-  "exemple": "eye be kã àtãŋu ɖo ènyà kèa ji",
-  "ref": "Genèse 24:9",
-  "statut": "attesté"
- },
- {
   "mot": "kaba",
   "sens": "vite",
   "exemple": "Si yì funu kaba",
@@ -6920,6 +7053,13 @@
   "sens": "fouiller ; disperser",
   "exemple": "eye Labàn kãkã gòxɔa kpata mè",
   "ref": "Genèse 31:34",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "kaka kè",
+  "sens": "dès que, depuis que, tant que",
+  "exemple": "Kaka kè e kpɔ be yè fɔfu kpòa",
+  "ref": "Genèse 16:5",
   "statut": "confirmé"
  },
  {
@@ -6993,13 +7133,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "kã ŋùmè na",
-  "sens": "reprocher",
-  "exemple": "E kã ŋùmè na wo",
-  "ref": "Marc 16:14",
-  "statut": "attesté"
- },
- {
   "mot": "kàsãŋùgu",
   "sens": "lyre, instrument à cordes",
   "exemple": "àsihũvi kudo kàsãŋùgu",
@@ -7012,6 +7145,27 @@
   "exemple": "Romà fìɔgã Kayizarò tɔ̀ ye",
   "ref": "Marc 12:16",
   "statut": "attesté"
+ },
+ {
+  "mot": "kã àtãŋu",
+  "sens": "jurer",
+  "exemple": "eye be kã àtãŋu ɖo ènyà kèa ji",
+  "ref": "Genèse 24:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kã ŋùmè na",
+  "sens": "reprocher",
+  "exemple": "E kã ŋùmè na wo",
+  "ref": "Marc 16:14",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ka … ɖo … ŋuti",
+  "sens": "clouer sur, crucifier",
+  "exemple": "Ka ɛ̀ ɖo àtisòga ŋuti",
+  "ref": "Marc 15:13",
+  "statut": "confirmé"
  },
  {
   "mot": "kè",
@@ -7042,20 +7196,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "kè ɖo … ŋuti",
-  "sens": "trouver, rejoindre",
-  "exemple": "va kè ɖo e ŋuti",
-  "ref": "Genèse 16:7",
-  "statut": "confirmé"
- },
- {
-  "mot": "kè ènu",
-  "sens": "ouvrir la bouche",
-  "exemple": "Vɔ̀a, wo mu kè ènu ò",
-  "ref": "Marc 9:34",
-  "statut": "attesté"
- },
- {
   "mot": "kèke",
   "sens": "large",
   "exemple": "kèke mè",
@@ -7066,7 +7206,7 @@
   "mot": "kèkè",
   "sens": "être large, s'étendre",
   "exemple": "eye Kanàn be ànyigbã kèkè",
-  "ref": "Genèse 10:18b-19",
+  "ref": "Genèse 10:19",
   "statut": "attesté"
  },
  {
@@ -7081,6 +7221,20 @@
   "sens": "complètement",
   "exemple": "èsìa ɖiɖi keŋu-keŋu",
   "ref": "Genèse 8:8",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kè ɖo … ŋuti",
+  "sens": "trouver, rejoindre",
+  "exemple": "va kè ɖo e ŋuti",
+  "ref": "Genèse 16:7",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "kè ènu",
+  "sens": "ouvrir la bouche",
+  "exemple": "Vɔ̀a, wo mu kè ènu ò",
+  "ref": "Marc 9:34",
   "statut": "attesté"
  },
  {
@@ -7112,18 +7266,18 @@
   "statut": "confirmé"
  },
  {
-  "mot": "kɛ ŋùmè",
-  "sens": "de quelle sorte",
-  "exemple": "Àmè kɛ ŋùmè ye nyi",
-  "ref": "Marc 4:40",
-  "statut": "attesté"
- },
- {
   "mot": "kɛ̃tɔ",
   "sens": "ennemi",
   "exemple": "kɛ̃tɔawo",
   "ref": "Genèse 14:15",
   "statut": "confirmé"
+ },
+ {
+  "mot": "kɛ ŋùmè",
+  "sens": "de quelle sorte",
+  "exemple": "Àmè kɛ ŋùmè ye nyi",
+  "ref": "Marc 4:41",
+  "statut": "attesté"
  },
  {
   "mot": "Kirenètɔ",
@@ -7301,6 +7455,55 @@
   "statut": "attesté"
  },
  {
+  "mot": "kɔ̀kɔ",
+  "sens": "pur",
+  "exemple": "Wò la sɔ èlã kɔ̀kɔ ɖekpekpe",
+  "ref": "Genèse 7:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kɔkɔ",
+  "sens": "soulever, élever",
+  "exemple": "Yì kɔkɔ ɖèvia",
+  "ref": "Genèse 21:18",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kɔ̀kɔ̀ɛ",
+  "sens": "saint, pur, clarté",
+  "exemple": "kɔ̀kɔ̀ɛ nu",
+  "ref": "Marc 4:22",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kɔkɔ yì ji",
+  "sens": "s'élever",
+  "exemple": "ɖo èsìa kɔkɔ yì ji àbɔ woeàtɔ̃",
+  "ref": "Genèse 7:20",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kɔpe",
+  "sens": "village",
+  "exemple": "eye wo sò kɔpewo",
+  "ref": "Genèse 25:16",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kɔpò",
+  "sens": "verre, gobelet",
+  "exemple": "Àmè kè la na mì èsì kɔpò ɖèka",
+  "ref": "Marc 9:41",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kɔ̀sɔ̀kɔsɔ",
+  "sens": "chaîne",
+  "exemple": "Kɔ̀sɔ̀kɔsɔwo ŋutɔ cã a",
+  "ref": "Marc 5:3",
+  "statut": "confirmé"
+ },
+ {
   "mot": "kɔ̀ ɖo",
   "sens": "verser dans, se répandre sur",
   "exemple": "kè hlɛ̃ kɔ̀ ɖo ànyigbãa",
@@ -7336,34 +7539,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "kɔ̀kɔ",
-  "sens": "pur",
-  "exemple": "Wò la sɔ èlã kɔ̀kɔ ɖekpekpe",
-  "ref": "Genèse 7:2",
-  "statut": "attesté"
- },
- {
-  "mot": "kɔkɔ",
-  "sens": "soulever, élever",
-  "exemple": "Yì kɔkɔ ɖèvia",
-  "ref": "Genèse 21:18",
-  "statut": "attesté"
- },
- {
-  "mot": "kɔ̀kɔ̀ɛ",
-  "sens": "saint, pur, clarté",
-  "exemple": "kɔ̀kɔ̀ɛ nu",
-  "ref": "Marc 4:22",
-  "statut": "attesté"
- },
- {
-  "mot": "kɔkɔ yì ji",
-  "sens": "s'élever",
-  "exemple": "ɖo èsìa kɔkɔ yì ji àbɔ woeàtɔ̃",
-  "ref": "Genèse 7:20",
-  "statut": "attesté"
- },
- {
   "mot": "kɔ ŋùkumè yì ji",
   "sens": "lever les yeux",
   "exemple": "mù kɔ ŋùkumè yì ji",
@@ -7389,20 +7564,6 @@
   "sens": "lever le visage",
   "exemple": "Yakɔb kɔ ŋùmè yì ji",
   "ref": "Genèse 33:1",
-  "statut": "attesté"
- },
- {
-  "mot": "kɔpe",
-  "sens": "village",
-  "exemple": "eye wo sò kɔpewo",
-  "ref": "Genèse 25:16",
-  "statut": "attesté"
- },
- {
-  "mot": "kɔpò",
-  "sens": "verre, gobelet",
-  "exemple": "Àmè kè la na mì èsì kɔpò ɖèka",
-  "ref": "Marc 9:41",
   "statut": "attesté"
  },
  {
@@ -7469,6 +7630,13 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kpefũ",
+  "sens": "souffrir",
+  "exemple": "Mù la na wò la kpefũ",
+  "ref": "Genèse 3:16",
+  "statut": "attesté"
+ },
+ {
   "mot": "kpe ɖo … ŋuti",
   "sens": "aider",
   "exemple": "kpe ɖo yè ŋuti",
@@ -7487,13 +7655,6 @@
   "sens": "rencontrer la souffrance, endurer la peine, souffrir",
   "exemple": "bèa kpe èfũ sùgbɔ",
   "ref": "Marc 8:31",
-  "statut": "attesté"
- },
- {
-  "mot": "kpefũ",
-  "sens": "souffrir",
-  "exemple": "Mù la na wò la kpefũ",
-  "ref": "Genèse 3:16",
   "statut": "attesté"
  },
  {
@@ -7602,13 +7763,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "kpò àsi ɖo ànyi",
-  "sens": "cesser",
-  "exemple": "eye Sarà kpò àsi ɖo ànyi, nyɔ̃nùwo tɔ̀a",
-  "ref": "Genèse 18:11",
-  "statut": "attesté"
- },
- {
   "mot": "kpoo",
   "sens": "idéophone de calme, tranquillement",
   "exemple": "Mì tàsi ì ɖɛ kpoo",
@@ -7616,10 +7770,73 @@
   "statut": "attesté"
  },
  {
+  "mot": "kpò àsi ɖo ànyi",
+  "sens": "cesser",
+  "exemple": "eye Sarà kpò àsi ɖo ànyi, nyɔ̃nùwo tɔ̀a",
+  "ref": "Genèse 18:11",
+  "statut": "attesté"
+ },
+ {
   "mot": "kpɔ",
   "sens": "voir, trouver, insistance, vois, regarde",
   "exemple": "Mawu kpɔ",
   "ref": "Genèse 1:31",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kpɔkpɔ",
+  "sens": "le fait de voir",
+  "exemple": "nya kpɔkpɔ",
+  "ref": "Genèse 3:6",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kpɔ̃nɔ",
+  "sens": "pain",
+  "exemple": "plè kpɔ̃nɔ",
+  "ref": "Marc 6:37",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kpɔ̃nɔ àkpiti",
+  "sens": "pain sans levain, galette",
+  "exemple": "na wo mè kpɔ̃nɔ àkpiti",
+  "ref": "Genèse 19:3",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "kpɔnu",
+  "sens": "voir",
+  "exemple": "… ji cɔ̃ eye mu gbà le kpɔnu ò",
+  "ref": "Genèse 27:1",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kpɔ̀tɛ",
+  "sens": "reste, dernier, ce qui reste, le reste, les autres",
+  "exemple": "kpɔ̀tɛawo",
+  "ref": "Marc 4:13",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kpɔ̀tɔ̀",
+  "sens": "rester, encore, continuer, demeurer, rester encore",
+  "exemple": "wo ye kpɔ̀tɔ̀",
+  "ref": "Genèse 7:23",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kpɔ̀tɔ̀ ci",
+  "sens": "rester",
+  "exemple": "kpɔ̀tɔ̀ ci àgo",
+  "ref": "Marc 6:47",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kpɔ̀tɔ̀ viɖe",
+  "sens": "il restait peu, il s'en est fallu de peu",
+  "exemple": "E kpɔ̀tɔ̀ viɖe ne ŋusù ɖe bèa dɔ̃ …",
+  "ref": "Genèse 26:10",
   "statut": "attesté"
  },
  {
@@ -7634,6 +7851,13 @@
   "sens": "« voir la destruction », subir",
   "exemple": "ŋutilã ɖekpekpe mu la gbà kpɔ cɔ̃crɔ̃",
   "ref": "Genèse 9:11",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kpɔ ɖokoe … ji",
+  "sens": "prendre garde à soi, faire attention",
+  "exemple": "Kpɔ ɖokoe wò ji",
+  "ref": "Genèse 31:24",
   "statut": "attesté"
  },
  {
@@ -7686,66 +7910,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "kpɔkpɔ",
-  "sens": "le fait de voir",
-  "exemple": "nya kpɔkpɔ",
-  "ref": "Genèse 3:6",
-  "statut": "attesté"
- },
- {
-  "mot": "kpɔ̃nɔ",
-  "sens": "pain",
-  "exemple": "plè kpɔ̃nɔ",
-  "ref": "Marc 6:37",
-  "statut": "attesté"
- },
- {
-  "mot": "kpɔ̃nɔ àkpiti",
-  "sens": "pain sans levain, galette",
-  "exemple": "na wo mè kpɔ̃nɔ àkpiti",
-  "ref": "Genèse 19:3",
-  "statut": "confirmé"
- },
- {
-  "mot": "kpɔnu",
-  "sens": "voir",
-  "exemple": "… ji cɔ̃ eye mu gbà le kpɔnu ò",
-  "ref": "Genèse 27:1",
-  "statut": "attesté"
- },
- {
   "mot": "kpɔ sìtu",
   "sens": "recevoir la bénédiction",
   "exemple": "… dùkɔ̃wo kpata la kpɔ sìtu so e mè",
   "ref": "Genèse 26:4",
-  "statut": "attesté"
- },
- {
-  "mot": "kpɔ̀tɛ",
-  "sens": "reste, dernier, ce qui reste, le reste, les autres",
-  "exemple": "kpɔ̀tɛawo",
-  "ref": "Marc 4:13",
-  "statut": "attesté"
- },
- {
-  "mot": "kpɔ̀tɔ̀",
-  "sens": "rester, encore, continuer, demeurer, rester encore",
-  "exemple": "wo ye kpɔ̀tɔ̀",
-  "ref": "Genèse 7:23",
-  "statut": "attesté"
- },
- {
-  "mot": "kpɔ̀tɔ̀ ci",
-  "sens": "rester",
-  "exemple": "kpɔ̀tɔ̀ ci àgo",
-  "ref": "Marc 6:47",
-  "statut": "attesté"
- },
- {
-  "mot": "kpɔ̀tɔ̀ viɖe",
-  "sens": "il restait peu, il s'en est fallu de peu",
-  "exemple": "E kpɔ̀tɔ̀ viɖe ne ŋusù ɖe bèa dɔ̃ …",
-  "ref": "Genèse 26:10",
   "statut": "attesté"
  },
  {
@@ -7805,13 +7973,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "ku àpa",
-  "sens": "avec un cri",
-  "exemple": "eye be to lè e mè ku àpa",
-  "ref": "Marc 9:26",
-  "statut": "attesté"
- },
- {
   "mot": "kuasiɖa",
   "sens": "semaine",
   "exemple": "lè kuasiɖa be ŋùkèkè cucugbãa ji",
@@ -7826,24 +7987,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "ku àtɔ",
-  "sens": "chanter, pour le coq",
-  "exemple": "kòklo-su ɖe ku àtɔ zè èvègɔ̃a",
-  "ref": "Marc 14:72",
-  "statut": "attesté"
- },
- {
   "mot": "kudo",
   "sens": "et, avec",
   "exemple": "Sɛm, Cam kudo Jafɛ̀t",
   "ref": "Genèse 6:10",
-  "statut": "attesté"
- },
- {
-  "mot": "ku do",
-  "sens": "avec",
-  "exemple": "Lɔt lè ku do è",
-  "ref": "Genèse 13:1",
   "statut": "attesté"
  },
  {
@@ -7861,31 +8008,10 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ku èci",
-  "sens": "avec de l'argent",
-  "exemple": "àlo kè wo plè ku èci",
-  "ref": "Genèse 17:12",
-  "statut": "attesté"
- },
- {
-  "mot": "kù èdo",
-  "sens": "creuser un trou",
-  "exemple": "eye e kù èdo ɖo Tèrebĩti kè lè …",
-  "ref": "Genèse 35:4",
-  "statut": "attesté"
- },
- {
   "mot": "kuefã",
   "sens": "prière",
   "exemple": "kuefã-pe na dùkɔ̃wo kpata",
   "ref": "Marc 11:17",
-  "statut": "attesté"
- },
- {
-  "mot": "kù kpla èkɔ̀ na",
-  "sens": "enlacer le cou de",
-  "exemple": "kù kpla èkɔ̀ na ɛ̀",
-  "ref": "Genèse 33:4",
   "statut": "attesté"
  },
  {
@@ -7900,6 +8026,55 @@
   "sens": "action de supplier",
   "exemple": "E tɔ kuku ɖèɖe",
   "ref": "Marc 5:10",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kusɛ̃sɛ̃",
+  "sens": "semence, fruit",
+  "exemple": "woa ɖo woabe kusɛ̃sɛ̃wo",
+  "ref": "Genèse 1:11",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ku àpa",
+  "sens": "avec un cri",
+  "exemple": "eye be to lè e mè ku àpa",
+  "ref": "Marc 9:26",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ku àtɔ",
+  "sens": "chanter, pour le coq",
+  "exemple": "kòklo-su ɖe ku àtɔ zè èvègɔ̃a",
+  "ref": "Marc 14:72",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ku do",
+  "sens": "avec",
+  "exemple": "Lɔt lè ku do è",
+  "ref": "Genèse 13:1",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ku èci",
+  "sens": "avec de l'argent",
+  "exemple": "àlo kè wo plè ku èci",
+  "ref": "Genèse 17:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kù èdo",
+  "sens": "creuser un trou",
+  "exemple": "eye e kù èdo ɖo Tèrebĩti kè lè …",
+  "ref": "Genèse 35:4",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kù kpla èkɔ̀ na",
+  "sens": "enlacer le cou de",
+  "exemple": "kù kpla èkɔ̀ na ɛ̀",
+  "ref": "Genèse 33:4",
   "statut": "attesté"
  },
  {
@@ -7931,13 +8106,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "kusɛ̃sɛ̃",
-  "sens": "semence, fruit",
-  "exemple": "woa ɖo woabe kusɛ̃sɛ̃wo",
-  "ref": "Genèse 1:11",
-  "statut": "attesté"
- },
- {
   "mot": "ku tɔgbe",
   "sens": "devenir vieillard",
   "exemple": "Abràham ku tɔgbe ɖo e sĩ xɔ̀ èpè …",
@@ -7959,17 +8127,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "la ɖù",
-  "sens": "à manger",
-  "exemple": "… wo mu ɖo ènu ɖe la ɖù òa",
-  "ref": "Marc 8:1",
-  "statut": "attesté"
- },
- {
   "mot": "lãmè",
   "sens": "corps, intérieur",
   "exemple": "Bɛlzebul lè lãmè na ɛ̀",
   "ref": "Marc 3:22",
+  "statut": "attesté"
+ },
+ {
+  "mot": "la ɖù",
+  "sens": "à manger",
+  "exemple": "… wo mu ɖo ènu ɖe la ɖù òa",
+  "ref": "Marc 8:1",
   "statut": "attesté"
  },
  {
@@ -7984,6 +8152,76 @@
   "sens": "attraper, saisir, prendre, retenir",
   "exemple": "le è",
   "ref": "Marc 14:46",
+  "statut": "attesté"
+ },
+ {
+  "mot": "lebè",
+  "sens": "garder, observer",
+  "exemple": "mì le lebè … mìabe èkɔ̀nuwo",
+  "ref": "Marc 7:9",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "lebè na",
+  "sens": "prendre soin de, garder",
+  "exemple": "wo lebè na Abràm nyuɛ̃ ɖe",
+  "ref": "Genèse 12:16",
+  "statut": "attesté"
+ },
+ {
+  "mot": "lekè",
+  "sens": "comment",
+  "exemple": "… le ji lekè wo la wɔ̀ la wù …",
+  "ref": "Marc 11:18",
+  "statut": "attesté"
+ },
+ {
+  "mot": "leke",
+  "sens": "comme",
+  "exemple": "Kpɔ leke èxɔ̀a nyɔ ɖa !",
+  "ref": "Marc 13:1",
+  "statut": "attesté"
+ },
+ {
+  "mot": "lekea",
+  "sens": "maintenant, ainsi",
+  "exemple": "Ènyè kè kpò keŋu-keŋu lekea",
+  "ref": "Genèse 18:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "lekè … ɖo",
+  "sens": "comment",
+  "exemple": "ku lekè be ku ŋuzĩzĩ na wò ɖoa",
+  "ref": "Marc 5:19",
+  "statut": "attesté"
+ },
+ {
+  "mot": "leke … ɖo",
+  "sens": "comment",
+  "exemple": "… leke ye Kristò teŋu nyi David be èvi ɖo …",
+  "ref": "Marc 12:37",
+  "statut": "attesté"
+ },
+ {
+  "mot": "lelele",
+  "sens": "idéophone d'intensité",
+  "exemple": "e do àpa lelele",
+  "ref": "Marc 5:7",
+  "statut": "attesté"
+ },
+ {
+  "mot": "lètè",
+  "sens": "se tenir debout, être debout, se tenir",
+  "exemple": "… e kpɔ ŋusù ètɔ̃ lètè gogo e gbɔ",
+  "ref": "Genèse 18:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "lètè gã",
+  "sens": "être bien droit",
+  "exemple": "Mì kpɔɖa ! Dɔ̃ŋùkusua gbà lètè gãa",
+  "ref": "Genèse 29:7",
   "statut": "attesté"
  },
  {
@@ -8036,20 +8274,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "lebè",
-  "sens": "garder, observer",
-  "exemple": "mì le lebè … mìabe èkɔ̀nuwo",
-  "ref": "Marc 7:9",
-  "statut": "confirmé"
- },
- {
-  "mot": "lebè na",
-  "sens": "prendre soin de, garder",
-  "exemple": "wo lebè na Abràm nyuɛ̃ ɖe",
-  "ref": "Genèse 12:16",
-  "statut": "attesté"
- },
- {
   "mot": "lè e mè",
   "sens": "c'est dedans, c'est le cas",
   "exemple": "E lè e mè tutu be e nyi …",
@@ -8068,48 +8292,6 @@
   "sens": "être sur le point de, avoir l'intention de",
   "exemple": "… nya be yè le ja si jo ò",
   "ref": "Genèse 31:20",
-  "statut": "attesté"
- },
- {
-  "mot": "lekè",
-  "sens": "comment",
-  "exemple": "… le ji lekè wo la wɔ̀ la wù …",
-  "ref": "Marc 11:18",
-  "statut": "attesté"
- },
- {
-  "mot": "leke",
-  "sens": "comme",
-  "exemple": "Kpɔ leke èxɔ̀a nyɔ ɖa !",
-  "ref": "Marc 13:1",
-  "statut": "attesté"
- },
- {
-  "mot": "lekea",
-  "sens": "maintenant, ainsi",
-  "exemple": "Ènyè kè kpò keŋu-keŋu lekea",
-  "ref": "Genèse 18:12",
-  "statut": "attesté"
- },
- {
-  "mot": "lekè … ɖo",
-  "sens": "comment",
-  "exemple": "ku lekè be ku ŋuzĩzĩ na wò ɖoa",
-  "ref": "Marc 5:19",
-  "statut": "attesté"
- },
- {
-  "mot": "leke … ɖo",
-  "sens": "comment",
-  "exemple": "leke ye Kristò teŋu nyi David be èvi …",
-  "ref": "Marc 12:37",
-  "statut": "attesté"
- },
- {
-  "mot": "lelele",
-  "sens": "idéophone d'intensité",
-  "exemple": "e do àpa lelele",
-  "ref": "Marc 5:7",
   "statut": "attesté"
  },
  {
@@ -8138,20 +8320,6 @@
   "sens": "tenir l'œil sur, veiller sur, observer",
   "exemple": "Sumɔvi kèa le ŋùku ɖo tùgbɛ̀jɛvia ŋuti",
   "ref": "Genèse 24:21",
-  "statut": "attesté"
- },
- {
-  "mot": "lètè",
-  "sens": "se tenir debout, être debout, se tenir",
-  "exemple": "… e kpɔ ŋusù ètɔ̃ lètè gogo e gbɔ",
-  "ref": "Genèse 18:2",
-  "statut": "attesté"
- },
- {
-  "mot": "lètè gã",
-  "sens": "être bien droit",
-  "exemple": "Mì kpɔɖa ! Dɔ̃ŋùkusua gbà lètè gãa",
-  "ref": "Genèse 29:7",
   "statut": "attesté"
  },
  {
@@ -8323,13 +8491,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "lɔ̃ ɖo … ji",
-  "sens": "accepter",
-  "exemple": "… mì mu lɔ̃ ɖo miabe èvo sòso be …",
-  "ref": "Genèse 34:17",
-  "statut": "attesté"
- },
- {
   "mot": "lɔ̀gàvi",
   "sens": "petit anneau",
   "exemple": "… sɔ sìka lɔ̀gàvi ɖèka kè ɖo gramà àdɛ̃ …",
@@ -8347,7 +8508,7 @@
   "mot": "lɔkè",
   "sens": "loquet, serrure",
   "exemple": "lɔkèa be àlɔ̀",
-  "ref": "Cantique des cantiques 5:1-5",
+  "ref": "Cantique des cantiques 5:5",
   "statut": "attesté"
  },
  {
@@ -8355,6 +8516,13 @@
   "sens": "amour",
   "exemple": "eye wò ɖè lɔ̃lɔ̃ gã wòa fiɔ mù",
   "ref": "Genèse 19:19",
+  "statut": "attesté"
+ },
+ {
+  "mot": "lɔ̃ ɖo … ji",
+  "sens": "accepter",
+  "exemple": "… mu lɔ̃ ɖo miabe èvo sòso be ènyàa ji …",
+  "ref": "Genèse 34:17",
   "statut": "attesté"
  },
  {
@@ -8393,13 +8561,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "mà a",
-  "sens": "particule interrogative indirecte, « si … »",
-  "exemple": "lè ànyigbã be ŋùmè mà a",
-  "ref": "Genèse 8:8",
-  "statut": "attesté"
- },
- {
   "mot": "màa",
   "sens": "particule interrogative",
   "exemple": "… la va ɖè è lè àtisògaa ŋuti màa",
@@ -8419,6 +8580,13 @@
   "exemple": "èlãha mamã vòvòawo",
   "ref": "Genèse 32:17",
   "statut": "confirmé"
+ },
+ {
+  "mot": "mamãmè",
+  "sens": "moitié, demi",
+  "exemple": "metà mamãmè ku èfã",
+  "ref": "1 Rois 7:31",
+  "statut": "attesté"
  },
  {
   "mot": "mànya",
@@ -8491,17 +8659,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "mà xɔ̀sè",
-  "sens": "ne pas croire",
-  "exemple": "so woabe mà xɔ̀sè ku èjì tìtri ŋuti",
-  "ref": "Marc 16:14",
-  "statut": "attesté"
- },
- {
   "mot": "mà-",
   "sens": "sans, ne pas",
   "exemple": "vɔ̀a èvo mà-sòtɔa",
   "ref": "Genèse 17:14",
+  "statut": "attesté"
+ },
+ {
+  "mot": "mà a",
+  "sens": "particule interrogative indirecte, « si … »",
+  "exemple": "lè ànyigbã be ŋùmè mà a",
+  "ref": "Genèse 8:8",
   "statut": "attesté"
  },
  {
@@ -8516,6 +8684,20 @@
   "sens": "pas pur",
   "exemple": "eye èlã mà-kɔ̀ mà-kɔ̀ a",
   "ref": "Genèse 7:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "mà-vɔ",
+  "sens": "qui ne finit pas",
+  "exemple": "Zòɖùɖu mà-vɔ kèa",
+  "ref": "Genèse 17:7",
+  "statut": "attesté"
+ },
+ {
+  "mot": "mà xɔ̀sè",
+  "sens": "ne pas croire",
+  "exemple": "so woabe mà xɔ̀sè ku èjì tìtri ŋuti",
+  "ref": "Marc 16:14",
   "statut": "attesté"
  },
  {
@@ -8544,13 +8726,6 @@
   "sens": "négation",
   "exemple": "wo nu ma va yì gbèɖe ò",
   "ref": "Genèse 8:22",
-  "statut": "attesté"
- },
- {
-  "mot": "mà-vɔ",
-  "sens": "qui ne finit pas",
-  "exemple": "Zòɖùɖu mà-vɔ kèa",
-  "ref": "Genèse 17:7",
   "statut": "attesté"
  },
  {
@@ -8592,7 +8767,7 @@
   "mot": "mia",
   "sens": "nous, notre",
   "exemple": "mia fìã àjɔ̀gbè",
-  "ref": "Cantique des cantiques 5:6-10",
+  "ref": "Cantique des cantiques 5:9",
   "statut": "attesté"
  },
  {
@@ -8617,6 +8792,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "mìawo",
+  "sens": "vous, forme appuyée",
+  "exemple": "mìawo ya",
+  "ref": "Marc 4:11",
+  "statut": "attesté"
+ },
+ {
   "mot": "mia de",
   "sens": "chez nous (woa de : chez eux)",
   "exemple": "ne ma yì mia de",
@@ -8635,13 +8817,6 @@
   "sens": "le nôtre",
   "exemple": "ne ècrɔ̃nua bèa trɔ zũ mia tɔ̀",
   "ref": "Marc 12:7",
-  "statut": "attesté"
- },
- {
-  "mot": "mìawo",
-  "sens": "vous, forme appuyée",
-  "exemple": "mìawo ya",
-  "ref": "Marc 4:11",
   "statut": "attesté"
  },
  {
@@ -8736,6 +8911,13 @@
   "statut": "confirmé"
  },
  {
+  "mot": "mumu",
+  "sens": "vert, frais",
+  "exemple": "àmìti be àmàkpa mumu",
+  "ref": "Genèse 8:11",
+  "statut": "attesté"
+ },
+ {
   "mot": "mu gbà … ɖe ò",
   "sens": "ne… plus du tout",
   "exemple": "eye mu gbà trɔ va e gbɔ ɖe …",
@@ -8792,13 +8974,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "mumu",
-  "sens": "vert, frais",
-  "exemple": "àmìti be àmàkpa mumu",
-  "ref": "Genèse 8:11",
-  "statut": "attesté"
- },
- {
   "mot": "mu nyi ye tɔ̀ ò",
   "sens": "qui n'est pas le sien",
   "exemple": "… ànyigbã kè mu nyi ye tɔ̀ òa ji",
@@ -8808,7 +8983,7 @@
  {
   "mot": "mu … ɖekpekpe … ò",
   "sens": "aucun",
-  "exemple": "mu kpɔ kpeɖoŋutɔ ɖekpekpe ò",
+  "exemple": "mu kpɔ kpeɖoŋutɔ ɖekpekpe kè ɖo yebe nɔ̀nɔmè ò",
   "ref": "Genèse 2:20",
   "statut": "attesté"
  },
@@ -8853,6 +9028,13 @@
   "exemple": "kèwo puna èsìa",
   "ref": "Genèse 1:20",
   "statut": "confirmé"
+ },
+ {
+  "mot": "nana",
+  "sens": "donne (habituel",
+  "exemple": "àti kè nana àgbèa",
+  "ref": "Genèse 2:9",
+  "statut": "attesté"
  },
  {
   "mot": "na àgbè",
@@ -8907,14 +9089,7 @@
   "mot": "na èmɔ",
   "sens": "donner le chemin, donner le chemin = permettre, permettre",
   "exemple": "be bèa na èmɔ",
-  "ref": "Marc 6:55",
-  "statut": "attesté"
- },
- {
-  "mot": "nana",
-  "sens": "donne (habituel",
-  "exemple": "àti kè nana àgbèa",
-  "ref": "Genèse 2:9",
+  "ref": "Marc 6:56",
   "statut": "attesté"
  },
  {
@@ -8957,13 +9132,6 @@
   "sens": "que (subjonctif, pour, à, pour que, si",
   "exemple": "ne va e mè",
   "ref": "Genèse 1:3",
-  "statut": "attesté"
- },
- {
-  "mot": "ne ma",
-  "sens": "pour que je, pour que… ne… pas",
-  "exemple": "ne ma dro",
-  "ref": "Genèse 4:13",
   "statut": "attesté"
  },
  {
@@ -9016,6 +9184,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "ne ma",
+  "sens": "pour que je, pour que… ne… pas",
+  "exemple": "ne ma dro",
+  "ref": "Genèse 4:13",
+  "statut": "attesté"
+ },
+ {
   "mot": "ne woa ɖù",
   "sens": "à manger",
   "exemple": "eye woabe èkusɛ̃sɛ̃wo nyɔ ne woa ɖù a",
@@ -9044,41 +9219,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "nɔ̀ àgbè",
-  "sens": "vivre, être en vie",
-  "exemple": "Ekè Adàm nɔ̀ àgbè",
-  "ref": "Genèse 5:3",
-  "statut": "attesté"
- },
- {
-  "mot": "nɔ̀ ànyi",
-  "sens": "rester, demeurer, vivre, être assis, s'asseoir",
-  "exemple": "nɔ̀ ànyi",
-  "ref": "Marc 2:6",
-  "statut": "attesté"
- },
- {
-  "mot": "nɔ̀ èdu",
-  "sens": "habiter ensemble",
-  "exemple": "be wo mu gbà teŋu nɔ̀ èdu ò",
-  "ref": "Genèse 13:6",
-  "statut": "attesté"
- },
- {
-  "mot": "nɔ̀ èdu ku",
-  "sens": "vivre avec, être ensemble avec",
-  "exemple": "àmè kèwo nɔ̀ èdu ku Yesù",
-  "ref": "Marc 16:10",
-  "statut": "confirmé"
- },
- {
-  "mot": "nɔ̀ èsì ji",
-  "sens": "rester sur l'eau",
-  "exemple": "ku àti nɔ̀ èsì ji",
-  "ref": "Genèse 6:14",
-  "statut": "attesté"
- },
- {
   "mot": "nɔ̀nà",
   "sens": "rester, habituel",
   "exemple": "kè nɔ̀nà gòxɔwo mè",
@@ -9090,20 +9230,6 @@
   "sens": "forme, manière, image, espèce, état",
   "exemple": "nɔ̀nɔmè kè",
   "ref": "Marc 9:3",
-  "statut": "attesté"
- },
- {
-  "mot": "nɔ̀ ŋùtè",
-  "sens": "veiller",
-  "exemple": "… mu teŋu nɔ̀ ŋùtè gà pòpo ɖèka tètè …",
-  "ref": "Marc 14:37",
-  "statut": "attesté"
- },
- {
-  "mot": "nɔ̀ ŋùzɔ̃",
-  "sens": "rester éveillé, veiller",
-  "exemple": "ne mìa nɔ̀ ŋùzɔ̃",
-  "ref": "Marc 13:33",
   "statut": "attesté"
  },
  {
@@ -9142,6 +9268,55 @@
   "statut": "attesté"
  },
  {
+  "mot": "nɔ̀ àgbè",
+  "sens": "vivre, être en vie",
+  "exemple": "Ekè Adàm nɔ̀ àgbè",
+  "ref": "Genèse 5:3",
+  "statut": "attesté"
+ },
+ {
+  "mot": "nɔ̀ ànyi",
+  "sens": "rester, demeurer, vivre, être assis, s'asseoir",
+  "exemple": "nɔ̀ ànyi",
+  "ref": "Marc 2:6",
+  "statut": "attesté"
+ },
+ {
+  "mot": "nɔ̀ èdu",
+  "sens": "habiter ensemble",
+  "exemple": "be wo mu gbà teŋu nɔ̀ èdu ò",
+  "ref": "Genèse 13:6",
+  "statut": "attesté"
+ },
+ {
+  "mot": "nɔ̀ èdu ku",
+  "sens": "vivre avec, être ensemble avec",
+  "exemple": "àmè kèwo nɔ̀ èdu ku Yesù",
+  "ref": "Marc 16:10",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "nɔ̀ èsì ji",
+  "sens": "rester sur l'eau",
+  "exemple": "ku àti nɔ̀ èsì ji",
+  "ref": "Genèse 6:14",
+  "statut": "attesté"
+ },
+ {
+  "mot": "nɔ̀ ŋùtè",
+  "sens": "veiller",
+  "exemple": "… mu teŋu nɔ̀ ŋùtè gà pòpo ɖèka tètè …",
+  "ref": "Marc 14:37",
+  "statut": "attesté"
+ },
+ {
+  "mot": "nɔ̀ ŋùzɔ̃",
+  "sens": "rester éveillé, veiller",
+  "exemple": "ne mìa nɔ̀ ŋùzɔ̃",
+  "ref": "Marc 13:33",
+  "statut": "attesté"
+ },
+ {
   "mot": "nɔ̀ … ji",
   "sens": "être sur",
   "exemple": "la nɔ̀ èsrɔ̃ wò ji",
@@ -9166,7 +9341,7 @@
   "mot": "nukɛ",
   "sens": "quoi",
   "exemple": "nukɛ ye",
-  "ref": "Cantique des cantiques 5:6-10",
+  "ref": "Cantique des cantiques 5:9",
   "statut": "attesté"
  },
  {
@@ -9194,7 +9369,7 @@
   "mot": "nupo",
   "sens": "parole",
   "exemple": "kè be le pò nupoa",
-  "ref": "Cantique des cantiques 5:6-10",
+  "ref": "Cantique des cantiques 5:6",
   "statut": "attesté"
  },
  {
@@ -9205,17 +9380,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "nu va yì",
-  "sens": "finir, passer",
-  "exemple": "… fòfo wò be èjì bibia nu va yìa",
-  "ref": "Genèse 27:45",
-  "statut": "attesté"
- },
- {
   "mot": "nuvuɛ̃",
   "sens": "mal, péché",
   "exemple": "Àmè kè la dɔ̃ … ɖo nuvuɛ̃ mèa",
   "ref": "Marc 9:42",
+  "statut": "attesté"
+ },
+ {
+  "mot": "nu va yì",
+  "sens": "finir, passer",
+  "exemple": "… fòfo wò be èjì bibia nu va yìa",
+  "ref": "Genèse 27:45",
   "statut": "attesté"
  },
  {
@@ -9254,6 +9429,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "nyàwo",
+  "sens": "vérité, la vérité, vraie, vraiment, en vérité",
+  "exemple": "gblɔ̃ɖɛtɔ nyàwo",
+  "ref": "Marc 11:32",
+  "statut": "attesté"
+ },
+ {
   "mot": "nya kpɔ",
   "sens": "beau à voir",
   "exemple": "àti kèwo nya kpɔ",
@@ -9265,13 +9447,6 @@
   "sens": "connaître un homme",
   "exemple": "kèwo mu nya ŋusù òa",
   "ref": "Genèse 19:8",
-  "statut": "attesté"
- },
- {
-  "mot": "nyàwo",
-  "sens": "vérité, la vérité, vraie, vraiment, en vérité",
-  "exemple": "gblɔ̃ɖɛtɔ nyàwo",
-  "ref": "Marc 11:32",
   "statut": "attesté"
  },
  {
@@ -9359,20 +9534,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "nyɔ lè … gbɔ",
-  "sens": "« être bon auprès de », plaire",
-  "exemple": "… ji be yèa nyɔ lè àmèha a gbɔa",
-  "ref": "Marc 15:15",
-  "statut": "attesté"
- },
- {
-  "mot": "nyɔ na",
-  "sens": "être bon pour",
-  "exemple": "wɔ̀ ènu kè nyɔ na wòa ku ì",
-  "ref": "Genèse 16:6",
-  "statut": "attesté"
- },
- {
   "mot": "nyɔ̃nù",
   "sens": "femme",
   "exemple": "nɔ̀vi nyè nyɔ̃nù",
@@ -9391,6 +9552,20 @@
   "sens": "ce qui est aux femmes",
   "exemple": "eye Sarà kpò àsi ɖo ànyi, nyɔ̃nùwo tɔ̀a",
   "ref": "Genèse 18:11",
+  "statut": "attesté"
+ },
+ {
+  "mot": "nyɔ lè … gbɔ",
+  "sens": "« être bon auprès de », plaire",
+  "exemple": "… ji be yèa nyɔ lè àmèha a gbɔa",
+  "ref": "Marc 15:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "nyɔ na",
+  "sens": "être bon pour",
+  "exemple": "wɔ̀ ènu kè nyɔ na wòa ku ì",
+  "ref": "Genèse 16:6",
   "statut": "attesté"
  },
  {
@@ -9590,13 +9765,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "ŋùku kpɔpe",
-  "sens": "là où l'œil voit",
-  "exemple": "… àtiviawo sɔ dà ɖo èlãwo be ŋùku kpɔpe",
-  "ref": "Genèse 30:38",
-  "statut": "attesté"
- },
- {
   "mot": "ŋùkumè",
   "sens": "devant, face, surface, visage, présence",
   "exemple": "ànyigbã kpata be ŋùkumè",
@@ -9608,6 +9776,13 @@
   "sens": "yeux, œil",
   "exemple": "Yesù kɔ ŋùkuvi yì èji",
   "ref": "Marc 7:34",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ŋùku kpɔpe",
+  "sens": "là où l'œil voit",
+  "exemple": "… àtiviawo sɔ dà ɖo èlãwo be ŋùku kpɔpe",
+  "ref": "Genèse 30:38",
   "statut": "attesté"
  },
  {
@@ -9667,13 +9842,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "ŋuti fàfa",
-  "sens": "paix",
-  "exemple": "Àmè kèawo lè ŋuti fàfa mè ku mi",
-  "ref": "Genèse 34:21",
-  "statut": "attesté"
- },
- {
   "mot": "ŋutilã",
   "sens": "corps, chair",
   "exemple": "eye wo àmè èvèawo la nyi ŋutilã ɖèka",
@@ -9692,6 +9860,13 @@
   "sens": "compagnon, « celui qui est à côté »",
   "exemple": "… ku yebe ŋutimewoa, èsì ne woa sɔ klɔ …",
   "ref": "Genèse 24:32",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ŋuti fàfa",
+  "sens": "paix",
+  "exemple": "Àmè kèawo lè ŋuti fàfa mè ku mi",
+  "ref": "Genèse 34:21",
   "statut": "attesté"
  },
  {
@@ -9725,8 +9900,8 @@
  {
   "mot": "ò … ò",
   "sens": "soit … soit",
-  "exemple": "kɔpewo mè ò",
-  "ref": "Marc 6:55",
+  "exemple": "kɔpewo mè ò, èdùwo mè, àlo àgblètawo ò",
+  "ref": "Marc 6:56",
   "statut": "attesté"
  },
  {
@@ -9800,13 +9975,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "pò èto mè",
-  "sens": "frapper à l'oreille, gifler",
-  "exemple": "Eye sumɔ̃viawo pò èto mè na ɛ̀",
-  "ref": "Marc 14:65",
-  "statut": "attesté"
- },
- {
   "mot": "pòhla do",
   "sens": "entourer",
   "exemple": "e ye pòhla do Kucè be èdùa",
@@ -9818,6 +9986,27 @@
   "sens": "invoquer, proclamer",
   "exemple": "Izàk pòmlã Tɔhonɔ̀ na èsrɔ̃a",
   "ref": "Genèse 25:21",
+  "statut": "attesté"
+ },
+ {
+  "mot": "pòpo",
+  "sens": "coup, frapper, souffler",
+  "exemple": "tɔ pòpo",
+  "ref": "Marc 4:37",
+  "statut": "attesté"
+ },
+ {
+  "mot": "pòxla",
+  "sens": "entourer",
+  "exemple": "pòxla do Yesù",
+  "ref": "Marc 3:32",
+  "statut": "attesté"
+ },
+ {
+  "mot": "pò èto mè",
+  "sens": "frapper à l'oreille, gifler",
+  "exemple": "Eye sumɔ̃viawo pò èto mè na ɛ̀",
+  "ref": "Marc 14:65",
   "statut": "attesté"
  },
  {
@@ -9849,20 +10038,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "pòpo",
-  "sens": "coup, frapper, souffler",
-  "exemple": "tɔ pòpo",
-  "ref": "Marc 4:37",
-  "statut": "attesté"
- },
- {
-  "mot": "pòxla",
-  "sens": "entourer",
-  "exemple": "pòxla do Yesù",
-  "ref": "Marc 3:32",
-  "statut": "attesté"
- },
- {
   "mot": "pò … ku àtãŋù",
   "sens": "fouetter",
   "exemple": "… a, e na wo pò Yesù ku àtãŋù",
@@ -9875,6 +10050,13 @@
   "exemple": "pu keŋu-keŋu ɖa !",
   "ref": "Marc 11:21",
   "statut": "confirmé"
+ },
+ {
+  "mot": "pupui",
+  "sens": "sec",
+  "exemple": "lè ànyigbã pupuia jiawo",
+  "ref": "Genèse 7:22",
+  "statut": "attesté"
  },
  {
   "mot": "pu ànyi",
@@ -9895,13 +10077,6 @@
   "sens": "se chauffer au feu",
   "exemple": "le pu èzò",
   "ref": "Marc 14:54",
-  "statut": "attesté"
- },
- {
-  "mot": "pupui",
-  "sens": "sec",
-  "exemple": "lè ànyigbã pupuia jiawo",
-  "ref": "Genèse 7:22",
   "statut": "attesté"
  },
  {
@@ -9926,13 +10101,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "sã ŋùku",
-  "sens": "tourner les yeux",
-  "exemple": "wo sã ŋùku kpɔ àfi sia àfi",
-  "ref": "Marc 9:8",
-  "statut": "attesté"
- },
- {
   "mot": "sàsra",
   "sens": "qui coule",
   "exemple": "Ètɔ̀ sàsra ɖe",
@@ -9951,6 +10119,13 @@
   "sens": "offrir en sacrifice, sacrifice",
   "exemple": "yì savɔ na Mawu",
   "ref": "Genèse 4:3",
+  "statut": "attesté"
+ },
+ {
+  "mot": "sã ŋùku",
+  "sens": "tourner les yeux",
+  "exemple": "wo sã ŋùku kpɔ àfi sia àfi",
+  "ref": "Marc 9:8",
   "statut": "attesté"
  },
  {
@@ -10017,13 +10192,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "sɛ̃ èku",
-  "sens": "porter du fruit, des grains",
-  "exemple": "e sɛ̃ èkua",
-  "ref": "Marc 4:29",
-  "statut": "attesté"
- },
- {
   "mot": "sɛ̃kpɛ̃",
   "sens": "maudire",
   "exemple": "Kpɛ̃sɛ̃ na àmè kè la sɛ̃kpɛ̃ na wòa",
@@ -10066,6 +10234,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "sɛ̃ èku",
+  "sens": "porter du fruit, des grains",
+  "exemple": "e sɛ̃ èkua",
+  "ref": "Marc 4:29",
+  "statut": "attesté"
+ },
+ {
   "mot": "si",
   "sens": "eau, main, fuir",
   "exemple": "si",
@@ -10094,20 +10269,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "sì àmì",
-  "sens": "oindre",
-  "exemple": "E jèŋùkɔ̀ sì àmì na ŋutilã nyè",
-  "ref": "Marc 14:8",
-  "statut": "attesté"
- },
- {
-  "mot": "sì àmì na",
-  "sens": "frotter d'huile, oindre",
-  "exemple": "Wo sì àmì na èdɔ̀nɔ̀ sùgbɔ",
-  "ref": "Marc 6:13",
-  "statut": "attesté"
- },
- {
   "mot": "sidù",
   "sens": "courir",
   "exemple": "eye wo sidù",
@@ -10129,13 +10290,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "si jo",
-  "sens": "fuir, s'enfuir",
-  "exemple": "si jo àma àma",
-  "ref": "Marc 14:52",
-  "statut": "attesté"
- },
- {
   "mot": "sìka",
   "sens": "or",
   "exemple": "lè klòsalò ku sìka gomè",
@@ -10147,20 +10301,6 @@
   "sens": "objet en or",
   "exemple": "Sumɔvia ɖè klòsalò ku sìkanuwo to",
   "ref": "Genèse 24:53",
-  "statut": "attesté"
- },
- {
-  "mot": "si lè … ŋùkɔ̀",
-  "sens": "fuir devant",
-  "exemple": "… wò le si lè fòfo wò Esaò be …",
-  "ref": "Genèse 35:1",
-  "statut": "attesté"
- },
- {
-  "mot": "si mè",
-  "sens": "dans les mains de",
-  "exemple": "lè àmàdàtɔ fuu si mè",
-  "ref": "Marc 5:26",
   "statut": "attesté"
  },
  {
@@ -10199,10 +10339,52 @@
   "statut": "attesté"
  },
  {
+  "mot": "sìtuɖèɖe",
+  "sens": "bénédiction",
+  "exemple": "Sìtuɖèɖe e nyi na Abràm",
+  "ref": "Genèse 14:19",
+  "statut": "confirmé"
+ },
+ {
   "mot": "sìtume",
   "sens": "béni, « celui qui est dans la bénédiction »",
   "exemple": "Va, Tɔhonɔ̀ be sìtume",
   "ref": "Genèse 24:31",
+  "statut": "attesté"
+ },
+ {
+  "mot": "sì àmì",
+  "sens": "oindre",
+  "exemple": "E jèŋùkɔ̀ sì àmì na ŋutilã nyè",
+  "ref": "Marc 14:8",
+  "statut": "attesté"
+ },
+ {
+  "mot": "sì àmì na",
+  "sens": "frotter d'huile, oindre",
+  "exemple": "Wo sì àmì na èdɔ̀nɔ̀ sùgbɔ",
+  "ref": "Marc 6:13",
+  "statut": "attesté"
+ },
+ {
+  "mot": "si jo",
+  "sens": "fuir, s'enfuir",
+  "exemple": "si jo àma àma",
+  "ref": "Marc 14:52",
+  "statut": "attesté"
+ },
+ {
+  "mot": "si lè … ŋùkɔ̀",
+  "sens": "fuir devant",
+  "exemple": "… wò le si lè fòfo wò Esaò be ŋùkɔ̀a",
+  "ref": "Genèse 35:1",
+  "statut": "attesté"
+ },
+ {
+  "mot": "si mè",
+  "sens": "dans les mains de",
+  "exemple": "lè àmàdàtɔ fuu si mè",
+  "ref": "Marc 5:26",
   "statut": "attesté"
  },
  {
@@ -10241,17 +10423,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "so e ŋuti",
-  "sens": "à son sujet",
-  "exemple": "… àlekè wo ŋlɔ̀ ɖɛ so e ŋutia nène",
-  "ref": "Marc 9:13",
-  "statut": "attesté"
- },
- {
   "mot": "sò èvo",
   "sens": "circoncire",
   "exemple": "la sò èvo",
   "ref": "Genèse 17:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "so e ŋuti",
+  "sens": "à son sujet",
+  "exemple": "… àlekè wo ŋlɔ̀ ɖɛ so e ŋutia nène",
+  "ref": "Marc 9:13",
   "statut": "attesté"
  },
  {
@@ -10311,6 +10493,20 @@
   "statut": "attesté"
  },
  {
+  "mot": "sɔ̀gbè",
+  "sens": "être convenable, en ordre, être en ordre, convenable",
+  "exemple": "eye yebe àyè sɔ̀gbèa",
+  "ref": "Marc 5:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "sɔkè",
+  "sens": "pardonner",
+  "exemple": "mù la sɔkè èdùa kpata",
+  "ref": "Genèse 18:26",
+  "statut": "attesté"
+ },
+ {
   "mot": "sɔ ɖo ɖokoe ji",
   "sens": "prendre sur soi, oser",
   "exemple": "Mù la sɔ ɖo ɖokoe nyè ji",
@@ -10332,24 +10528,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "sɔ̀gbè",
-  "sens": "être convenable, en ordre, être en ordre, convenable",
-  "exemple": "eye yebe àyè sɔ̀gbèa",
-  "ref": "Marc 5:15",
-  "statut": "attesté"
- },
- {
   "mot": "sɔ gbɔ̃jɛ̃",
   "sens": "prendre du repos",
   "exemple": "Mawu sɔ gbɔ̃jɛ̃",
   "ref": "Genèse 2:3",
-  "statut": "attesté"
- },
- {
-  "mot": "sɔkè",
-  "sens": "pardonner",
-  "exemple": "mù la sɔkè èdùa kpata",
-  "ref": "Genèse 18:26",
   "statut": "attesté"
  },
  {
@@ -10404,7 +10586,7 @@
  {
   "mot": "sɔ … do àsi na",
   "sens": "mettre dans la main de, livrer",
-  "exemple": "ne woa sɔ Àgbètɔ be Èvia do àsi …",
+  "exemple": "… ne woa sɔ Àgbètɔ be Èvia do àsi na …",
   "ref": "Marc 14:41",
   "statut": "attesté"
  },
@@ -10647,6 +10829,13 @@
   "statut": "confirmé"
  },
  {
+  "mot": "… ta",
+  "sens": "à cause de",
+  "exemple": "ku àŋɛ̀nyuɛ̃ a taa",
+  "ref": "Marc 8:35",
+  "statut": "attesté"
+ },
+ {
   "mot": "tafu",
   "sens": "tromper, escroquer",
   "exemple": "mù gbà tafu àmè ò",
@@ -10666,13 +10855,6 @@
   "exemple": "èsì kèwo lè lilikpoa be tamèa",
   "ref": "Genèse 1:7",
   "statut": "attesté"
- },
- {
-  "mot": "ta mu nyɔ òa",
-  "sens": "peut-être",
-  "exemple": "Ta mu nyɔ òa",
-  "ref": "Genèse 18:24",
-  "statut": "confirmé"
  },
  {
   "mot": "tànu",
@@ -10703,17 +10885,17 @@
   "statut": "attesté"
  },
  {
+  "mot": "ta mu nyɔ òa",
+  "sens": "peut-être",
+  "exemple": "Ta mu nyɔ òa",
+  "ref": "Genèse 18:24",
+  "statut": "confirmé"
+ },
+ {
   "mot": "tè",
   "sens": "essayer",
   "exemple": "tè … kpɔ",
   "ref": "Marc 1:13",
-  "statut": "attesté"
- },
- {
-  "mot": "tè gogo",
-  "sens": "s'approcher",
-  "exemple": "E tètè gogo",
-  "ref": "Genèse 18:23",
   "statut": "attesté"
  },
  {
@@ -10752,6 +10934,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "tè gogo",
+  "sens": "s'approcher",
+  "exemple": "E tètè gogo",
+  "ref": "Genèse 18:23",
+  "statut": "attesté"
+ },
+ {
   "mot": "tè … kpɔ",
   "sens": "éprouver",
   "exemple": "le ji la tè è kpɔ",
@@ -10759,17 +10948,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "tɛ ɖo … ŋuti",
-  "sens": "s'attacher à",
-  "exemple": "la tɛ ɖo èsrɔ̃a ŋuti",
-  "ref": "Marc 10:7",
-  "statut": "confirmé"
- },
- {
   "mot": "tɛ̀gbɛ̀",
   "sens": "toujours, à jamais",
   "exemple": "tɛ̀gbɛ̀",
   "ref": "Genèse 9:27",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "tɛ ɖo … ŋuti",
+  "sens": "s'attacher à",
+  "exemple": "la tɛ ɖo èsrɔ̃a ŋuti",
+  "ref": "Marc 10:7",
   "statut": "confirmé"
  },
  {
@@ -10787,10 +10976,45 @@
   "statut": "attesté"
  },
  {
+  "mot": "tĩ yo",
+  "sens": "poursuivre, persécuter",
+  "exemple": "àmè kèwo tĩ yo nyè",
+  "ref": "Psaumes 142:7",
+  "statut": "attesté"
+ },
+ {
   "mot": "to",
   "sens": "dire, bord, sortir, pousser, survenir",
   "exemple": "Lɔt to",
   "ref": "Genèse 19:6",
+  "statut": "attesté"
+ },
+ {
+  "mot": "togbɔ be",
+  "sens": "bien que, même si",
+  "exemple": "Togbɔ be wo sè be Yesù lè àgbè",
+  "ref": "Marc 16:11",
+  "statut": "attesté"
+ },
+ {
+  "mot": "toto va yì",
+  "sens": "le fait de passer, traverser",
+  "exemple": "Yàbɔk mè toto va yì",
+  "ref": "Genèse 32:23-33 (titre)",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tovò lè … ŋuti",
+  "sens": "excepté",
+  "exemple": "tovò lè Mawu ŋuti",
+  "ref": "Marc 10:18",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tovò na",
+  "sens": "être différent de, à part, excepté, à part de",
+  "exemple": "èɖe tovò na èɖe",
+  "ref": "Marc 14:59",
   "statut": "attesté"
  },
  {
@@ -10831,7 +11055,7 @@
  {
   "mot": "to jo lè … mè",
   "sens": "partir de, sortir de",
-  "exemple": "eye wo to jo lè Kaldeatɔwo be èdù …",
+  "exemple": "… wo to jo lè Kaldeatɔwo be èdù Uràa mè …",
   "ref": "Genèse 11:31",
   "statut": "attesté"
  },
@@ -10847,27 +11071,6 @@
   "sens": "sortir de l'intérieur de, sortir de",
   "exemple": "èsì ɖe to so ànyigbã mè",
   "ref": "Genèse 2:6",
-  "statut": "attesté"
- },
- {
-  "mot": "toto va yì",
-  "sens": "le fait de passer, traverser",
-  "exemple": "Yàbɔk mè toto va yì",
-  "ref": "Genèse 32:23",
-  "statut": "attesté"
- },
- {
-  "mot": "tovò lè … ŋuti",
-  "sens": "excepté",
-  "exemple": "tovò lè Mawu ŋuti",
-  "ref": "Marc 10:18",
-  "statut": "attesté"
- },
- {
-  "mot": "tovò na",
-  "sens": "être différent de, à part, excepté, à part de",
-  "exemple": "èɖe tovò na èɖe",
-  "ref": "Marc 14:59",
   "statut": "attesté"
  },
  {
@@ -10941,6 +11144,69 @@
   "statut": "attesté"
  },
  {
+  "mot": "tɔgbe",
+  "sens": "grand-père, ancêtre, vieil homme",
+  "exemple": "yebe tɔgbeyɔvi Lɔt",
+  "ref": "Genèse 11:31",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tɔgbekuku",
+  "sens": "vieillesse",
+  "exemple": "E ku lè yebe tɔgbekuku nyuɛ̃ mè",
+  "ref": "Genèse 25:8",
+  "statut": "attesté"
+ },
+ {
+  "mot": "Tɔhonɔ̀",
+  "sens": "Seigneur",
+  "exemple": "ɖo Tɔhonɔ̀ Mawu",
+  "ref": "Genèse 2:5",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tɔ̀nà",
+  "sens": "s'appeler, être nommé",
+  "exemple": "eye vifɛ̃a tɔ̀nà Raxɛ̀l",
+  "ref": "Genèse 29:16",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tɔ̀nyè",
+  "sens": "les miens",
+  "exemple": "… si ne wò mu yì tɔ̀nyèawo gbɔ ò",
+  "ref": "Genèse 24:41",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tɔtè",
+  "sens": "cesser, s'arrêter, se tenir, attendre",
+  "exemple": "tɔtè",
+  "ref": "Marc 5:29",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tɔtè kpɔ",
+  "sens": "s'arrêter pour voir, attendre",
+  "exemple": "mù la yì tɔtè kpɔ mì lè Galilea",
+  "ref": "Marc 14:28",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tɔ̀xɛ",
+  "sens": "particulier, spécial",
+  "exemple": "… be e trɔ zũ àmè gã tɔ̀xɛ ɖe",
+  "ref": "Genèse 24:35",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tɔ̀zĩ",
+  "sens": "se soulever",
+  "exemple": "dùkɔ̃a teŋu tɔ̀zĩ",
+  "ref": "Marc 14:2",
+  "statut": "attesté"
+ },
+ {
   "mot": "tɔ àsi",
   "sens": "toucher, mettre la main",
   "exemple": "tɔ ɛ̀ àsi",
@@ -10969,27 +11235,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "tɔgbe",
-  "sens": "grand-père, ancêtre, vieil homme",
-  "exemple": "yebe tɔgbeyɔvi Lɔt",
-  "ref": "Genèse 11:31",
-  "statut": "attesté"
- },
- {
-  "mot": "tɔgbekuku",
-  "sens": "vieillesse",
-  "exemple": "E ku lè yebe tɔgbekuku nyuɛ̃ mè",
-  "ref": "Genèse 25:8",
-  "statut": "attesté"
- },
- {
-  "mot": "Tɔhonɔ̀",
-  "sens": "Seigneur",
-  "exemple": "ɖo Tɔhonɔ̀ Mawu",
-  "ref": "Genèse 2:5",
-  "statut": "attesté"
- },
- {
   "mot": "tɔ̀ jɔ̀",
   "sens": "s'il te plaît, je t'en prie",
   "exemple": "Mìa tɔ̀ jɔ̀",
@@ -10997,38 +11242,10 @@
   "statut": "confirmé"
  },
  {
-  "mot": "tɔ̀nà",
-  "sens": "s'appeler, être nommé",
-  "exemple": "eye vifɛ̃a tɔ̀nà Raxɛ̀l",
-  "ref": "Genèse 29:16",
-  "statut": "attesté"
- },
- {
   "mot": "tɔ̀ nyè",
   "sens": "le mien",
   "exemple": "… la va trɔ zũ tɔ̀ nyè ò ?",
   "ref": "Genèse 15:8",
-  "statut": "attesté"
- },
- {
-  "mot": "tɔ̀nyè",
-  "sens": "les miens",
-  "exemple": "… si ne wò mu yì tɔ̀nyèawo gbɔ ò",
-  "ref": "Genèse 24:41",
-  "statut": "attesté"
- },
- {
-  "mot": "tɔtè",
-  "sens": "cesser, s'arrêter, se tenir, attendre",
-  "exemple": "tɔtè",
-  "ref": "Marc 5:29",
-  "statut": "attesté"
- },
- {
-  "mot": "tɔtè kpɔ",
-  "sens": "s'arrêter pour voir, attendre",
-  "exemple": "mù la yì tɔtè kpɔ mì lè Galilea",
-  "ref": "Marc 14:28",
   "statut": "attesté"
  },
  {
@@ -11053,23 +11270,9 @@
   "statut": "attesté"
  },
  {
-  "mot": "tɔ̀xɛ",
-  "sens": "particulier, spécial",
-  "exemple": "… be e trɔ zũ àmè gã tɔ̀xɛ ɖe",
-  "ref": "Genèse 24:35",
-  "statut": "attesté"
- },
- {
-  "mot": "tɔ̀zĩ",
-  "sens": "se soulever",
-  "exemple": "dùkɔ̃a teŋu tɔ̀zĩ",
-  "ref": "Marc 14:2",
-  "statut": "attesté"
- },
- {
   "mot": "tɔ … gbɔ̃gblɔ̃",
   "sens": "se mettre à dire",
-  "exemple": "tɔ ènu kèwo la va jɔ̀ ɖo e …",
+  "exemple": "… tɔ ènu kèwo la va jɔ̀ … gbɔ̃gblɔ̃ na wo",
   "ref": "Marc 10:32",
   "statut": "attesté"
  },
@@ -11116,6 +11319,20 @@
   "statut": "attesté"
  },
  {
+  "mot": "trɔva",
+  "sens": "revenir",
+  "exemple": "mu gbà trɔva … ò",
+  "ref": "Marc 13:16",
+  "statut": "attesté"
+ },
+ {
+  "mot": "trɔyì",
+  "sens": "retourner",
+  "exemple": "trɔyì àxomè",
+  "ref": "Marc 7:29",
+  "statut": "attesté"
+ },
+ {
   "mot": "trɔ do",
   "sens": "entourer, tourner autour, tout autour",
   "exemple": "trɔ do èawo",
@@ -11137,13 +11354,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "trɔva",
-  "sens": "revenir",
-  "exemple": "mu gbà trɔva … ò",
-  "ref": "Marc 13:16",
-  "statut": "attesté"
- },
- {
   "mot": "trɔ xɔ̀",
   "sens": "reprendre",
   "exemple": "trɔ xɔ̀ ɛ̀ ne wòa jo lè fikèa …",
@@ -11162,13 +11372,6 @@
   "sens": "retourner",
   "exemple": "wò la gbìgbɔ̀ trɔ yì ànyigbã mè",
   "ref": "Genèse 3:19",
-  "statut": "attesté"
- },
- {
-  "mot": "trɔyì",
-  "sens": "retourner",
-  "exemple": "trɔyì àxomè",
-  "ref": "Marc 7:29",
   "statut": "attesté"
  },
  {
@@ -11214,38 +11417,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "tù ànyi",
-  "sens": "poser à terre",
-  "exemple": "kpɔɖa wo sɔ àcrɔɛ ɖe tù ànyi",
-  "ref": "Genèse 28:12",
-  "statut": "attesté"
- },
- {
-  "mot": "tu èkà",
-  "sens": "délier la corde",
-  "exemple": "Mì tu èkà na ɛ̀",
-  "ref": "Marc 11:2",
-  "statut": "attesté"
- },
- {
-  "mot": "tù èkɔ̃",
-  "sens": "frapper du poing",
-  "exemple": "eye wo tù èkɔ̃ ɛ̀",
-  "ref": "Marc 14:65",
-  "statut": "attesté"
- },
- {
-  "mot": "tu ètã",
-  "sens": "cracher",
-  "exemple": "gbà tu ètã kɔ̀ ɖo e ŋuti",
-  "ref": "Marc 15:19",
-  "statut": "attesté"
- },
- {
   "mot": "tùgbɛ̀jɛ",
   "sens": "belle, jeune fille",
   "exemple": "Tùgbɛ̀jɛwo be tùgbɛ̀jɛ",
-  "ref": "Cantique des cantiques 5:6-10",
+  "ref": "Cantique des cantiques 5:9",
   "statut": "attesté"
  },
  {
@@ -11263,13 +11438,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "tu sì na",
-  "sens": "bénir",
-  "exemple": "Mawu tu sì na wo",
-  "ref": "Genèse 1:22",
-  "statut": "attesté"
- },
- {
   "mot": "tusì na",
   "sens": "bénir",
   "exemple": "Mawu tusì na àmè kè gbãnà",
@@ -11281,13 +11449,6 @@
   "sens": "se diriger vers",
   "exemple": "tùtà woa gbɔ",
   "ref": "Marc 6:48",
-  "statut": "attesté"
- },
- {
-  "mot": "tu taci",
-  "sens": "payer l'impôt",
-  "exemple": "… be mia tu taci na Romà fìɔgãa ?",
-  "ref": "Marc 12:14",
   "statut": "attesté"
  },
  {
@@ -11316,6 +11477,48 @@
   "sens": "effacer et faire partir, balayer",
   "exemple": "Nène a ye Tɔhonɔ̀ tutu … jo",
   "ref": "Genèse 7:23",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tù ànyi",
+  "sens": "poser à terre",
+  "exemple": "kpɔɖa wo sɔ àcrɔɛ ɖe tù ànyi",
+  "ref": "Genèse 28:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tu èkà",
+  "sens": "délier la corde",
+  "exemple": "Mì tu èkà na ɛ̀",
+  "ref": "Marc 11:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tù èkɔ̃",
+  "sens": "frapper du poing",
+  "exemple": "eye wo tù èkɔ̃ ɛ̀",
+  "ref": "Marc 14:65",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tu ètã",
+  "sens": "cracher",
+  "exemple": "gbà tu ètã kɔ̀ ɖo e ŋuti",
+  "ref": "Marc 15:19",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tu sì na",
+  "sens": "bénir",
+  "exemple": "Mawu tu sì na wo",
+  "ref": "Genèse 1:22",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tu taci",
+  "sens": "payer l'impôt",
+  "exemple": "… be mia tu taci na Romà fìɔgãa ?",
+  "ref": "Marc 12:14",
   "statut": "attesté"
  },
  {
@@ -11410,17 +11613,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "veve sèse",
-  "sens": "le fait de ressentir la douleur",
-  "exemple": "… àpa sɛ̃sɛ̃ɖe, lè veve sèse gã ɖe mè",
-  "ref": "Genèse 27:34",
-  "statut": "attesté"
- },
- {
   "mot": "vevesèse",
   "sens": "souffrance",
   "exemple": "… ekèawo ye la nyi vevesèsewo be gɔ̃mè jèje",
   "ref": "Marc 13:8",
+  "statut": "attesté"
+ },
+ {
+  "mot": "veve sèse",
+  "sens": "le fait de ressentir la douleur",
+  "exemple": "… àpa sɛ̃sɛ̃ɖe, lè veve sèse gã ɖe mè",
+  "ref": "Genèse 27:34",
   "statut": "attesté"
  },
  {
@@ -11445,6 +11648,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "vɛ̃gblè-jikpɔtɔ",
+  "sens": "vigneron, gardien de vigne (jikpɔtɔ : gardien)",
+  "exemple": "na vɛ̃gblè-jikpɔtɔ ɖewo",
+  "ref": "Marc 12:1",
+  "statut": "confirmé"
+ },
+ {
   "mot": "vɛ̃ku",
   "sens": "raisin",
   "exemple": "kè mè wo fiɔ̃na vɛ̃kuwo lèa",
@@ -11466,13 +11676,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "vi ɖe",
-  "sens": "un peu",
-  "exemple": "àzã vi ɖe kpò",
-  "ref": "Marc 4:17",
-  "statut": "attesté"
- },
- {
   "mot": "vifɛ̃",
   "sens": "les jeunes ; vifɛ̃mè : enfance",
   "exemple": "so vifɛ̃ yì àmèsĩsĩwo ji",
@@ -11485,6 +11688,13 @@
   "exemple": "Dèborà, nyɔ̃nù kè na ànɔ Rebekà vifɛ̃mèa ku",
   "ref": "Genèse 35:8",
   "statut": "attesté"
+ },
+ {
+  "mot": "vifɛ̃tɔ",
+  "sens": "cadet, cadette, le plus jeune",
+  "exemple": "Vifɛ̃tɔa yì dɔ̃ e gbɔ",
+  "ref": "Genèse 19:35",
+  "statut": "confirmé"
  },
  {
   "mot": "vitukui",
@@ -11501,6 +11711,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "vi ɖe",
+  "sens": "un peu",
+  "exemple": "àzã vi ɖe kpò",
+  "ref": "Marc 4:17",
+  "statut": "attesté"
+ },
+ {
   "mot": "vòdu",
   "sens": "divinité, fétiche, idole",
   "exemple": "… ŋuti wò fĩ vòdu nyèwo ɖo ò ?",
@@ -11512,13 +11729,6 @@
   "sens": "inimitié",
   "exemple": "Mù la do vòklã",
   "ref": "Genèse 3:15",
-  "statut": "attesté"
- },
- {
-  "mot": "vò lè … si",
-  "sens": "être libéré, délié de",
-  "exemple": "wò la vò lè ènu kè wò tà …",
-  "ref": "Genèse 24:8",
   "statut": "attesté"
  },
  {
@@ -11550,6 +11760,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "vò lè … si",
+  "sens": "être libéré, délié de",
+  "exemple": "… vò lè ènu kè wò tà … a si …",
+  "ref": "Genèse 24:8",
+  "statut": "attesté"
+ },
+ {
   "mot": "vɔ",
   "sens": "finir, et, plus",
   "exemple": "Ekè Mawu ɖo Adàm vɔ̀a",
@@ -11575,13 +11792,6 @@
   "sens": "déjà, mais",
   "exemple": "Mù xɔ̀sè vɔ̀a",
   "ref": "Marc 9:24",
-  "statut": "attesté"
- },
- {
-  "mot": "vɔ èvè",
-  "sens": "2",
-  "exemple": "èkà woeàsiɖèkɛ ci èwì vɔ èvè (782)",
-  "ref": "Genèse 5:26",
   "statut": "attesté"
  },
  {
@@ -11617,6 +11827,13 @@
   "sens": "fin, bout, limite",
   "exemple": "lè yebe àgblè be vɔ̀vɔnua",
   "ref": "Genèse 23:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "vɔ èvè",
+  "sens": "2",
+  "exemple": "èkà woeàsiɖèkɛ ci èwì vɔ èvè (782)",
+  "ref": "Genèse 5:26",
   "statut": "attesté"
  },
  {
@@ -11727,7 +11944,7 @@
  {
   "mot": "wla … do",
   "sens": "cacher à",
-  "exemple": "… la teŋu wla ènu kè mù la wɔ̀a …",
+  "exemple": "… la teŋu wla ènu kè mù la wɔ̀a do …",
   "ref": "Genèse 18:17",
   "statut": "attesté"
  },
@@ -11760,17 +11977,17 @@
   "statut": "attesté"
  },
  {
+  "mot": "woawo",
+  "sens": "eux, forme appuyée",
+  "exemple": "eye woawo cã wo ɖù ì",
+  "ref": "Marc 2:26",
+  "statut": "attesté"
+ },
+ {
   "mot": "woa de",
   "sens": "chez eux",
   "exemple": "eye be trɔ yì woa de",
   "ref": "Genèse 32:1",
-  "statut": "attesté"
- },
- {
-  "mot": "wo àmè èvè",
-  "sens": "eux deux",
-  "exemple": "ye wo àmè èvèa",
-  "ref": "Genèse 2:24",
   "statut": "attesté"
  },
  {
@@ -11792,20 +12009,6 @@
   "sens": "leur père",
   "exemple": "… àwùa sɔ yì cɔ̃ woa tɔa be àma",
   "ref": "Genèse 9:23",
-  "statut": "attesté"
- },
- {
-  "mot": "wo àvi",
-  "sens": "pleurer",
-  "exemple": "E to zè ɖèka eye e wo àvi",
-  "ref": "Marc 14:72",
-  "statut": "attesté"
- },
- {
-  "mot": "woawo",
-  "sens": "eux, forme appuyée",
-  "exemple": "eye woawo cã wo ɖù ì",
-  "ref": "Marc 2:26",
   "statut": "attesté"
  },
  {
@@ -11851,6 +12054,20 @@
   "statut": "attesté"
  },
  {
+  "mot": "wo àmè èvè",
+  "sens": "eux deux",
+  "exemple": "ye wo àmè èvèa",
+  "ref": "Genèse 2:24",
+  "statut": "attesté"
+ },
+ {
+  "mot": "wo àvi",
+  "sens": "pleurer",
+  "exemple": "E to zè ɖèka eye e wo àvi",
+  "ref": "Marc 14:72",
+  "statut": "attesté"
+ },
+ {
   "mot": "wò ya",
   "sens": "toi, quant à toi",
   "exemple": "Vɔ̀a, wò ya, ɖù e ji",
@@ -11862,6 +12079,41 @@
   "sens": "faire, passer du temps",
   "exemple": "le wɔ̀",
   "ref": "Marc 1:30",
+  "statut": "attesté"
+ },
+ {
+  "mot": "wɔ̀amènɔ̀",
+  "sens": "pauvre",
+  "exemple": "… ma ègà kè wò la kpɔa na wɔ̀amènɔ̀wo",
+  "ref": "Marc 10:21",
+  "statut": "attesté"
+ },
+ {
+  "mot": "wɔ̀na",
+  "sens": "action, manière d'agir",
+  "exemple": "Ɖo àmèwo be wɔ̀na na be",
+  "ref": "Genèse 6:13",
+  "statut": "attesté"
+ },
+ {
+  "mot": "wɔ̀nà",
+  "sens": "faire habituellement",
+  "exemple": "eye be wɔ̀nà ɛ̀a nène",
+  "ref": "Marc 10:1",
+  "statut": "attesté"
+ },
+ {
+  "mot": "wɔ̀nu",
+  "sens": "manière d'agir",
+  "exemple": "ku woa wɔ̀nu sìgbè yɛ̀yìnɔ̀ nène",
+  "ref": "Marc 7:21-22",
+  "statut": "attesté"
+ },
+ {
+  "mot": "wɔ̀wɔ",
+  "sens": "le fait de faire",
+  "exemple": "gbòlò wɔ̀wɔ",
+  "ref": "Marc 7:21-22",
   "statut": "attesté"
  },
  {
@@ -11883,13 +12135,6 @@
   "sens": "faire la guerre à",
   "exemple": "wo wɔ̀ àhùa ku",
   "ref": "Genèse 14:1-2",
-  "statut": "attesté"
- },
- {
-  "mot": "wɔ̀amènɔ̀",
-  "sens": "pauvre",
-  "exemple": "… ma ègà kè wò la kpɔa na wɔ̀amènɔ̀wo",
-  "ref": "Marc 10:21",
   "statut": "attesté"
  },
  {
@@ -11923,7 +12168,7 @@
  {
   "mot": "wɔ̀ ɖo … ji",
   "sens": "agir selon",
-  "exemple": "… mù la wɔ̀ ɖo àjɔ̀gbè kè mù fìã …",
+  "exemple": "… wɔ̀ ɖo àjɔ̀gbè kè mù fìã … a ji",
   "ref": "Genèse 26:3",
   "statut": "attesté"
  },
@@ -11949,27 +12194,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "wɔ̀na",
-  "sens": "action, manière d'agir",
-  "exemple": "Ɖo àmèwo be wɔ̀na na be",
-  "ref": "Genèse 6:13",
-  "statut": "attesté"
- },
- {
-  "mot": "wɔ̀nà",
-  "sens": "faire habituellement",
-  "exemple": "eye be wɔ̀nà ɛ̀a nène",
-  "ref": "Marc 10:1",
-  "statut": "attesté"
- },
- {
-  "mot": "wɔ̀nu",
-  "sens": "manière d'agir",
-  "exemple": "ku woa wɔ̀nu sìgbè yɛ̀yìnɔ̀ nène",
-  "ref": "Marc 7:21-22",
-  "statut": "attesté"
- },
- {
   "mot": "wɔ̀ ŋùdã",
   "sens": "être étonnant",
   "exemple": "eye e wɔ̀ ŋùdã lè mìabe ŋùmè",
@@ -11988,13 +12212,6 @@
   "sens": "pécher contre",
   "exemple": "… mù gbà wɔ̀ vuɛ̃ ɖo ŋuti nyè ò",
   "ref": "Genèse 20:6",
-  "statut": "attesté"
- },
- {
-  "mot": "wɔ̀wɔ",
-  "sens": "le fait de faire",
-  "exemple": "gbòlò wɔ̀wɔ",
-  "ref": "Marc 7:21-22",
   "statut": "attesté"
  },
  {
@@ -12040,13 +12257,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "wu ènu",
-  "sens": "semer",
-  "exemple": "la yì wu ènu",
-  "ref": "Marc 4:3",
-  "statut": "attesté"
- },
- {
   "mot": "wuiwli",
   "sens": "petits",
   "exemple": "Èlãvi wuiwli ɖewo cã lè woa si",
@@ -12058,6 +12268,13 @@
   "sens": "petit",
   "exemple": "wuwlui ku gãgãwo",
   "ref": "Genèse 6:7",
+  "statut": "attesté"
+ },
+ {
+  "mot": "wu ènu",
+  "sens": "semer",
+  "exemple": "la yì wu ènu",
+  "ref": "Marc 4:3",
   "statut": "attesté"
  },
  {
@@ -12082,17 +12299,17 @@
   "statut": "attesté"
  },
  {
-  "mot": "xe èmɔ",
-  "sens": "barrer le chemin, empêcher",
-  "exemple": "mì mu gbà xe èmɔ na wo ò",
-  "ref": "Marc 10:14",
-  "statut": "attesté"
- },
- {
   "mot": "xèvi",
   "sens": "oiseau",
   "exemple": "àyamè xèviwo",
   "ref": "Genèse 1:26",
+  "statut": "attesté"
+ },
+ {
+  "mot": "xe èmɔ",
+  "sens": "barrer le chemin, empêcher",
+  "exemple": "mì mu gbà xe èmɔ na wo ò",
+  "ref": "Marc 10:14",
   "statut": "attesté"
  },
  {
@@ -12107,13 +12324,6 @@
   "sens": "dehors",
   "exemple": "E kplɔ̀ ɛ̀ yì xixenu",
   "ref": "Genèse 15:5",
-  "statut": "attesté"
- },
- {
-  "mot": "X ŋuti ye … ɖo",
-  "sens": "c'est à cause de X que",
-  "exemple": "… be yèwo ŋuti ye Yesù do èlo kèa …",
-  "ref": "Marc 12:12",
   "statut": "attesté"
  },
  {
@@ -12138,6 +12348,13 @@
   "statut": "confirmé"
  },
  {
+  "mot": "xòmètɔ",
+  "sens": "proche, membre de la famille (litt. « celui de la maison »)",
+  "exemple": "Kè Yesù be xòmètɔwo sè a",
+  "ref": "Marc 3:21",
+  "statut": "confirmé"
+ },
+ {
   "mot": "xoxo",
   "sens": "ancien, depuis longtemps, déjà, tôt, vieux",
   "exemple": "àwù xoxo",
@@ -12157,6 +12374,20 @@
   "exemple": "Mi la tù gòxɔ ètɔ̃",
   "ref": "Marc 9:5",
   "statut": "confirmé"
+ },
+ {
+  "mot": "xɔ̀kpli na",
+  "sens": "trahir",
+  "exemple": "xɔ̀kpli na ɛ̀",
+  "ref": "Marc 3:19",
+  "statut": "attesté"
+ },
+ {
+  "mot": "xɔ̀sè",
+  "sens": "foi, croire",
+  "exemple": "àlekè wo xɔ̀sè ɖoa",
+  "ref": "Marc 2:5",
+  "statut": "attesté"
  },
  {
   "mot": "xɔ̀ àbì",
@@ -12201,13 +12432,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "xɔ̀kpli na",
-  "sens": "trahir",
-  "exemple": "xɔ̀kpli na ɛ̀",
-  "ref": "Marc 3:19",
-  "statut": "attesté"
- },
- {
   "mot": "xɔ̀ nyikɔ",
   "sens": "« recevoir un nom », être célèbre, recevoir le nom",
   "exemple": "àmè xɔ̀ nyikɔ ŋuawo",
@@ -12226,13 +12450,6 @@
   "sens": "avoir huit jours",
   "exemple": "… ɖekpekpe kè xɔ̀ ŋùkèkè ènyi lè àpo jɔ̀jɔmèa",
   "ref": "Genèse 17:12",
-  "statut": "attesté"
- },
- {
-  "mot": "xɔ̀sè",
-  "sens": "foi, croire",
-  "exemple": "àlekè wo xɔ̀sè ɖoa",
-  "ref": "Marc 2:5",
   "statut": "attesté"
  },
  {
@@ -12273,7 +12490,7 @@
  {
   "mot": "xɔ̀ … lè … si",
   "sens": "enlever à",
-  "exemple": "Mawu xɔ̀ mìa tɔ be àlɛ̃ha lè e …",
+  "exemple": "Mawu xɔ̀ mìa tɔ be àlɛ̃ha lè e si …",
   "ref": "Genèse 31:9",
   "statut": "attesté"
  },
@@ -12289,6 +12506,13 @@
   "sens": "avoir reçu",
   "exemple": "… ɖo e ji be mì xɔ̀ ɛ̀ vɔ̀",
   "ref": "Marc 11:24",
+  "statut": "attesté"
+ },
+ {
+  "mot": "X ŋuti ye … ɖo",
+  "sens": "c'est à cause de X que",
+  "exemple": "… yèwo ŋuti ye Yesù do èlo kèa ɖo …",
+  "ref": "Marc 12:12",
   "statut": "attesté"
  },
  {
@@ -12397,20 +12621,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "ye cã",
-  "sens": "elle aussi",
-  "exemple": "ye cã wɔ̀ àhasì",
-  "ref": "Marc 10:12",
-  "statut": "attesté"
- },
- {
-  "mot": "ye ɖokoe",
-  "sens": "elle-même, lui-même, soi-même",
-  "exemple": "àmèa ne gbe ye ɖokoe",
-  "ref": "Marc 8:34",
-  "statut": "attesté"
- },
- {
   "mot": "yeɖokoe",
   "sens": "lui-même",
   "exemple": "la ɖè yeɖokoe fiɔ",
@@ -12425,17 +12635,52 @@
   "statut": "attesté"
  },
  {
-  "mot": "ye kè",
-  "sens": "voici",
-  "exemple": "e ɖo e ŋuti be: Ènyè ye kè",
-  "ref": "Genèse 22:1",
-  "statut": "attesté"
- },
- {
   "mot": "yeŋu",
   "sens": "particule finale, particule finale de focalisation",
   "exemple": "… kè àmè ŋuawo gblɔ̃ so ŋuti wòa yeŋu",
   "ref": "Marc 14:60",
+  "statut": "attesté"
+ },
+ {
+  "mot": "yèwo",
+  "sens": "eux-mêmes, logophorique, eux, logophorique « eux »",
+  "exemple": "nyà yèwo jo",
+  "ref": "Marc 5:10",
+  "statut": "attesté"
+ },
+ {
+  "mot": "yèwo be",
+  "sens": "leur, logophorique",
+  "exemple": "lè yèwo be èdùa mè",
+  "ref": "Marc 5:17",
+  "statut": "attesté"
+ },
+ {
+  "mot": "yeye",
+  "sens": "nouveau",
+  "exemple": "Ènufiɔfiɔ yeye bu",
+  "ref": "Marc 1:27",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ye cã",
+  "sens": "elle aussi",
+  "exemple": "ye cã wɔ̀ àhasì",
+  "ref": "Marc 10:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ye ɖokoe",
+  "sens": "elle-même, lui-même, soi-même",
+  "exemple": "àmèa ne gbe ye ɖokoe",
+  "ref": "Marc 8:34",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ye kè",
+  "sens": "voici",
+  "exemple": "e ɖo e ŋuti be: Ènyè ye kè",
+  "ref": "Genèse 22:1",
   "statut": "attesté"
  },
  {
@@ -12481,27 +12726,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "yèwo",
-  "sens": "eux-mêmes, logophorique, eux, logophorique « eux »",
-  "exemple": "nyà yèwo jo",
-  "ref": "Marc 5:10",
-  "statut": "attesté"
- },
- {
-  "mot": "yèwo be",
-  "sens": "leur, logophorique",
-  "exemple": "lè yèwo be èdùa mè",
-  "ref": "Marc 5:17",
-  "statut": "attesté"
- },
- {
-  "mot": "yeye",
-  "sens": "nouveau",
-  "exemple": "Ènufiɔfiɔ yeye bu",
-  "ref": "Marc 1:27",
-  "statut": "attesté"
- },
- {
   "mot": "yɛ̀yìnɔ̀",
   "sens": "insensé, fou",
   "exemple": "ku woa wɔ̀nu sìgbè yɛ̀yìnɔ̀ nène",
@@ -12516,18 +12740,25 @@
   "statut": "attesté"
  },
  {
+  "mot": "yìji",
+  "sens": "vers le haut",
+  "exemple": "ekè e kɔ ŋùmè yìji",
+  "ref": "Marc 6:41",
+  "statut": "attesté"
+ },
+ {
+  "mot": "yìyi",
+  "sens": "le fait d'aller",
+  "exemple": "… wòa sɔ àdègbe yìyi be ènu wòa kpla",
+  "ref": "Genèse 27:3",
+  "statut": "attesté"
+ },
+ {
   "mot": "yì èji",
   "sens": "aller en haut",
   "exemple": "àtia yìnà èji",
   "ref": "Marc 4:32",
   "statut": "attesté"
- },
- {
-  "mot": "yì e ji",
-  "sens": "continuer",
-  "exemple": "Yesù gbà yì e ji gblɔ̃ na wo be",
-  "ref": "Marc 12:27",
-  "statut": "confirmé"
  },
  {
   "mot": "yì emè",
@@ -12544,17 +12775,17 @@
   "statut": "attesté"
  },
  {
+  "mot": "yì e ji",
+  "sens": "continuer",
+  "exemple": "Yesù gbà yì e ji gblɔ̃ na wo be",
+  "ref": "Marc 12:27",
+  "statut": "confirmé"
+ },
+ {
   "mot": "yì ji",
   "sens": "monter, avoir pour hauteur, haut",
   "exemple": "eye e la yì ji àbɔ ègbã (30)",
   "ref": "Genèse 6:15",
-  "statut": "attesté"
- },
- {
-  "mot": "yìji",
-  "sens": "vers le haut",
-  "exemple": "ekè e kɔ ŋùmè yìji",
-  "ref": "Marc 6:41",
   "statut": "attesté"
  },
  {
@@ -12579,13 +12810,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "yìyi",
-  "sens": "le fait d'aller",
-  "exemple": "… wòa sɔ àdègbe yìyi be ènu wòa kpla",
-  "ref": "Genèse 27:3",
-  "statut": "attesté"
- },
- {
   "mot": "yì … gbɔ",
   "sens": "aller vers",
   "exemple": "àgbètɔ be èjì yìnà èvuɛ̃ gbɔ",
@@ -12600,17 +12824,24 @@
   "statut": "attesté"
  },
  {
-  "mot": "yo mè",
-  "sens": "après, derrière",
-  "exemple": "Lè èpè èwo yo mè",
-  "ref": "Genèse 16:3",
-  "statut": "attesté"
- },
- {
   "mot": "yomè",
   "sens": "après, derrière",
   "exemple": "Eŋuã yomè a",
   "ref": "Marc 1:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "yomètĩtĩ",
+  "sens": "persécution (de tĩ yo)",
+  "exemple": "ne yomètĩtĩ va ɖo ènyàa ŋutia",
+  "ref": "Marc 4:17",
+  "statut": "attesté"
+ },
+ {
+  "mot": "yomètɔ̀",
+  "sens": "celui d'après, le cadet",
+  "exemple": "e yomètɔ̀a nyi Buzè",
+  "ref": "Genèse 22:20-22",
   "statut": "attesté"
  },
  {
@@ -12621,10 +12852,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "yomètɔ̀",
-  "sens": "celui d'après, le cadet",
-  "exemple": "e yomètɔ̀a nyi Buzè",
-  "ref": "Genèse 22:20-22",
+  "mot": "yo mè",
+  "sens": "après, derrière",
+  "exemple": "Lè èpè èwo yo mè",
+  "ref": "Genèse 16:3",
   "statut": "attesté"
  },
  {
@@ -12831,6 +13062,13 @@
   "statut": "attesté"
  },
  {
+  "mot": "zɔ̃zɔ̃",
+  "sens": "marche",
+  "exemple": "tɔ zɔ̃zɔ̃",
+  "ref": "Marc 5:42",
+  "statut": "attesté"
+ },
+ {
   "mot": "zɔ̃ àzɔ̃lì",
   "sens": "faire route",
   "exemple": "E zɔ̃ àzɔ̃lì ŋùkèkè adrɛ̃",
@@ -12887,13 +13125,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "zɔ̃zɔ̃",
-  "sens": "marche",
-  "exemple": "tɔ zɔ̃zɔ̃",
-  "ref": "Marc 5:42",
-  "statut": "attesté"
- },
- {
   "mot": "zrò",
   "sens": "voler, bondir",
   "exemple": "ne zrò",
@@ -12905,20 +13136,6 @@
   "sens": "injurier, insulter, devenir",
   "exemple": "zũnà ɛ̀",
   "ref": "Marc 15:29",
-  "statut": "attesté"
- },
- {
-  "mot": "ɣe",
-  "sens": "blanc",
-  "exemple": "ɣe peŋu-peŋu",
-  "ref": "Marc 9:3",
-  "statut": "attesté"
- },
- {
-  "mot": "… ta",
-  "sens": "à cause de",
-  "exemple": "ku àŋɛ̀nyuɛ̃ a taa",
-  "ref": "Marc 8:35",
   "statut": "attesté"
  }
 ]
