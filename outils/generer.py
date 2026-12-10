@@ -31,7 +31,9 @@ def entree(m):
     s = f'<div class="entree"><span class="mot">{e(m["mot"])}</span>'
     if c: s += f' <abbr class="cat" title="{e(l)}" data-long="{e(l)}">{e(c)}</abbr>'
     if m["statut"] == "confirmé": s += ' <span class="badge">confirmé</span>'
-    s += f' <span class="sens">: {e(m["sens"])}</span><div class="ex"><i>{e(m["exemple"])}</i>'
+    s += f' <span class="sens">: {e(m["sens"])}</span>'
+    if not m.get("exemple"): return s + f'<div class="ex">Source : {e(m["ref"])}</div></div>'
+    s += f'<div class="ex"><i>{e(m["exemple"])}</i>'
     if m.get("trad"): s += f' <span class="trad">« {e(m["trad"])} »</span>'
     return s + f' — {e(m["ref"])}</div></div>'
 liste = "".join(f'<h2 id="l-{l}">{maj(l)}</h2>' + "".join(entree(m) for m in groupes[l]) for l in ordre)
