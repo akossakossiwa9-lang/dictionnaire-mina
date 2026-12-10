@@ -9,6 +9,9 @@ Site : https://akossakossiwa9-lang.github.io/dictionnaire-mina/
 ## Mettre à jour le site
 - Après chaque modification de `docs/mots.json`, lancer `python3 outils/generer.py` : il écrit les mots directement dans `docs/index.html` (pour que Google les lise), met à jour le nombre de mots et `docs/sitemap.xml`.
 
+## Police
+- Le site utilise la police **Andika** (SIL International, licence libre OFL), hébergée dans `docs/fonts/` : version complète, qui affiche correctement ɛ, ɔ, ɖ, ŋ et le tilde souscrit (a̰, ɛ̰, ɔ̰).
+
 ## Règles
 - Source : l'alignement mot à mot de la Bible Gɛ̃gbe avec la Bible en français courant (dépôt privé `Projetmina`).
 - On ne met que les sens sûrs (jamais ceux marqués « (?) »).
