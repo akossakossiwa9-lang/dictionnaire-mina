@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petit dictionnaire mina – français</title>
+<style>
+  :root { --fond:#fbfaf7; --texte:#22201c; --doux:#6b665d; --trait:#e3ded4; --accent:#8a4b1f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fond); color:var(--texte); font:17px/1.55 "Noto Serif", "Gentium Plus", "DejaVu Serif", Georgia, serif; }
+  main { max-width:760px; margin:0 auto; padding:28px 18px 60px; }
+  h1 { font-size:1.7rem; margin:0 0 4px; }
+  .sous { color:var(--doux); margin:0 0 18px; }
+  details { border:1px solid var(--trait); border-radius:8px; padding:10px 14px; margin-bottom:18px; background:#fff; }
+  summary { cursor:pointer; font-weight:bold; }
+  details p { margin:8px 0; font-size:.95rem; }
+  input { width:100%; font:inherit; padding:10px 12px; border:1px solid var(--trait); border-radius:8px; background:#fff; }
+  .compte { color:var(--doux); font-size:.9rem; margin:8px 0 14px; }
+  .lettres { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
+  .lettres a { text-decoration:none; color:var(--accent); border:1px solid var(--trait); border-radius:6px; padding:1px 8px; background:#fff; }
+  h2 { font-size:1.3rem; color:var(--accent); border-bottom:1px solid var(--trait); margin:26px 0 6px; padding-bottom:2px; }
+  .entree { padding:9px 0; border-bottom:1px dotted var(--trait); }
+  .mot { font-weight:bold; font-size:1.08rem; }
+  .sens { margin-left:4px; }
+  .badge { font-size:.72rem; font-family:sans-serif; color:#2f6b3a; border:1px solid #b9d8bf; background:#eef7f0; border-radius:10px; padding:0 6px; vertical-align:2px; }
+  .ex { color:var(--doux); font-size:.93rem; margin-top:2px; }
+  .ex i { color:var(--texte); }
+  footer { margin-top:34px; color:var(--doux); font-size:.85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Petit dictionnaire mina – français</h1>
+  <p class="sous">Mots établis à partir de la Bible Gɛ̃gbe — version de travail</p>
+
+  <details>
+    <summary>À lire avant d'utiliser ce dictionnaire</summary>
+    <p><b>Statut des sens.</b> Les sens viennent d'un alignement mot à mot de la Bible Gɛ̃gbe avec la Bible en français courant. Seuls les sens jugés sûrs figurent ici (les sens marqués « (?) » sont exclus). La mention <span class="badge">confirmé</span> signale un mot vérifié dans au moins deux passages. Tous restent à valider par des locuteurs.</p>
+    <p><b>Orthographe.</b> Les mots suivent la graphie de la Bible Gɛ̃gbe : <i>j</i> s'y lit « dj » et <i>c</i> se lit « ts ».</p>
+    <p><b>Tons.</b> La Bible ne note que les tons bas (accent grave). Les syllabes sans accent sont lues ici, provisoirement, comme hautes. Les tons montants et descendants sont à trancher par des locuteurs.</p>
+    <p><b>Exemples.</b> Les exemples sont de courts extraits de la Bible Gɛ̃gbe (© Bible Society of Togo, 2014), avec leur référence.</p>
+  </details>
+
+  <input id="q" type="search" placeholder="Chercher un mot mina ou français…" autocomplete="off">
+  <div class="compte" id="compte"></div>
+  <div class="lettres" id="lettres"></div>
+  <div id="liste"></div>
+
+  <footer>Projet Mina — alignement Bible Gɛ̃gbe / BFC. Dictionnaire enrichi au fil des chapitres.</footer>
+</main>
+<script>
+const ALPHA = "a b c d ɖ e ɛ f g h i j k l m n ŋ o ɔ p r s t u v w x y z".split(" ");
+function base(s) {
+  return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+}
+function initiale(mot) {
+  const b = base(mot).replace(/^[-( ]+/, "");
+  return b.charAt(0);
+}
+function esc(s) {
+  return s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+}
+let MOTS = [];
+function afficher() {
+  const q = base(document.getElementById("q").value.trim());
+  const liste = MOTS.filter(m => !q || base(m.mot).includes(q) || base(m.sens).includes(q));
+  document.getElementById("compte").textContent =
+    liste.length + (liste.length > 1 ? " mots" : " mot") + (q ? " trouvés" : " dans le dictionnaire");
+  const groupes = {};
+  liste.forEach(m => { const l = initiale(m.mot); (groupes[l] = groupes[l] || []).push(m); });
+  const lettres = ALPHA.filter(l => groupes[l]);
+  document.getElementById("lettres").innerHTML =
+    lettres.map(l => `<a href="#l-${l}">${l.toUpperCase()}</a>`).join("");
+  document.getElementById("liste").innerHTML = lettres.map(l =>
+    `<h2 id="l-${l}">${l.toUpperCase()}</h2>` + groupes[l].map(m =>
+      `<div class="entree"><span class="mot">${esc(m.mot)}</span>${m.statut === "confirmé" ? ' <span class="badge">confirmé</span>' : ""} <span class="sens">: ${esc(m.sens)}</span>` +
+      `<div class="ex"><i>${esc(m.exemple)}</i> — ${esc(m.ref)}</div></div>`
+    ).join("")
+  ).join("");
+}
+fetch("mots.json").then(r => r.json()).then(d => { MOTS = d; afficher(); });
+document.getElementById("q").addEventListener("input", afficher);
+</script>
+</body>
+</html>
