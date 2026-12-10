@@ -201,9 +201,9 @@
   "mot": "àdɔ̀ wù",
   "cat": "expression",
   "sens": "avoir faim",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 85",
+  "exemple": "Àdɔ̀ lè wùm.",
+  "trad": "J'ai faim.",
+  "ref": "Grammaire Ako & de Barros (1969), § 85 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
@@ -1794,9 +1794,9 @@
   "mot": "àsé",
   "cat": "nom",
   "sens": "chat",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 34",
+  "exemple": "Àséá ɖù àfḭ̀ ɖé.",
+  "trad": "Le chat a mangé une souris.",
+  "ref": "Grammaire Ako & de Barros (1969), § 34 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
@@ -2001,9 +2001,9 @@
   "mot": "àtíkúsḛ́sḛ́",
   "cat": "nom",
   "sens": "fruit",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 33",
+  "exemple": "Àtíkúsḛ́sḛ́ wó̰á víví.",
+  "trad": "Ce fruit-là est sucré.",
+  "ref": "Grammaire Ako & de Barros (1969), § 33 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
@@ -2163,9 +2163,9 @@
   "mot": "àvṵ̌",
   "cat": "nom",
   "sens": "chien",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 5",
+  "exemple": "Àvṵ̌á lè dɔ̰́ àlɔ̰̀.",
+  "trad": "Le chien dort.",
+  "ref": "Grammaire Ako & de Barros (1969), § 5 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
@@ -5817,9 +5817,9 @@
   "mot": "Djóɖá",
   "cat": "nom",
   "sens": "lundi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 19",
+  "exemple": "Mǎtrɔ́ vá Djóɖá.",
+  "trad": "Je reviendrai lundi.",
+  "ref": "Grammaire Ako & de Barros (1969), § 19 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
@@ -6681,9 +6681,9 @@
   "mot": "èxlô̰",
   "cat": "nom",
   "sens": "ami",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 40",
+  "exemple": "Kofí nyí èxlô̰nyè.",
+  "trad": "Kofi est mon ami.",
+  "ref": "Grammaire Ako & de Barros (1969), § 40 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
@@ -7788,9 +7788,9 @@
   "mot": "èsì kɔ̀ tì",
   "cat": "expression",
   "sens": "avoir soif",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 79",
+  "exemple": "Èsì kɔ̀ lè tìm.",
+  "trad": "J'ai soif.",
+  "ref": "Grammaire Ako & de Barros (1969), § 79 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
@@ -8805,9 +8805,9 @@
   "mot": "fíè",
   "cat": "adverbe",
   "sens": "ici",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "exemple": "Vǎ fíè !",
+  "trad": "Viens ici !",
+  "ref": "Grammaire Ako & de Barros (1969), § 110 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
@@ -11649,9 +11649,9 @@
   "mot": "Kɔ̀síɖá",
   "cat": "nom",
   "sens": "dimanche",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 19",
+  "exemple": "Mǎvá Kɔ̀síɖá.",
+  "trad": "Je viendrai dimanche.",
+  "ref": "Grammaire Ako & de Barros (1969), § 19 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
@@ -13755,9 +13755,9 @@
   "mot": "mɔ́lú",
   "cat": "nom",
   "sens": "riz",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 20",
+  "exemple": "Mùɖù mɔ́lú kú désì.",
+  "trad": "J'ai mangé du riz avec de la sauce.",
+  "ref": "Grammaire Ako & de Barros (1969), § 20 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
@@ -14448,9 +14448,9 @@
   "mot": "núfíɔ́tɔ́",
   "cat": "nom",
   "sens": "maître, enseignant",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 104",
+  "exemple": "Núfíɔ́tɔ́á ŋlɔ̰̀ ŋ́kɔ́ nyè.",
+  "trad": "Le maître a écrit mon nom.",
+  "ref": "Grammaire Ako & de Barros (1969), § 104 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
@@ -15012,7 +15012,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ŋlò̰",
+  "mot": "ŋlɔ̰̀",
   "cat": "verbe",
   "sens": "écrire",
   "exemple": "",
@@ -15483,9 +15483,9 @@
   "mot": "pàpá",
   "cat": "nom",
   "sens": "papa, père",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "exemple": "Pàpá nyè yì àgblè.",
+  "trad": "Mon père est allé au champ.",
+  "ref": "Grammaire Ako & de Barros (1969), § 17 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
@@ -16671,9 +16671,9 @@
   "mot": "sùkúlù",
   "cat": "nom",
   "sens": "école",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 97",
+  "exemple": "Ɖèvíá yì sùkúlù.",
+  "trad": "L'enfant est allé à l'école.",
+  "ref": "Grammaire Ako & de Barros (1969), § 97 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
@@ -19677,9 +19677,9 @@
   "mot": "zòdópé",
   "cat": "nom",
   "sens": "cuisine",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Dàdà nyè lè zòdópé.",
+  "trad": "Ma mère est à la cuisine.",
+  "ref": "Grammaire Ako & de Barros (1969), § 106 — exemple : phrase à valider",
   "statut": "grammaire"
  },
  {
