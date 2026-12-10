@@ -45,6 +45,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àbɔ̀bɔ́",
+  "cat": "nom",
+  "sens": "escargot",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 105",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àbɔ̌tá",
   "cat": "nom",
   "sens": "épaule",
@@ -162,6 +171,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àdɔ̀mè ɖù",
+  "cat": "expression",
+  "sens": "avoir mal au ventre",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 85",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àdɔ̀toto",
   "cat": "nom",
   "sens": "famine",
@@ -169,6 +187,24 @@
   "trad": "car la famine devenait encore plus dure …",
   "ref": "Genèse 12:10",
   "statut": "attesté"
+ },
+ {
+  "mot": "àdɔ̀wùàmè",
+  "cat": "nom",
+  "sens": "faim",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àdɔ̀ wù",
+  "cat": "expression",
+  "sens": "avoir faim",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 85",
+  "statut": "grammaire"
  },
  {
   "mot": "adrɛ̰",
@@ -187,6 +223,15 @@
   "trad": "construis une arche",
   "ref": "Genèse 6:14",
   "statut": "attesté"
+ },
+ {
+  "mot": "àɖǎkè",
+  "cat": "nom",
+  "sens": "caisse",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 120",
+  "statut": "grammaire"
  },
  {
   "mot": "àɖě",
@@ -277,6 +322,42 @@
   "trad": "viennent de loin",
   "ref": "Marc 8:3",
   "statut": "attesté"
+ },
+ {
+  "mot": "àfḭ̀",
+  "cat": "nom",
+  "sens": "souris",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 9",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àfíɖé",
+  "cat": "adverbe",
+  "sens": "quelque part",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 94",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àfíkè",
+  "cat": "adverbe",
+  "sens": "là où",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 58",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àfíwó̰á",
+  "cat": "adverbe",
+  "sens": "là",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 94",
+  "statut": "grammaire"
  },
  {
   "mot": "àfi bu",
@@ -378,6 +459,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "àgò",
+  "cat": "interjection",
+  "sens": "pardon, attention",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 6",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àgɔ̀",
   "cat": "nom",
   "sens": "faute",
@@ -412,6 +502,15 @@
   "trad": "le juste et le coupable",
   "ref": "Genèse 18:23",
   "statut": "attesté"
+ },
+ {
+  "mot": "àgɔ̀tí",
+  "cat": "nom",
+  "sens": "rônier",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
  },
  {
   "mot": "àgba̰",
@@ -603,6 +702,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àgbómɔ́nú",
+  "cat": "nom",
+  "sens": "seuil de la porte extérieure",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àgbonu",
   "cat": "nom",
   "sens": "entrée, porte",
@@ -646,6 +754,42 @@
   "trad": "… notre sœur comme une prostituée ?",
   "ref": "Genèse 34:31",
   "statut": "attesté"
+ },
+ {
+  "mot": "àhědádá",
+  "cat": "nom",
+  "sens": "pauvreté",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 20",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àhòà",
+  "cat": "nom",
+  "sens": "guerre",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 97",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àhóé",
+  "cat": "nom",
+  "sens": "maison, foyer",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 9",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àhóéfḭ́",
+  "cat": "nom",
+  "sens": "souris domestique",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 9",
+  "statut": "grammaire"
  },
  {
   "mot": "àhòsì",
@@ -774,6 +918,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "àkɔ̀ɖǔtɔ́",
+  "cat": "nom",
+  "sens": "vendeur de bananes",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àkpa",
   "cat": "nom",
   "sens": "partie, groupe",
@@ -792,6 +945,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ákpá",
+  "cat": "adverbe",
+  "sens": "trop",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 92",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àkpàfiɔ̰",
   "cat": "nom",
   "sens": "corbeau",
@@ -808,6 +970,15 @@
   "trad": "des milliers et des milliers",
   "ref": "Marc 5:9",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àkpé àkpéwó",
+  "cat": "expression",
+  "sens": "des milliers et des milliers",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "statut": "grammaire"
  },
  {
   "mot": "àkpɛtɛ",
@@ -927,6 +1098,24 @@
   "statut": "attesté"
  },
  {
+  "mot": "àló",
+  "cat": "conjonction",
+  "sens": "ou",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 101",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àlòfá̰",
+  "cat": "numéral",
+  "sens": "cent",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àlɔ̰",
   "cat": "nom",
   "sens": "sommeil, rêve",
@@ -943,6 +1132,15 @@
   "trad": "les mains vides",
   "ref": "Marc 12:3",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àlɔ̀lépé",
+  "cat": "nom",
+  "sens": "lieu du mariage",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
  },
  {
   "mot": "àlɔ̀ti",
@@ -1053,6 +1251,51 @@
   "statut": "attesté"
  },
  {
+  "mot": "àmèɖé",
+  "cat": "pronom",
+  "sens": "quelqu'un",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 60",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àmèɖókúé",
+  "cat": "pronom réfléchi",
+  "sens": "soi-même",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 55",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àmèɖókúélò̰lǒ̰",
+  "cat": "nom",
+  "sens": "amour-propre",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 55",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àmèɖókúéwùwǔ",
+  "cat": "nom",
+  "sens": "suicide",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 55",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àmèdjḛ́",
+  "cat": "nom",
+  "sens": "albinos",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àmèdjro",
   "cat": "nom",
   "sens": "hôte, étranger, hospitalité",
@@ -1116,6 +1359,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "àmègá̰ hóhóhó",
+  "cat": "expression",
+  "sens": "ancêtres",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àmèga̰ kuku",
   "cat": "expression",
   "sens": "grande vieillesse",
@@ -1134,6 +1386,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "àmékè",
+  "cat": "pronom",
+  "sens": "quiconque",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 60",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àmèkuku",
   "cat": "nom",
   "sens": "mort, défunt",
@@ -1150,6 +1411,15 @@
   "trad": "ils prirent son cadavre",
   "ref": "Marc 6:29",
   "statut": "attesté"
+ },
+ {
+  "mot": "àmèsíámè",
+  "cat": "pronom",
+  "sens": "chacun, tout le monde",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 60",
+  "statut": "grammaire"
  },
  {
   "mot": "àmèta",
@@ -1222,6 +1492,15 @@
   "trad": "achetèrent des huiles parfumées",
   "ref": "Marc 16:1",
   "statut": "attesté"
+ },
+ {
+  "mot": "àmìdjḛ̌",
+  "cat": "nom",
+  "sens": "huile de palme",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
  },
  {
   "mot": "àmìti",
@@ -1312,6 +1591,15 @@
   "trad": "annoncer la Bonne Nouvelle à tous les hommes",
   "ref": "Marc 16:15",
   "statut": "attesté"
+ },
+ {
+  "mot": "àŋò̰",
+  "cat": "nom",
+  "sens": "peinture",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 31",
+  "statut": "grammaire"
  },
  {
   "mot": "àŋɔ̀",
@@ -1431,6 +1719,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àpùdjízò̰zǒ̰",
+  "cat": "nom",
+  "sens": "voyage en mer",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àpùgo",
   "cat": "nom",
   "sens": "sud, « côté de la mer »",
@@ -1458,6 +1755,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "àpùtà",
+  "cat": "nom",
+  "sens": "plage, bord de mer",
+  "exemple": "àpùtà-kɔkuiwo",
+  "trad": "le sable du bord de mer",
+  "ref": "Genèse 22:17",
+  "statut": "confirmé"
+ },
+ {
   "mot": "Aràmvi",
   "cat": "nom",
   "sens": "Araméen",
@@ -1483,6 +1789,24 @@
   "trad": "à l'étage",
   "ref": "Marc 14:15",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àsé",
+  "cat": "nom",
+  "sens": "chat",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 34",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àséví",
+  "cat": "nom",
+  "sens": "petit chat",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
  },
  {
   "mot": "àsi",
@@ -1584,6 +1908,24 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àtàgá̰",
+  "cat": "nom",
+  "sens": "oncle paternel aîné (frère aîné du père)",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àtàgá̰yɔ́ví",
+  "cat": "nom",
+  "sens": "neveu ou nièce du frère aîné du père",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àta̰ŋù",
   "cat": "nom",
   "sens": "fouet",
@@ -1611,6 +1953,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àtàví",
+  "cat": "nom",
+  "sens": "oncle paternel cadet (frère cadet du père), beau-frère",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àtàviyɔvi",
   "cat": "nom",
   "sens": "neveu, petit-neveu, petite-nièce",
@@ -1636,6 +1987,24 @@
   "trad": "un récipient",
   "ref": "Marc 4:21",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àtíkèsàpé",
+  "cat": "nom",
+  "sens": "pharmacie",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àtíkúsḛ́sḛ́",
+  "cat": "nom",
+  "sens": "fruit",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 33",
+  "statut": "grammaire"
  },
  {
   "mot": "àtikpàtɔ",
@@ -1690,6 +2059,15 @@
   "trad": "les statuettes taillées de son père Laban",
   "ref": "Genèse 31:19",
   "statut": "attesté"
+ },
+ {
+  "mot": "àtó̰gó̰á",
+  "cat": "numéral",
+  "sens": "cinquième",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 46",
+  "statut": "grammaire"
  },
  {
   "mot": "àtɔ̰",
@@ -1780,6 +2158,33 @@
   "trad": "un homme lutta avec lui",
   "ref": "Genèse 32:25",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àvṵ̌",
+  "cat": "nom",
+  "sens": "chien",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 5",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àvṵ̌nɔ́",
+  "cat": "nom",
+  "sens": "chienne",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 15",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "àvṵ̌sú",
+  "cat": "nom",
+  "sens": "chien (mâle)",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 15",
+  "statut": "grammaire"
  },
  {
   "mot": "àvṵvi",
@@ -1890,6 +2295,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "àyǐ",
+  "cat": "nom",
+  "sens": "haricot",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 20",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àyu",
   "cat": "nom",
   "sens": "peau, prépuce",
@@ -1908,6 +2322,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àzǎ̰gbè",
+  "cat": "nom",
+  "sens": "jour de fête",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "àza̰ ɖùɖu",
   "cat": "expression",
   "sens": "« manger la fête », célébrer",
@@ -1915,6 +2338,15 @@
   "trad": "… à chaque célébration de la Pâque …",
   "ref": "Marc 15:6",
   "statut": "attesté"
+ },
+ {
+  "mot": "àzì",
+  "cat": "nom",
+  "sens": "œuf",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 126",
+  "statut": "grammaire"
  },
  {
   "mot": "àzìkpe",
@@ -1996,6 +2428,15 @@
   "trad": "souffre beaucoup (bèa = qu'il + kpe èfũ = rencontrer la souffrance",
   "ref": "Marc 8:31",
   "statut": "attesté"
+ },
+ {
+  "mot": "bèběmè",
+  "cat": "adverbe",
+  "sens": "en secret",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
  },
  {
   "mot": "be ènyà",
@@ -2151,6 +2592,42 @@
   "statut": "confirmé"
  },
  {
+  "mot": "Bláɖá",
+  "cat": "nom",
+  "sens": "mardi",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 19",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "blánè",
+  "cat": "numéral",
+  "sens": "quarante",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "blátò̰",
+  "cat": "numéral",
+  "sens": "trente",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "blávè",
+  "cat": "numéral",
+  "sens": "vingt",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "statut": "grammaire"
+ },
+ {
   "mot": "blè",
   "cat": "verbe",
   "sens": "tromper",
@@ -2158,6 +2635,24 @@
   "trad": "c'est le serpent qui m'a trompée",
   "ref": "Genèse 3:13",
   "statut": "confirmé"
+ },
+ {
+  "mot": "blèmàmè",
+  "cat": "adverbe",
+  "sens": "autrefois",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "blèwù",
+  "cat": "adverbe",
+  "sens": "lentement, doucement",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 91",
+  "statut": "grammaire"
  },
  {
   "mot": "blɛ̀wù",
@@ -2223,6 +2718,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "bòṵ̌",
+  "cat": "adverbe",
+  "sens": "plutôt",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 91",
+  "statut": "grammaire"
+ },
+ {
   "mot": "bɔ̀",
   "cat": "verbe",
   "sens": "se rassembler, rassembler",
@@ -2241,6 +2745,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "bɔ̀bɔ̌",
+  "cat": "adjectif",
+  "sens": "mou",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 105",
+  "statut": "grammaire"
+ },
+ {
   "mot": "bɔ̀bɔɛ",
   "cat": "adjectif",
   "sens": "facile",
@@ -2248,6 +2761,15 @@
   "trad": "est plus facile",
   "ref": "Marc 2:9",
   "statut": "attesté"
+ },
+ {
+  "mot": "bɔ̀bɔ̌ɛ́ɖé",
+  "cat": "adverbe",
+  "sens": "aisément",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 91",
+  "statut": "grammaire"
  },
  {
   "mot": "bɔ̀bɔ̀pe",
@@ -2266,6 +2788,15 @@
   "trad": "regarde ce tas de pierres (bɔ̀ɖodu = tas",
   "ref": "Genèse 31:51",
   "statut": "attesté"
+ },
+ {
+  "mot": "bɔ̀lɔ̀bɔ̀lɔ̀",
+  "cat": "idéophone",
+  "sens": "mollement",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
  },
  {
   "mot": "bɔ̀nu",
@@ -2394,6 +2925,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "dàdà",
+  "cat": "nom",
+  "sens": "maman, mère",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
   "mot": "da̰gba̰",
   "cat": "nom",
   "sens": "errant, vagabond",
@@ -2475,6 +3015,24 @@
   "statut": "confirmé"
  },
  {
+  "mot": "dě",
+  "cat": "nom",
+  "sens": "patrie, pays natal",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 97",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "désì",
+  "cat": "nom",
+  "sens": "sauce",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 33",
+  "statut": "grammaire"
+ },
+ {
   "mot": "dè la̰",
   "cat": "expression",
   "sens": "chasser le gibier",
@@ -2520,6 +3078,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "dìdìpé",
+  "cat": "nom",
+  "sens": "lointain",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "do",
   "cat": "verbe",
   "sens": "poser, mettre, arriver, tomber, sortir",
@@ -2527,6 +3094,15 @@
   "trad": "Jean portait",
   "ref": "Marc 1:6",
   "statut": "confirmé"
+ },
+ {
+  "mot": "dǒ̰",
+  "cat": "verbe",
+  "sens": "dormir",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 99",
+  "statut": "grammaire"
  },
  {
   "mot": "doàmì",
@@ -2608,6 +3184,15 @@
   "trad": "certains des disciples de Jésus",
   "ref": "Marc 7:2",
   "statut": "attesté"
+ },
+ {
+  "mot": "dòndòmè",
+  "cat": "postposition",
+  "sens": "au milieu de",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 96",
+  "statut": "grammaire"
  },
  {
   "mot": "doŋùkpɛ̰",
@@ -3024,6 +3609,33 @@
   "statut": "confirmé"
  },
  {
+  "mot": "dɔ̌wɔ̀gbè",
+  "cat": "nom",
+  "sens": "jour ouvrable",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "dɔ̌wɔ̀nú",
+  "cat": "nom",
+  "sens": "outil",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "dɔ̌wɔ̀wɔ̌",
+  "cat": "nom",
+  "sens": "travail",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
   "mot": "dɔ̰ àlɔ̰",
   "cat": "expression",
   "sens": "dormir, « coucher le sommeil »",
@@ -3150,6 +3762,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "dúkù",
+  "cat": "nom",
+  "sens": "foulard",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 44",
+  "statut": "grammaire"
+ },
+ {
   "mot": "dṵu",
   "cat": "adverbe",
   "sens": "fixement",
@@ -3231,6 +3852,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "ɖèɖě",
+  "cat": "adverbe",
+  "sens": "seulement",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ɖèɖe kpò",
   "cat": "expression",
   "sens": "seuls, uniquement, seul",
@@ -3258,6 +3888,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "ɖèkáɖèká",
+  "cat": "adverbe",
+  "sens": "un à un",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 49",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ɖèkadjɛ",
   "cat": "nom",
   "sens": "jeune homme",
@@ -3274,6 +3913,15 @@
   "trad": "que moi-même et mon garçon",
   "ref": "Genèse 22:5",
   "statut": "attesté"
+ },
+ {
+  "mot": "ɖèkányínyí",
+  "cat": "nom",
+  "sens": "unité",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
  },
  {
   "mot": "ɖèkatɔ",
@@ -3348,6 +3996,42 @@
   "statut": "attesté"
  },
  {
+  "mot": "ɖěnyí bé",
+  "cat": "conjonction",
+  "sens": "si, au cas où",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 102",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ɖésìàɖè",
+  "cat": "déterminant",
+  "sens": "chaque",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 44",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ɖètí",
+  "cat": "nom",
+  "sens": "coton",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 9",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ɖètígblè",
+  "cat": "nom",
+  "sens": "champ de coton",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 9",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ɖève",
   "cat": "nom",
   "sens": "bien-aimé",
@@ -3364,6 +4048,15 @@
   "trad": "un enfant, un jeune homme pour un coup reçu",
   "ref": "Genèse 4:23",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ɖèvímè",
+  "cat": "nom",
+  "sens": "enfance",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
  },
  {
   "mot": "ɖèvi mè",
@@ -3753,6 +4446,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "ɖǐɖɔ́",
+  "cat": "verbe",
+  "sens": "lécher",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 109",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ɖìnyi",
   "cat": "adjectif",
   "sens": "puissant, illustre, respecté, honorable",
@@ -3778,6 +4480,15 @@
   "trad": "mais Dieu a vu comment tu m'as humilié",
   "ref": "Genèse 31:42",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ɖì kù",
+  "cat": "expression",
+  "sens": "être maigre",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 84",
+  "statut": "grammaire"
  },
  {
   "mot": "ɖì so",
@@ -3850,6 +4561,15 @@
   "trad": "te montrer",
   "ref": "Marc 1:44",
   "statut": "attesté"
+ },
+ {
+  "mot": "ɖókúé",
+  "cat": "pronom",
+  "sens": "soi-même",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 55",
+  "statut": "grammaire"
  },
  {
   "mot": "ɖoŋù",
@@ -4176,6 +4896,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "ɖǒ tó",
+  "cat": "expression",
+  "sens": "écouter, prêter l'oreille",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 75",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ɖo vò",
   "cat": "expression",
   "sens": "mettre à part",
@@ -4320,6 +5049,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "ɖɔ̀ɖɔ̀ɖɔ̀",
+  "cat": "adverbe",
+  "sens": "lentement",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 91",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ɖɔ̀lì",
   "cat": "verbe",
   "sens": "changer, transvaser",
@@ -4345,6 +5083,15 @@
   "trad": "que les eaux se remplissent de",
   "ref": "Genèse 1:20",
   "statut": "attesté"
+ },
+ {
+  "mot": "ɖɔ̌ … kpɔ̌",
+  "cat": "expression",
+  "sens": "goûter",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 77",
+  "statut": "grammaire"
  },
  {
   "mot": "ɖù",
@@ -4498,6 +5245,15 @@
   "trad": "se mit à danser",
   "ref": "Marc 6:22",
   "statut": "attesté"
+ },
+ {
+  "mot": "ɖù fìɔ̀",
+  "cat": "expression",
+  "sens": "régner",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 84",
+  "statut": "grammaire"
  },
  {
   "mot": "ɖù kpɔ̀tɔ̀",
@@ -4842,6 +5598,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "djǐɖègbè",
+  "cat": "nom",
+  "sens": "tonnerre",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
   "mot": "djidje",
   "cat": "verbe",
   "sens": "mesure, mesurer",
@@ -4887,6 +5652,24 @@
   "statut": "confirmé"
  },
  {
+  "mot": "djìfáfá",
+  "cat": "nom",
+  "sens": "consolation",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "djìgbè",
+  "cat": "nom",
+  "sens": "jour de naissance",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "djìgbèza̰",
   "cat": "nom",
   "sens": "jour de naissance",
@@ -4894,6 +5677,15 @@
   "trad": "Hérode fêtait son anniversaire",
   "ref": "Marc 6:21",
   "statut": "attesté"
+ },
+ {
+  "mot": "djìkú",
+  "cat": "nom",
+  "sens": "colère",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
  },
  {
   "mot": "djiŋɔ",
@@ -5004,6 +5796,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "djǐ … kpɔ̌",
+  "cat": "expression",
+  "sens": "rendre visite à",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 77",
+  "statut": "grammaire"
+ },
+ {
   "mot": "djo",
   "cat": "verbe",
   "sens": "partir",
@@ -5011,6 +5812,15 @@
   "trad": "la quitta",
   "ref": "Marc 1:31",
   "statut": "confirmé"
+ },
+ {
+  "mot": "Djóɖá",
+  "cat": "nom",
+  "sens": "lundi",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 19",
+  "statut": "grammaire"
  },
  {
   "mot": "djònu",
@@ -5157,6 +5967,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "èbè",
+  "cat": "nom",
+  "sens": "chaume",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 105",
+  "statut": "grammaire"
+ },
+ {
   "mot": "èbli",
   "cat": "nom",
   "sens": "maïs, céréale",
@@ -5164,6 +5983,15 @@
   "trad": "d'abord la tige sort",
   "ref": "Marc 4:28",
   "statut": "attesté"
+ },
+ {
+  "mot": "èbǔ",
+  "cat": "pronom",
+  "sens": "un autre",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 44",
+  "statut": "grammaire"
  },
  {
   "mot": "èda̰",
@@ -5209,6 +6037,15 @@
   "trad": "ces œuvres merveilleuses (èdɔ = travail",
   "ref": "Marc 6:2",
   "statut": "confirmé"
+ },
+ {
+  "mot": "èdɔ̌gàmè",
+  "cat": "nom",
+  "sens": "temps du travail",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
  },
  {
   "mot": "èdɔ̀nɔ̀",
@@ -5265,6 +6102,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "èɖéwó",
+  "cat": "pronom",
+  "sens": "quelques-uns",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 44",
+  "statut": "grammaire"
+ },
+ {
   "mot": "èɖewo … èbuwo",
   "cat": "expression",
   "sens": "les uns … les autres",
@@ -5310,6 +6156,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "èdjègànúví",
+  "cat": "nom",
+  "sens": "salière",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 7",
+  "statut": "grammaire"
+ },
+ {
   "mot": "èdji",
   "cat": "nom",
   "sens": "pluie, haut, ciel",
@@ -5326,6 +6181,15 @@
   "trad": "et que le cœur de l'homme",
   "ref": "Genèse 6:5",
   "statut": "attesté"
+ },
+ {
+  "mot": "édjíédjí",
+  "cat": "adverbe",
+  "sens": "souvent",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
  },
  {
   "mot": "èdjìmè",
@@ -5398,6 +6262,15 @@
   "trad": "aie la bonté",
   "ref": "Genèse 20:13",
   "statut": "attesté"
+ },
+ {
+  "mot": "èfá̰",
+  "cat": "numéral",
+  "sens": "moitié, demi",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 47",
+  "statut": "grammaire"
  },
  {
   "mot": "èfḭ",
@@ -5526,6 +6399,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "ègḛ̀",
+  "cat": "nom",
+  "sens": "barbe",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 105",
+  "statut": "grammaire"
+ },
+ {
   "mot": "èglì",
   "cat": "nom",
   "sens": "mur (èglìkpa : rempart)",
@@ -5551,6 +6433,15 @@
   "trad": "tenant à la main un flacon",
   "ref": "Marc 14:3",
   "statut": "attesté"
+ },
+ {
+  "mot": "égódó",
+  "cat": "adverbe",
+  "sens": "derrière",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 94",
+  "statut": "grammaire"
  },
  {
   "mot": "ègòxɔ",
@@ -5787,6 +6678,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "èxlô̰",
+  "cat": "nom",
+  "sens": "ami",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 40",
+  "statut": "grammaire"
+ },
+ {
   "mot": "èxlɔ̰",
   "cat": "nom",
   "sens": "ami",
@@ -5803,6 +6703,33 @@
   "trad": "dans quelle pièce",
   "ref": "Marc 14:14",
   "statut": "confirmé"
+ },
+ {
+  "mot": "èxɔ̀mɔ́nú",
+  "cat": "nom",
+  "sens": "seuil de la chambre",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "èxɔ̀tǎ",
+  "cat": "nom",
+  "sens": "toit",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "èxɔ̀tɔ́",
+  "cat": "nom",
+  "sens": "propriétaire de la maison",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
  },
  {
   "mot": "èkà",
@@ -6192,6 +7119,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "èkúgàmè",
+  "cat": "nom",
+  "sens": "temps de la mort",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "èkusɛ̰sɛ̰",
   "cat": "nom",
   "sens": "fruit",
@@ -6255,6 +7191,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "èkpó",
+  "cat": "nom",
+  "sens": "bosse",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "èkpònɔ̀",
   "cat": "nom",
   "sens": "lépreux",
@@ -6298,6 +7243,15 @@
   "trad": "il devint propriétaire d'un grand troupeau",
   "ref": "Genèse 26:14",
   "statut": "confirmé"
+ },
+ {
+  "mot": "élánɔ̀",
+  "cat": "adverbe",
+  "sens": "environ",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
  },
  {
   "mot": "èla̰vi",
@@ -6352,6 +7306,15 @@
   "trad": "quand arriva le temps de la moisson du blé",
   "ref": "Genèse 30:14",
   "statut": "confirmé"
+ },
+ {
+  "mot": "émè",
+  "cat": "adverbe",
+  "sens": "dedans",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 94",
+  "statut": "grammaire"
  },
  {
   "mot": "èmìɔ̰",
@@ -6462,6 +7425,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "ènɔ̀ɖèká",
+  "cat": "nom",
+  "sens": "demi-frère ou demi-sœur de même mère",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ènu",
   "cat": "nom",
   "sens": "bouche, chose",
@@ -6469,6 +7441,15 @@
   "trad": "me loue seulement des lèvres",
   "ref": "Marc 7:6",
   "statut": "confirmé"
+ },
+ {
+  "mot": "énú",
+  "cat": "adverbe",
+  "sens": "tout de suite",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
  },
  {
   "mot": "ènuɖùɖu",
@@ -6489,6 +7470,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "énúénú",
+  "cat": "adverbe",
+  "sens": "fréquemment",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ènufiɔfiɔ",
   "cat": "nom",
   "sens": "enseignement",
@@ -6496,6 +7486,15 @@
   "trad": "Jésus se mit encore à enseigner",
   "ref": "Marc 4:1",
   "statut": "attesté"
+ },
+ {
+  "mot": "ènúkèŋ́tí",
+  "cat": "conjonction",
+  "sens": "parce que",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 102",
+  "statut": "grammaire"
  },
  {
   "mot": "ènuku",
@@ -6660,6 +7659,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ènyìsú",
+  "cat": "nom",
+  "sens": "taureau",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 15",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ènyì-su",
   "cat": "nom",
   "sens": "taureau",
@@ -6777,6 +7785,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "èsì kɔ̀ tì",
+  "cat": "expression",
+  "sens": "avoir soif",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 79",
+  "statut": "grammaire"
+ },
+ {
   "mot": "èsɔ",
   "cat": "nom",
   "sens": "cheval",
@@ -6786,6 +7803,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "èsɔ̀",
+  "cat": "adverbe",
+  "sens": "demain, hier",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
+ },
+ {
   "mot": "èsɔkpovènɔ̀",
   "cat": "nom",
   "sens": "chameau",
@@ -6793,6 +7819,15 @@
   "trad": "… emmena ses enfants et ses femmes sur des chameaux",
   "ref": "Genèse 31:17",
   "statut": "attesté"
+ },
+ {
+  "mot": "èsɔ́sú",
+  "cat": "nom",
+  "sens": "étalon",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
  },
  {
   "mot": "èsɔ-àkɛtɛ",
@@ -6820,6 +7855,33 @@
   "trad": "et des chameaux",
   "ref": "Genèse 12:16",
   "statut": "confirmé"
+ },
+ {
+  "mot": "èsrò̰",
+  "cat": "nom",
+  "sens": "époux, épouse",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 13",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "èsrò̰nyɔ́nù",
+  "cat": "nom",
+  "sens": "épouse",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 14",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "èsrò̰ŋúsù",
+  "cat": "nom",
+  "sens": "époux, mari",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 14",
+  "statut": "grammaire"
  },
  {
   "mot": "èsrɔ̰",
@@ -6894,6 +7956,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "ètè",
+  "cat": "nom",
+  "sens": "igname",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 9",
+  "statut": "grammaire"
+ },
+ {
   "mot": "èto",
   "cat": "nom",
   "sens": "montagne, colline, oreille",
@@ -6901,6 +7972,33 @@
   "trad": "un sourd",
   "ref": "Marc 7:32",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ètó",
+  "cat": "nom",
+  "sens": "beau-père",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ètokukunɔ̀",
+  "cat": "nom",
+  "sens": "sourd",
+  "exemple": "gbɔ̰gbɔ̰ àmumui ku ètokukunɔ̀",
+  "trad": "esprit muet et sourd",
+  "ref": "Marc 9:25",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ètómè",
+  "cat": "nom",
+  "sens": "tempe",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
  },
  {
   "mot": "ètopòɖotɔ",
@@ -6975,6 +8073,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "ètɔ́ɖèká",
+  "cat": "nom",
+  "sens": "demi-frère ou demi-sœur de même père",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ètɔ̰gɔ̰",
   "cat": "numéral",
   "sens": "troisième",
@@ -6991,6 +8098,15 @@
   "trad": "… tu retourneras auprès de tes pères",
   "ref": "Genèse 15:15",
   "statut": "attesté"
+ },
+ {
+  "mot": "ètú",
+  "cat": "nom",
+  "sens": "fusil",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 9",
+  "statut": "grammaire"
  },
  {
   "mot": "ètsi",
@@ -7047,6 +8163,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "èvègó̰á",
+  "cat": "numéral",
+  "sens": "deuxième, deuxièmement",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 46",
+  "statut": "grammaire"
+ },
+ {
   "mot": "èvègɔ̰",
   "cat": "numéral",
   "sens": "deuxième",
@@ -7063,6 +8188,15 @@
   "trad": "prends deux par deux de tous les êtres vivants et de toute chair",
   "ref": "Genèse 6:19",
   "statut": "attesté"
+ },
+ {
+  "mot": "èvè èvè",
+  "cat": "adverbe",
+  "sens": "deux à deux",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 49",
+  "statut": "grammaire"
  },
  {
   "mot": "èvè takpo",
@@ -7099,6 +8233,24 @@
   "trad": "la sage-femme lui dit",
   "ref": "Genèse 35:17",
   "statut": "attesté"
+ },
+ {
+  "mot": "èvǐnyɔ́nù",
+  "cat": "nom",
+  "sens": "fille",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "èvǐŋúsù",
+  "cat": "nom",
+  "sens": "fils",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
  },
  {
   "mot": "èvi djìdji",
@@ -7254,6 +8406,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "èwógó̰á",
+  "cat": "numéral",
+  "sens": "dixième",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 46",
+  "statut": "grammaire"
+ },
+ {
   "mot": "èwogɔ̰",
   "cat": "numéral",
   "sens": "dixième",
@@ -7279,6 +8440,33 @@
   "trad": "ils tenaient une épée tranchante",
   "ref": "Genèse 3:24",
   "statut": "confirmé"
+ },
+ {
+  "mot": "èwùì",
+  "cat": "numéral",
+  "sens": "vingt",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "éyà",
+  "cat": "pronom démonstratif",
+  "sens": "ceci, celui-ci",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 38",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "éyéŋtí",
+  "cat": "conjonction",
+  "sens": "c'est pourquoi",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 102",
+  "statut": "grammaire"
  },
  {
   "mot": "èyɔ̀",
@@ -7434,6 +8622,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "fǎ",
+  "cat": "verbe",
+  "sens": "être froid",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 81",
+  "statut": "grammaire"
+ },
+ {
   "mot": "fàa",
   "cat": "adverbe",
   "sens": "librement, ouvertement",
@@ -7441,6 +8638,15 @@
   "trad": "librement",
   "ref": "Genèse 2:16",
   "statut": "confirmé"
+ },
+ {
+  "mot": "fáɖàgá̰",
+  "cat": "nom",
+  "sens": "père supérieur",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
  },
  {
   "mot": "fàfa",
@@ -7452,6 +8658,24 @@
   "statut": "attesté"
  },
  {
+  "mot": "fǎfá",
+  "cat": "adjectif",
+  "sens": "froid",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 81",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "fǎfáɖé",
+  "cat": "adverbe",
+  "sens": "facilement",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
+ },
+ {
   "mot": "fa̰kue",
   "cat": "verbe",
   "sens": "prier",
@@ -7461,6 +8685,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "fǎ̰nyà",
+  "cat": "verbe",
+  "sens": "pétrir",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 109",
+  "statut": "grammaire"
+ },
+ {
   "mot": "fa̰ àvi",
   "cat": "expression",
   "sens": "pleurer",
@@ -7468,6 +8701,15 @@
   "trad": "pleuraient",
   "ref": "Marc 5:38",
   "statut": "attesté"
+ },
+ {
+  "mot": "fḛ̀tú",
+  "cat": "nom",
+  "sens": "salaire",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
  },
  {
   "mot": "fɛ̰fɛ̰",
@@ -7549,6 +8791,24 @@
   "trad": "et ils lui promirent de …",
   "ref": "Marc 14:11",
   "statut": "attesté"
+ },
+ {
+  "mot": "Fíɖá",
+  "cat": "nom",
+  "sens": "vendredi",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 19",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "fíè",
+  "cat": "adverbe",
+  "sens": "ici",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
  },
  {
   "mot": "fìɛ̰si",
@@ -7686,6 +8946,33 @@
   "statut": "attesté"
  },
  {
+  "mot": "fìtì",
+  "cat": "adverbe",
+  "sens": "obscurément",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "flésɛ̀",
+  "cat": "nom",
+  "sens": "fenêtre",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "flésɛ̀nǔ",
+  "cat": "nom",
+  "sens": "embrasure de la fenêtre",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "flɛsɛ̀",
   "cat": "nom",
   "sens": "fenêtre",
@@ -7711,6 +8998,15 @@
   "trad": "Jacob trompa Laban l'Araméen",
   "ref": "Genèse 31:20",
   "statut": "attesté"
+ },
+ {
+  "mot": "fǒ̰",
+  "cat": "verbe",
+  "sens": "se lever",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 109",
+  "statut": "grammaire"
  },
  {
   "mot": "fòfo",
@@ -7803,6 +9099,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "fṵ́",
+  "cat": "adverbe",
+  "sens": "beaucoup",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 44",
+  "statut": "grammaire"
+ },
+ {
   "mot": "fúnú",
   "cat": "adverbe",
   "sens": "là",
@@ -7893,6 +9198,33 @@
   "statut": "confirmé"
  },
  {
+  "mot": "gàbǔmè",
+  "cat": "adverbe",
+  "sens": "après",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "gàɖémè",
+  "cat": "adverbe",
+  "sens": "une fois",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "gàɖéwómè",
+  "cat": "adverbe",
+  "sens": "parfois",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ga̰ga̰",
   "cat": "adjectif",
   "sens": "grand, très grand, gros",
@@ -7918,6 +9250,15 @@
   "trad": "jusqu'au moment où",
   "ref": "Genèse 8:7",
   "statut": "confirmé"
+ },
+ {
+  "mot": "gàkɛ́mè",
+  "cat": "adverbe",
+  "sens": "quand ?",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 59",
+  "statut": "grammaire"
  },
  {
   "mot": "gàkɛ mè",
@@ -7947,6 +9288,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "gàmèdjí",
+  "cat": "adverbe",
+  "sens": "à l'heure",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
+ },
+ {
   "mot": "gàmènɔ̀tɔ",
   "cat": "nom",
   "sens": "prisonnier",
@@ -7963,6 +9313,60 @@
   "trad": "bien, le moment est venu de conclure un accord",
   "ref": "Genèse 31:44",
   "statut": "attesté"
+ },
+ {
+  "mot": "gànúví",
+  "cat": "nom",
+  "sens": "petite boîte en métal",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "gàpòpǒ",
+  "cat": "nom",
+  "sens": "heure (durée)",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 52",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "gàpòpǒ fá̰",
+  "cat": "expression",
+  "sens": "une demi-heure",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 52",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "gàsìágàmè",
+  "cat": "adverbe",
+  "sens": "toujours, chaque fois",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "gàzé",
+  "cat": "nom",
+  "sens": "W.-C., toilettes",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "gàzémɔ́nú",
+  "cat": "nom",
+  "sens": "entrée des W.-C.",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
  },
  {
   "mot": "gà ɖekpekpe",
@@ -8001,6 +9405,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "gḛ̌",
+  "cat": "verbe",
+  "sens": "tomber",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 69",
+  "statut": "grammaire"
+ },
+ {
   "mot": "gɛ̰",
   "cat": "verbe",
   "sens": "tomber",
@@ -8008,6 +9421,15 @@
   "trad": "les étoiles tomberont du ciel",
   "ref": "Marc 13:25",
   "statut": "attesté"
+ },
+ {
+  "mot": "gìdìgìdì",
+  "cat": "adverbe",
+  "sens": "avec bruit",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 91",
+  "statut": "grammaire"
  },
  {
   "mot": "glo",
@@ -8055,6 +9477,24 @@
   "statut": "confirmé"
  },
  {
+  "mot": "gòglò",
+  "cat": "adjectif",
+  "sens": "profond",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "gòglòmè",
+  "cat": "nom",
+  "sens": "profondeur",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "gogo",
   "cat": "verbe",
   "sens": "être proche, s'approcher, approcher, gloire",
@@ -8071,6 +9511,15 @@
   "trad": "dans sa tente",
   "ref": "Genèse 9:21",
   "statut": "attesté"
+ },
+ {
+  "mot": "gò̰mè",
+  "cat": "postposition",
+  "sens": "sous, dessous",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 96",
+  "statut": "grammaire"
  },
  {
   "mot": "gɔ̰mè",
@@ -8253,6 +9702,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "gbèdódóɖá",
+  "cat": "nom",
+  "sens": "prière",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
   "mot": "gbèɖe",
   "cat": "adverbe",
   "sens": "jamais, redoublé pour insister",
@@ -8361,6 +9819,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "gblěgblégàmè",
+  "cat": "nom",
+  "sens": "temps de la récréation",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "gblehùɛ do",
   "cat": "expression",
   "sens": "condamner",
@@ -8424,6 +9891,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "gbò̰",
+  "cat": "verbe",
+  "sens": "respirer",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
   "mot": "gbogbo",
   "cat": "adjectif",
   "sens": "nombreux, en foule",
@@ -8431,6 +9907,15 @@
   "trad": "pour tous ces gens",
   "ref": "Marc 8:4",
   "statut": "attesté"
+ },
+ {
+  "mot": "gbò̰gbǒ̰",
+  "cat": "nom",
+  "sens": "souffle",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
  },
  {
   "mot": "gbòlò",
@@ -8494,6 +9979,15 @@
   "trad": "mon seigneur sait que les enfants sont faibles",
   "ref": "Genèse 33:13",
   "statut": "attesté"
+ },
+ {
+  "mot": "gbɔ̀ɛ̌",
+  "cat": "adverbe",
+  "sens": "d'abord",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 49",
+  "statut": "grammaire"
  },
  {
   "mot": "gbɔ̰gblɔ̰",
@@ -8568,6 +10062,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "gbùdùgbùdù",
+  "cat": "idéophone",
+  "sens": "bruit du tambour",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ɣe",
   "cat": "adjectif",
   "sens": "blanc",
@@ -8595,6 +10098,24 @@
   "statut": "attesté"
  },
  {
+  "mot": "hàɖé … ò",
+  "cat": "expression",
+  "sens": "pas encore",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 95",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "hámà",
+  "cat": "nom",
+  "sens": "marteau",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 104",
+  "statut": "grammaire"
+ },
+ {
   "mot": "hati",
   "cat": "adjectif",
   "sens": "pareil, semblable, même, de ce genre",
@@ -8611,6 +10132,15 @@
   "trad": "vint raconter l'affaire à Abram l'Hébreu",
   "ref": "Genèse 14:13",
   "statut": "attesté"
+ },
+ {
+  "mot": "hélíhélí",
+  "cat": "idéophone",
+  "sens": "amer",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
  },
  {
   "mot": "hɛ̰",
@@ -8719,6 +10249,24 @@
   "trad": "sauver sa vie",
   "ref": "Marc 8:35",
   "statut": "attesté"
+ },
+ {
+  "mot": "hóhó",
+  "cat": "adverbe",
+  "sens": "il y a longtemps, déjà",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "hò̰trú",
+  "cat": "nom",
+  "sens": "porte",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 81",
+  "statut": "grammaire"
  },
  {
   "mot": "hotu",
@@ -8838,6 +10386,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "hùè wú",
+  "cat": "adverbe",
+  "sens": "moins",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 92",
+  "statut": "grammaire"
+ },
+ {
   "mot": "huɛ̰",
   "cat": "adjectif",
   "sens": "odorant",
@@ -8883,6 +10440,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "xà",
+  "cat": "verbe",
+  "sens": "se chagriner, se donner la peine",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 119",
+  "statut": "grammaire"
+ },
+ {
   "mot": "xè",
   "cat": "nom",
   "sens": "oiseau",
@@ -8890,6 +10456,15 @@
   "trad": "les oiseaux",
   "ref": "Marc 4:4",
   "statut": "attesté"
+ },
+ {
+  "mot": "xḛ̀xlḛ̌",
+  "cat": "nom",
+  "sens": "action de lire",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 69",
+  "statut": "grammaire"
  },
  {
   "mot": "xèví",
@@ -8926,6 +10501,15 @@
   "trad": "il l'emmena dehors",
   "ref": "Genèse 15:5",
   "statut": "confirmé"
+ },
+ {
+  "mot": "xlḛ̀",
+  "cat": "verbe",
+  "sens": "lire",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 5",
+  "statut": "grammaire"
  },
  {
   "mot": "xò",
@@ -9252,6 +10836,24 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kábákábáwɔ̀wɔ̌",
+  "cat": "nom",
+  "sens": "rapidité",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "kàdḛ́",
+  "cat": "numéral",
+  "sens": "deux cent quarante (40 × 6)",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "statut": "grammaire"
+ },
+ {
   "mot": "kafu",
   "cat": "verbe",
   "sens": "louer, vanter",
@@ -9259,6 +10861,15 @@
   "trad": "et ils firent son éloge au Pharaon",
   "ref": "Genèse 12:15",
   "statut": "attesté"
+ },
+ {
+  "mot": "kàgbà̰",
+  "cat": "numéral",
+  "sens": "mille deux cents (40 × 30)",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "statut": "grammaire"
  },
  {
   "mot": "kaka",
@@ -9277,6 +10888,24 @@
   "trad": "et Laban fouilla toute la tente",
   "ref": "Genèse 31:34",
   "statut": "confirmé"
+ },
+ {
+  "mot": "kàkà",
+  "cat": "verbe",
+  "sens": "répandre",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 109",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "kákáká",
+  "cat": "adverbe",
+  "sens": "beaucoup, très",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 92",
+  "statut": "grammaire"
  },
  {
   "mot": "kaka kè",
@@ -9378,6 +11007,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "kànè",
+  "cat": "numéral",
+  "sens": "cent soixante",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "statut": "grammaire"
+ },
+ {
   "mot": "kàsa̰ŋùgu",
   "cat": "nom",
   "sens": "lyre, instrument à cordes",
@@ -9385,6 +11023,33 @@
   "trad": "en jouant du tambourin et de la lyre",
   "ref": "Genèse 31:27",
   "statut": "confirmé"
+ },
+ {
+  "mot": "kàtò̰",
+  "cat": "numéral",
+  "sens": "cent vingt",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "kàvè",
+  "cat": "numéral",
+  "sens": "quatre-vingts",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "kàwùì",
+  "cat": "numéral",
+  "sens": "huit cents",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "statut": "grammaire"
  },
  {
   "mot": "Kayizarò",
@@ -9441,6 +11106,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kè",
+  "cat": "pronom relatif",
+  "sens": "qui, que",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 58",
+  "statut": "grammaire"
+ },
+ {
   "mot": "kèa",
   "cat": "déterminant démonstratif",
   "sens": "ce…-ci",
@@ -9475,6 +11149,42 @@
   "trad": "et le territoire de Canaan s'étendit",
   "ref": "Genèse 10:19",
   "statut": "attesté"
+ },
+ {
+  "mot": "kḛ̀kéké",
+  "cat": "nom",
+  "sens": "haine",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 116",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "kḛ̀lélé",
+  "cat": "nom",
+  "sens": "haine",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "kéŋgbɔ̀ɛ̌",
+  "cat": "conjonction",
+  "sens": "avant que, d'abord",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 102",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "kéŋkéŋm",
+  "cat": "adverbe",
+  "sens": "tout, entièrement",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 44",
+  "statut": "grammaire"
  },
  {
   "mot": "keŋu",
@@ -9558,6 +11268,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kɛ́yàò",
+  "cat": "interjection",
+  "sens": "quel … ! (exclamation)",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 43",
+  "statut": "grammaire"
+ },
+ {
   "mot": "kɛ ŋùmè",
   "cat": "expression",
   "sens": "de quelle sorte",
@@ -9574,6 +11293,24 @@
   "trad": "un homme de Cyrène s'appelait Simon",
   "ref": "Marc 15:21",
   "statut": "attesté"
+ },
+ {
+  "mot": "kísì",
+  "cat": "verbe",
+  "sens": "embrasser",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 109",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "kisì na",
+  "cat": "expression",
+  "sens": "embrasser, donner un baiser",
+  "exemple": "Àmè kè mù la kisì na a ye",
+  "trad": "celui que j'embrasserai, c'est lui",
+  "ref": "Marc 14:44",
+  "statut": "confirmé"
  },
  {
   "mot": "kla̰",
@@ -9603,6 +11340,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "klìtsà",
+  "cat": "adverbe",
+  "sens": "rugueusement",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
+ },
+ {
   "mot": "klo",
   "cat": "verbe",
   "sens": "ôter, enlever",
@@ -9610,6 +11356,15 @@
   "trad": "le ciel et la terre passeront",
   "ref": "Marc 13:31",
   "statut": "attesté"
+ },
+ {
+  "mot": "klóé",
+  "cat": "adverbe",
+  "sens": "presque",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 92",
+  "statut": "grammaire"
  },
  {
   "mot": "klòsalò",
@@ -9711,6 +11466,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kòklôsú",
+  "cat": "nom",
+  "sens": "coq",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "kòklo-su",
   "cat": "nom",
   "sens": "coq, « poule mâle »",
@@ -9783,6 +11547,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kɔ̀",
+  "cat": "verbe",
+  "sens": "être haut",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 62",
+  "statut": "grammaire"
+ },
+ {
   "mot": "kɔ̀do",
   "cat": "nom",
   "sens": "coutume",
@@ -9808,6 +11581,33 @@
   "trad": "va relever l'enfant",
   "ref": "Genèse 21:18",
   "statut": "attesté"
+ },
+ {
+  "mot": "kɔ̌kɔ́",
+  "cat": "adjectif",
+  "sens": "haut",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 108",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "kɔ̀kɔ̌é",
+  "cat": "adjectif",
+  "sens": "saint",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 108",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "kɔ̀kɔ̌ényínyí",
+  "cat": "nom",
+  "sens": "sainteté",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
  },
  {
   "mot": "kɔ̀kɔ̀ɛ",
@@ -9844,6 +11644,15 @@
   "trad": "celui qui vous donnera un verre d'eau",
   "ref": "Marc 9:41",
   "statut": "attesté"
+ },
+ {
+  "mot": "Kɔ̀síɖá",
+  "cat": "nom",
+  "sens": "dimanche",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 19",
+  "statut": "grammaire"
  },
  {
   "mot": "kɔ̀sɔ̀kɔsɔ",
@@ -9963,6 +11772,24 @@
   "statut": "attesté"
  },
  {
+  "mot": "krístòtɔ́",
+  "cat": "nom",
+  "sens": "chrétien",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "kròà … ò",
+  "cat": "expression",
+  "sens": "pas du tout",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 88",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ku",
   "cat": "verbe",
   "sens": "mourir, avec (instrument, avoir, grain, mort",
@@ -10008,6 +11835,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "kúdógbè",
+  "cat": "adverbe",
+  "sens": "jusqu'ici",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
+ },
+ {
   "mot": "kudo èa",
   "cat": "expression",
   "sens": "avec lui",
@@ -10015,6 +11851,15 @@
   "trad": "et ceux qui étaient entrés avec lui dans l'arche",
   "ref": "Genèse 7:23",
   "statut": "attesté"
+ },
+ {
+  "mot": "Kúɖá",
+  "cat": "nom",
+  "sens": "mercredi",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 19",
+  "statut": "grammaire"
  },
  {
   "mot": "kùɖo … ŋuti",
@@ -10035,6 +11880,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "kúgbè",
+  "cat": "nom",
+  "sens": "jour de la mort",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "kuku",
   "cat": "adjectif",
   "sens": "mort",
@@ -10042,6 +11896,15 @@
   "trad": "qu'on appelle la « mer Morte »",
   "ref": "Genèse 14:3",
   "statut": "attesté"
+ },
+ {
+  "mot": "kúkú",
+  "cat": "nom",
+  "sens": "chapeau",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 4",
+  "statut": "grammaire"
  },
  {
   "mot": "kuku ɖèɖe",
@@ -10060,6 +11923,15 @@
   "trad": "qu'ils aient leurs semences",
   "ref": "Genèse 1:11",
   "statut": "attesté"
+ },
+ {
+  "mot": "kúvíá̰tɔ́",
+  "cat": "nom",
+  "sens": "paresseux",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 33",
+  "statut": "grammaire"
  },
  {
   "mot": "ku àpa",
@@ -10224,6 +12096,24 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kpḛ̀",
+  "cat": "verbe",
+  "sens": "être lourd",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 81",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "kpéɖóŋtí",
+  "cat": "nom",
+  "sens": "aide",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "kpefṵ",
   "cat": "verbe",
   "sens": "souffrir",
@@ -10231,6 +12121,15 @@
   "trad": "je ferai que tu souffres",
   "ref": "Genèse 3:16",
   "statut": "attesté"
+ },
+ {
+  "mot": "kpḛ̀kpḛ̌",
+  "cat": "adjectif",
+  "sens": "lourd",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 81",
+  "statut": "grammaire"
  },
  {
   "mot": "kpe ɖo … ŋuti",
@@ -10404,6 +12303,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "kpótɔ́nɔ̀",
+  "cat": "nom",
+  "sens": "bossu",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "kpò àsi ɖo ànyi",
   "cat": "expression",
   "sens": "cesser",
@@ -10539,6 +12447,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kpɔ̌ djìdjɔ̌",
+  "cat": "expression",
+  "sens": "être content",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 84",
+  "statut": "grammaire"
+ },
+ {
   "mot": "kpɔ èmɔ̰",
   "cat": "expression",
   "sens": "trouver le chemin, le moyen",
@@ -10656,6 +12573,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "là̰klḭ̀",
+  "cat": "nom",
+  "sens": "léopard",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 22",
+  "statut": "grammaire"
+ },
+ {
   "mot": "la̰mè",
   "cat": "nom",
   "sens": "corps, intérieur",
@@ -10708,6 +12634,15 @@
   "trad": "on traita bien Abram",
   "ref": "Genèse 12:16",
   "statut": "attesté"
+ },
+ {
+  "mot": "lègbè",
+  "cat": "adjectif",
+  "sens": "élancé",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 108",
+  "statut": "grammaire"
  },
  {
   "mot": "lekè",
@@ -10843,6 +12778,15 @@
   "trad": "… quelle idée avais-tu en faisant cela …",
   "ref": "Genèse 20:10",
   "statut": "attesté"
+ },
+ {
+  "mot": "lé dɔ̀",
+  "cat": "expression",
+  "sens": "être malade",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 84",
+  "statut": "grammaire"
  },
  {
   "mot": "le dja",
@@ -11070,6 +13014,24 @@
   "statut": "attesté"
  },
  {
+  "mot": "lílílí",
+  "cat": "idéophone",
+  "sens": "sentir bon",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "lìlìlì",
+  "cat": "idéophone",
+  "sens": "sentir mauvais",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
+ },
+ {
   "mot": "li … ɖo",
   "cat": "expression",
   "sens": "dresser, bâtir",
@@ -11088,6 +13050,24 @@
   "statut": "attesté"
  },
  {
+  "mot": "lò̰",
+  "cat": "verbe",
+  "sens": "aimer, préférer, consentir",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 88",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "lò̰hó",
+  "cat": "nom",
+  "sens": "belle-mère",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
   "mot": "lokòti",
   "cat": "nom",
   "sens": "grand arbre, chêne",
@@ -11104,6 +13084,24 @@
   "trad": "car aux yeux du Seigneur sa faute est grande",
   "ref": "Genèse 19:13",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ló àló",
+  "cat": "conjonction",
+  "sens": "ou … ou (question)",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 90",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "lò̰ àmè",
+  "cat": "expression",
+  "sens": "être aimable",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 88",
+  "statut": "grammaire"
  },
  {
   "mot": "lɔ",
@@ -11223,6 +13221,33 @@
   "statut": "attesté"
  },
  {
+  "mot": "màbùmàbǔ",
+  "cat": "nom",
+  "sens": "manque de respect",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 88",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "màɖótó",
+  "cat": "adjectif",
+  "sens": "désobéissant",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 88",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "màlò̰ àmè",
+  "cat": "expression",
+  "sens": "ne pas être aimable",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 88",
+  "statut": "grammaire"
+ },
+ {
   "mot": "màma",
   "cat": "nom",
   "sens": "moitié",
@@ -11239,6 +13264,24 @@
   "trad": "les troupeaux, en parts séparées",
   "ref": "Genèse 32:17",
   "statut": "confirmé"
+ },
+ {
+  "mot": "màmá̰",
+  "cat": "nom",
+  "sens": "grand-mère",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "màmá̰gá̰",
+  "cat": "nom",
+  "sens": "grand-tante (sœur aînée d'un grand-parent)",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
  },
  {
   "mot": "mama̰mè",
@@ -11320,6 +13363,15 @@
   "trad": "il annonçait la parole de Dieu",
   "ref": "Marc 1:7",
   "statut": "attesté"
+ },
+ {
+  "mot": "Máwúnyínyí",
+  "cat": "nom",
+  "sens": "divinité",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
  },
  {
   "mot": "mawusilèle",
@@ -11439,6 +13491,24 @@
   "statut": "confirmé"
  },
  {
+  "mot": "mè",
+  "cat": "postposition",
+  "sens": "dans",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 96",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "mèkɛ́",
+  "cat": "pronom",
+  "sens": "qui ?",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 59",
+  "statut": "grammaire"
+ },
+ {
   "mot": "mème",
   "cat": "adjectif",
   "sens": "cuit",
@@ -11448,6 +13518,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "Mémléɖá",
+  "cat": "nom",
+  "sens": "samedi",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 19",
+  "statut": "grammaire"
+ },
+ {
   "mot": "mètɔ",
   "cat": "nom",
   "sens": "habitant, « celui de dedans »",
@@ -11455,6 +13534,15 @@
   "trad": "tous les habitants des villes",
   "ref": "Genèse 19:25",
   "statut": "attesté"
+ },
+ {
+  "mot": "mgbédòmè",
+  "cat": "postposition",
+  "sens": "derrière",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 96",
+  "statut": "grammaire"
  },
  {
   "mot": "mì",
@@ -11574,6 +13662,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "mìɔ̀mè",
+  "cat": "adverbe",
+  "sens": "à gauche",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 94",
+  "statut": "grammaire"
+ },
+ {
   "mot": "mi yì",
   "cat": "expression",
   "sens": "allons",
@@ -11610,6 +13707,24 @@
   "statut": "attesté"
  },
  {
+  "mot": "mlǒ̰",
+  "cat": "verbe",
+  "sens": "être couché",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 99",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "mló̰ ànyí",
+  "cat": "expression",
+  "sens": "se coucher, être couché",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 62",
+  "statut": "grammaire"
+ },
+ {
   "mot": "mlɔ̰",
   "cat": "verbe",
   "sens": "être couché, se coucher, coucher",
@@ -11635,6 +13750,15 @@
   "trad": "celui qui est l'ancêtre des Moabites aujourd'hui",
   "ref": "Genèse 19:37",
   "statut": "attesté"
+ },
+ {
+  "mot": "mɔ́lú",
+  "cat": "nom",
+  "sens": "riz",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 20",
+  "statut": "grammaire"
  },
  {
   "mot": "mɔnu",
@@ -11817,6 +13941,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "nàgà̰",
+  "cat": "nom",
+  "sens": "tante maternelle aînée",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
   "mot": "nana",
   "cat": "verbe",
   "sens": "donne (habituel",
@@ -11824,6 +13957,15 @@
   "trad": "l'arbre qui donne la vie",
   "ref": "Genèse 2:9",
   "statut": "attesté"
+ },
+ {
+  "mot": "nàví",
+  "cat": "nom",
+  "sens": "tante maternelle cadette, belle-sœur",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
  },
  {
   "mot": "na àgbè",
@@ -11952,6 +14094,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "négbé ɖékpòě",
+  "cat": "conjonction",
+  "sens": "à moins que",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 102",
+  "statut": "grammaire"
+ },
+ {
   "mot": "nène",
   "cat": "adverbe",
   "sens": "ainsi, comme",
@@ -12015,6 +14166,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "nényí bé",
+  "cat": "conjonction",
+  "sens": "si, au cas où",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 102",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ne ma",
   "cat": "expression",
   "sens": "pour que je, pour que… ne… pas",
@@ -12042,6 +14202,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "nɛ̌nɛ̀",
+  "cat": "adverbe",
+  "sens": "combien",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 59",
+  "statut": "grammaire"
+ },
+ {
   "mot": "nɔ̀",
   "cat": "verbe",
   "sens": "être, mère, habiter, rester, propriétaire",
@@ -12067,6 +14236,15 @@
   "trad": "qui restait sous les tentes",
   "ref": "Genèse 25:27",
   "statut": "attesté"
+ },
+ {
+  "mot": "nɔ̀nɔ̌",
+  "cat": "pronom",
+  "sens": "l'un l'autre (réciproque)",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 56",
+  "statut": "grammaire"
  },
  {
   "mot": "nɔ̀nɔmè",
@@ -12103,6 +14281,33 @@
   "trad": "et ses frères",
   "ref": "Marc 3:31",
   "statut": "confirmé"
+ },
+ {
+  "mot": "nɔ̀vínyɔ́nù",
+  "cat": "nom",
+  "sens": "sœur",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 14",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "nɔ̀víŋúsù",
+  "cat": "nom",
+  "sens": "frère",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 14",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "nɔ̀vítɔ̀",
+  "cat": "adverbe",
+  "sens": "en frère",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
  },
  {
   "mot": "nɔ̀vi nyɔ̰nù",
@@ -12213,6 +14418,51 @@
   "statut": "attesté"
  },
  {
+  "mot": "núbíɔ́tɔ́",
+  "cat": "nom",
+  "sens": "mendiant",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "núɖùɖǔgàmè",
+  "cat": "nom",
+  "sens": "heure des repas",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "núfíɔ́fíɔ́",
+  "cat": "nom",
+  "sens": "enseignement",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "núfíɔ́tɔ́",
+  "cat": "nom",
+  "sens": "maître, enseignant",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 104",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "núgbáló",
+  "cat": "numéral",
+  "sens": "zéro",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "statut": "grammaire"
+ },
+ {
   "mot": "núkɛ́",
   "cat": "pronom interrogatif",
   "sens": "quoi",
@@ -12220,6 +14470,24 @@
   "trad": "qu'est-ce que",
   "ref": "Cantique des cantiques 5:9",
   "statut": "confirmé"
+ },
+ {
+  "mot": "núkɛ́ŋtí",
+  "cat": "adverbe",
+  "sens": "pourquoi",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 90",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "núkɛ́ djɔ̀",
+  "cat": "expression",
+  "sens": "pour quelle raison",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 90",
+  "statut": "grammaire"
  },
  {
   "mot": "nuku",
@@ -12238,6 +14506,15 @@
   "trad": "ils feront des miracles et des prodiges",
   "ref": "Marc 13:22",
   "statut": "attesté"
+ },
+ {
+  "mot": "núkpákplá",
+  "cat": "nom",
+  "sens": "leçon",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
  },
  {
   "mot": "nukpɔkpɔ",
@@ -12265,6 +14542,42 @@
   "trad": "et il se mit à bien parler",
   "ref": "Marc 7:35",
   "statut": "attesté"
+ },
+ {
+  "mot": "núsɔ́sɔ́",
+  "cat": "nom",
+  "sens": "action de prendre quelque chose",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 127",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "núvó̰ḛ́",
+  "cat": "nom",
+  "sens": "péché, mal",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "núvó̰ḛ́mèdjèdjě",
+  "cat": "nom",
+  "sens": "faute, chute",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "núvósɔ̌sɔ́kè",
+  "cat": "nom",
+  "sens": "absolution",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
  },
  {
   "mot": "nuvuɛ̰",
@@ -12312,6 +14625,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "nyágá̰",
+  "cat": "nom",
+  "sens": "vieille femme",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 16",
+  "statut": "grammaire"
+ },
+ {
   "mot": "nyaga̰kuku",
   "cat": "nom",
   "sens": "vieillesse",
@@ -12328,6 +14650,24 @@
   "trad": "virent que les filles des hommes étaient belles",
   "ref": "Genèse 6:2",
   "statut": "attesté"
+ },
+ {
+  "mot": "nyánú",
+  "cat": "adjectif",
+  "sens": "savant",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 108",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "nyànyúíé",
+  "cat": "nom",
+  "sens": "bonne nouvelle, Évangile",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
  },
  {
   "mot": "nyàwo",
@@ -12447,6 +14787,24 @@
   "statut": "attesté"
  },
  {
+  "mot": "nyìnégá̰",
+  "cat": "nom",
+  "sens": "oncle maternel aîné",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "nyìnéví",
+  "cat": "nom",
+  "sens": "oncle maternel cadet",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
   "mot": "nyisì",
   "cat": "nom",
   "sens": "miel",
@@ -12454,6 +14812,42 @@
   "trad": "miel sauvage",
   "ref": "Marc 1:6",
   "statut": "attesté"
+ },
+ {
+  "mot": "nyìsɔ̀",
+  "cat": "adverbe",
+  "sens": "après-demain, avant-hier",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "nyìsɔ̀ɖéà",
+  "cat": "adverbe",
+  "sens": "récemment",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "nyó",
+  "cat": "verbe",
+  "sens": "être bon",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 108",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "nyó wú",
+  "cat": "adverbe",
+  "sens": "mieux",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 91",
+  "statut": "grammaire"
  },
  {
   "mot": "nyɔ",
@@ -12537,6 +14931,33 @@
   "statut": "attesté"
  },
  {
+  "mot": "nyúíé",
+  "cat": "adjectif",
+  "sens": "bon, beau",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 108",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "nyúíéɖé",
+  "cat": "adverbe",
+  "sens": "bien",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ŋ́ɖé",
+  "cat": "pronom",
+  "sens": "quelque chose",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 44",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ŋɛ̰",
   "cat": "verbe",
   "sens": "cueillir, briser",
@@ -12544,6 +14965,60 @@
   "trad": "se mirent à cueillir",
   "ref": "Marc 2:23",
   "statut": "attesté"
+ },
+ {
+  "mot": "ŋkèkè",
+  "cat": "nom",
+  "sens": "jour",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 52",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ŋkɔ̀",
+  "cat": "postposition",
+  "sens": "devant",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 94",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ŋkúmè",
+  "cat": "nom",
+  "sens": "visage ; devant, en présence de",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 96",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ŋkúví",
+  "cat": "nom",
+  "sens": "œil",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ŋkúvíɖèkánɔ̀",
+  "cat": "nom",
+  "sens": "borgne",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ŋlò̰",
+  "cat": "verbe",
+  "sens": "écrire",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 69",
+  "statut": "grammaire"
  },
  {
   "mot": "ŋlɔ̀",
@@ -12562,6 +15037,24 @@
   "trad": "et qu'il aura oublié ce que tu lui as fait",
   "ref": "Genèse 27:45",
   "statut": "attesté"
+ },
+ {
+  "mot": "ŋò̰ŋlǒ̰",
+  "cat": "nom",
+  "sens": "action d'écrire",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 69",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ŋò̰tí",
+  "cat": "nom",
+  "sens": "nez",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 11",
+  "statut": "grammaire"
  },
  {
   "mot": "ŋɔdjè … mè",
@@ -12589,6 +15082,42 @@
   "trad": "dans ses narines",
   "ref": "Genèse 2:7",
   "statut": "attesté"
+ },
+ {
+  "mot": "ŋ́tí",
+  "cat": "postposition",
+  "sens": "autour de, à cause de, contre",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 96",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ŋ́tílá̰",
+  "cat": "nom",
+  "sens": "corps",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ŋ́tɔ́",
+  "cat": "adverbe",
+  "sens": "très, même",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 54",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "ŋtɔ́ŋtɔ̌",
+  "cat": "adverbe",
+  "sens": "vraiment",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 95",
+  "statut": "grammaire"
  },
  {
   "mot": "ŋù",
@@ -12843,6 +15372,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "ŋúsùtɔ̀",
+  "cat": "adverbe",
+  "sens": "courageusement",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "statut": "grammaire"
+ },
+ {
   "mot": "ŋúsùví",
   "cat": "nom",
   "sens": "garçon, fils",
@@ -12940,6 +15478,15 @@
   "trad": "dans les villages, dans les villes ou dans les campagnes",
   "ref": "Marc 6:56",
   "statut": "attesté"
+ },
+ {
+  "mot": "pàpá",
+  "cat": "nom",
+  "sens": "papa, père",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
  },
  {
   "mot": "-pe",
@@ -13075,6 +15622,15 @@
   "trad": "et les serviteurs le giflèrent",
   "ref": "Marc 14:65",
   "statut": "attesté"
+ },
+ {
+  "mot": "pò xlá",
+  "cat": "expression",
+  "sens": "entourer",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 98",
+  "statut": "grammaire"
  },
  {
   "mot": "pò mla̰",
@@ -13221,6 +15777,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "sá̰ hóhó",
+  "cat": "adverbe",
+  "sens": "autrefois, avant",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
+ },
+ {
   "mot": "sa̰ ŋùku",
   "cat": "expression",
   "sens": "tourner les yeux",
@@ -13246,6 +15811,15 @@
   "trad": "et un calme complet se fit",
   "ref": "Marc 4:39",
   "statut": "attesté"
+ },
+ {
+  "mot": "sḛ́sḛ́",
+  "cat": "verbe",
+  "sens": "être fort, être dur, être difficile",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 81",
+  "statut": "grammaire"
  },
  {
   "mot": "sè gɔ̰mè",
@@ -13419,6 +15993,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "sìgbè",
+  "cat": "conjonction",
+  "sens": "comme",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 38",
+  "statut": "grammaire"
+ },
+ {
   "mot": "sìgbè àlekè … nène",
   "cat": "expression",
   "sens": "de la manière dont",
@@ -13453,6 +16036,15 @@
   "trad": "le serviteur sortit des objets d'argent et d'or",
   "ref": "Genèse 24:53",
   "statut": "confirmé"
+ },
+ {
+  "mot": "sìkɔ̀tìàmè",
+  "cat": "nom",
+  "sens": "soif",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
  },
  {
   "mot": "simitì",
@@ -13635,6 +16227,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "só gàkèmè",
+  "cat": "conjonction",
+  "sens": "depuis que",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 102",
+  "statut": "grammaire"
+ },
+ {
   "mot": "sò kòdjo na",
   "cat": "expression",
   "sens": "trancher le jugement pour",
@@ -13716,6 +16317,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "sɔ̌sɔ́kè",
+  "cat": "nom",
+  "sens": "pardon",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
   "mot": "sɔ ɖo ɖokoe dji",
   "cat": "expression",
   "sens": "prendre sur soi, oser",
@@ -13795,6 +16405,15 @@
   "trad": "nous lui ferons plus de mal qu'aux hommes",
   "ref": "Genèse 19:9",
   "statut": "attesté"
+ },
+ {
+  "mot": "sɔ́ yì",
+  "cat": "expression",
+  "sens": "jusqu'à (litt. « emporter »)",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 98",
+  "statut": "grammaire"
  },
  {
   "mot": "sɔ … be",
@@ -14049,6 +16668,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "sùkúlù",
+  "cat": "nom",
+  "sens": "école",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 97",
+  "statut": "grammaire"
+ },
+ {
   "mot": "sumɔ",
   "cat": "verbe",
   "sens": "servir, adorer",
@@ -14166,6 +16794,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "tǎmúnyóòà",
+  "cat": "adverbe",
+  "sens": "peut-être",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 95",
+  "statut": "grammaire"
+ },
+ {
   "mot": "tànu",
   "cat": "verbe",
   "sens": "jurer",
@@ -14191,6 +16828,42 @@
   "trad": "et les gens les laissèrent",
   "ref": "Marc 11:6",
   "statut": "attesté"
+ },
+ {
+  "mot": "tásí",
+  "cat": "nom",
+  "sens": "belle-sœur, tante paternelle",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "tásígá̰",
+  "cat": "nom",
+  "sens": "tante paternelle aînée",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "tásíví",
+  "cat": "nom",
+  "sens": "tante paternelle cadette",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "tásívíyɔ́ví",
+  "cat": "nom",
+  "sens": "neveu ou nièce de la sœur cadette du père",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
  },
  {
   "mot": "tàsi … ɖɛ",
@@ -14265,6 +16938,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "tètěkpɔ́",
+  "cat": "nom",
+  "sens": "tentation, épreuve",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
   "mot": "tè gogo",
   "cat": "expression",
   "sens": "s'approcher",
@@ -14301,6 +16983,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "tíkèxɔ̀pé",
+  "cat": "nom",
+  "sens": "guichet",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "tìkɔ̀",
   "cat": "verbe",
   "sens": "être fatigué, las",
@@ -14308,6 +16999,15 @@
   "trad": "il était épuisé",
   "ref": "Genèse 25:29",
   "statut": "confirmé"
+ },
+ {
+  "mot": "tǐtínà",
+  "cat": "adverbe",
+  "sens": "lointain",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 94",
+  "statut": "grammaire"
  },
  {
   "mot": "tìtìtì",
@@ -14544,6 +17244,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "tɔ́gbégá̰",
+  "cat": "nom",
+  "sens": "grand-oncle (frère aîné d'un grand-parent)",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
   "mot": "tɔgbekuku",
   "cat": "nom",
   "sens": "vieillesse",
@@ -14551,6 +17260,15 @@
   "trad": "il mourut dans une bonne vieillesse",
   "ref": "Genèse 25:8",
   "statut": "attesté"
+ },
+ {
+  "mot": "tɔ́gbéví",
+  "cat": "nom",
+  "sens": "grand-oncle (frère cadet d'un grand-parent)",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
  },
  {
   "mot": "Tɔhonɔ̀",
@@ -14605,6 +17323,24 @@
   "trad": "j'irai vous attendre en Galilée",
   "ref": "Marc 14:28",
   "statut": "attesté"
+ },
+ {
+  "mot": "tɔ̌trɔ́",
+  "cat": "nom",
+  "sens": "action de tourner",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 69",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "tɔ̌trɔ́mè",
+  "cat": "nom",
+  "sens": "retour",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
  },
  {
   "mot": "tɔ̀zḭ",
@@ -14731,6 +17467,15 @@
   "trad": "est lourde",
   "ref": "Genèse 18:20",
   "statut": "attesté"
+ },
+ {
+  "mot": "trìtrǐ",
+  "cat": "adjectif",
+  "sens": "épais",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 81",
+  "statut": "grammaire"
  },
  {
   "mot": "trolo",
@@ -14884,6 +17629,15 @@
   "trad": "que les hommes ont construit",
   "ref": "Marc 14:58",
   "statut": "attesté"
+ },
+ {
+  "mot": "tùgù",
+  "cat": "verbe",
+  "sens": "écraser",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 109",
+  "statut": "grammaire"
  },
  {
   "mot": "tùgbɛ̀djɛ",
@@ -15174,6 +17928,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "vásḛ́ɖó gàkèmè",
+  "cat": "conjonction",
+  "sens": "jusqu'à ce que",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 102",
+  "statut": "grammaire"
+ },
+ {
   "mot": "va ɖo",
   "cat": "expression",
   "sens": "arriver à, venir et arriver",
@@ -15271,6 +18034,15 @@
   "trad": "sévèrement",
   "ref": "Marc 1:25",
   "statut": "attesté"
+ },
+ {
+  "mot": "veveɖe",
+  "cat": "adverbe",
+  "sens": "vivement, fortement",
+  "exemple": "hɛ̰ ènyà ku Labàn veveɖe",
+  "trad": "se disputa vivement avec Laban",
+  "ref": "Genèse 31:36",
+  "statut": "confirmé"
  },
  {
   "mot": "vevesèse",
@@ -15390,6 +18162,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "víví",
+  "cat": "verbe",
+  "sens": "être doux, sucré",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 81",
+  "statut": "grammaire"
+ },
+ {
   "mot": "vìvìti",
   "cat": "nom",
   "sens": "obscurité, ténèbres",
@@ -15406,6 +18187,15 @@
   "trad": "quelques jours seulement",
   "ref": "Marc 4:17",
   "statut": "attesté"
+ },
+ {
+  "mot": "vlàvò",
+  "cat": "adverbe",
+  "sens": "rarement",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
  },
  {
   "mot": "vòdu",
@@ -15714,6 +18504,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "wlídódó",
+  "cat": "nom",
+  "sens": "cri",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
   "mot": "wò",
   "cat": "pronom personnel",
   "sens": "ton, toi",
@@ -15732,6 +18531,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "wó̰á",
+  "cat": "déterminant démonstratif",
+  "sens": "ce …-là, cette …-là",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 38",
+  "statut": "grammaire"
+ },
+ {
   "mot": "woabe",
   "cat": "pronom possessif",
   "sens": "leur",
@@ -15739,6 +18547,15 @@
   "trad": "leurs péchés",
   "ref": "Marc 1:5",
   "statut": "attesté"
+ },
+ {
+  "mot": "wóámèvè",
+  "cat": "pronom",
+  "sens": "les deux",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 60",
+  "statut": "grammaire"
  },
  {
   "mot": "woawo",
@@ -15831,6 +18648,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "wòètrɔ́",
+  "cat": "nom",
+  "sens": "après-midi, soir",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
   "mot": "woèvè",
   "cat": "numéral",
   "sens": "12, douze",
@@ -15874,6 +18700,15 @@
   "trad": "« faisait » → avoir",
   "ref": "Marc 1:30",
   "statut": "confirmé"
+ },
+ {
+  "mot": "wɔ̀àdá̰",
+  "cat": "adjectif",
+  "sens": "féroce",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 108",
+  "statut": "grammaire"
  },
  {
   "mot": "wɔ̀amènɔ̀",
@@ -15948,6 +18783,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "wɔ̀ àmè",
+  "cat": "expression",
+  "sens": "être gentil",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 84",
+  "statut": "grammaire"
+ },
+ {
   "mot": "wɔ̀ àvṵ",
   "cat": "expression",
   "sens": "lutter, combattre",
@@ -16011,6 +18855,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "wɔ̀ kɔ́",
+  "cat": "expression",
+  "sens": "être sablonneux",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 84",
+  "statut": "grammaire"
+ },
+ {
   "mot": "wɔ̀ ku",
   "cat": "expression",
   "sens": "agir avec, traiter",
@@ -16036,6 +18889,24 @@
   "trad": "… l'enseignement de Jésus étonnait tout le monde",
   "ref": "Marc 11:18",
   "statut": "attesté"
+ },
+ {
+  "mot": "wɔ̀ ŋúsù",
+  "cat": "expression",
+  "sens": "être courageux",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 84",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "wɔ̀ sì",
+  "cat": "expression",
+  "sens": "être humide",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 84",
+  "statut": "grammaire"
  },
  {
   "mot": "wɔ̀ vuɛ̰ ɖo … ŋuti",
@@ -16180,6 +19051,15 @@
   "trad": "et Marie, qui était la mère de Jacques le jeune et de Joses",
   "ref": "Marc 15:40",
   "statut": "attesté"
+ },
+ {
+  "mot": "Yáwòɖá",
+  "cat": "nom",
+  "sens": "jeudi",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 19",
+  "statut": "grammaire"
  },
  {
   "mot": "yàya",
@@ -16380,6 +19260,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "yìbɔ̀",
+  "cat": "adjectif",
+  "sens": "noir",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 31",
+  "statut": "grammaire"
+ },
+ {
   "mot": "yìdji",
   "cat": "adverbe",
   "sens": "vers le haut",
@@ -16542,6 +19431,24 @@
   "statut": "attesté"
  },
  {
+  "mot": "yɔ̀dó",
+  "cat": "nom",
+  "sens": "tombe",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "yɔ́ví",
+  "cat": "nom",
+  "sens": "neveu, nièce (après le nom de l'oncle ou de la tante)",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "statut": "grammaire"
+ },
+ {
   "mot": "yɔyɔ",
   "cat": "verbe",
   "sens": "appeler",
@@ -16594,6 +19501,15 @@
   "trad": "une vie de désordre",
   "ref": "Marc 7:21-22",
   "statut": "attesté"
+ },
+ {
+  "mot": "zǎ̰ɖéà",
+  "cat": "adverbe",
+  "sens": "bientôt, tout à l'heure",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "statut": "grammaire"
  },
  {
   "mot": "za̰ gbè",
@@ -16749,6 +19665,24 @@
   "statut": "attesté"
  },
  {
+  "mot": "zò̰",
+  "cat": "verbe",
+  "sens": "marcher",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 5",
+  "statut": "grammaire"
+ },
+ {
+  "mot": "zòdópé",
+  "cat": "nom",
+  "sens": "cuisine",
+  "exemple": "",
+  "trad": "",
+  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "statut": "grammaire"
+ },
+ {
   "mot": "zòɖùɖu",
   "cat": "nom",
   "sens": "alliance, pacte",
@@ -16891,2165 +19825,5 @@
   "trad": "l'insultaient",
   "ref": "Marc 15:29",
   "statut": "attesté"
- },
- {
-  "mot": "kisì na",
-  "cat": "expression",
-  "sens": "embrasser, donner un baiser",
-  "exemple": "Àmè kè mù la kisì na a ye",
-  "trad": "celui que j'embrasserai, c'est lui",
-  "ref": "Marc 14:44",
-  "statut": "confirmé"
- },
- {
-  "mot": "veveɖe",
-  "cat": "adverbe",
-  "sens": "vivement, fortement",
-  "exemple": "hɛ̰ ènyà ku Labàn veveɖe",
-  "trad": "se disputa vivement avec Laban",
-  "ref": "Genèse 31:36",
-  "statut": "confirmé"
- },
- {
-  "mot": "àpùtà",
-  "cat": "nom",
-  "sens": "plage, bord de mer",
-  "exemple": "àpùtà-kɔkuiwo",
-  "trad": "le sable du bord de mer",
-  "ref": "Genèse 22:17",
-  "statut": "confirmé"
- },
- {
-  "mot": "ètokukunɔ̀",
-  "cat": "nom",
-  "sens": "sourd",
-  "exemple": "gbɔ̰gbɔ̰ àmumui ku ètokukunɔ̀",
-  "trad": "esprit muet et sourd",
-  "ref": "Marc 9:25",
-  "statut": "confirmé"
- },
- {
-  "mot": "nɛ̌nɛ̀",
-  "cat": "adverbe",
-  "sens": "combien",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 59",
-  "statut": "grammaire"
- },
- {
-  "mot": "víví",
-  "cat": "verbe",
-  "sens": "être doux, sucré",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 81",
-  "statut": "grammaire"
- },
- {
-  "mot": "xlḛ̀",
-  "cat": "verbe",
-  "sens": "lire",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 5",
-  "statut": "grammaire"
- },
- {
-  "mot": "èdjègànúví",
-  "cat": "nom",
-  "sens": "salière",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 7",
-  "statut": "grammaire"
- },
- {
-  "mot": "àhóé",
-  "cat": "nom",
-  "sens": "maison, foyer",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 9",
-  "statut": "grammaire"
- },
- {
-  "mot": "àhóéfḭ́",
-  "cat": "nom",
-  "sens": "souris domestique",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 9",
-  "statut": "grammaire"
- },
- {
-  "mot": "ɖètí",
-  "cat": "nom",
-  "sens": "coton",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 9",
-  "statut": "grammaire"
- },
- {
-  "mot": "ɖètígblè",
-  "cat": "nom",
-  "sens": "champ de coton",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 9",
-  "statut": "grammaire"
- },
- {
-  "mot": "ètè",
-  "cat": "nom",
-  "sens": "igname",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 9",
-  "statut": "grammaire"
- },
- {
-  "mot": "ètú",
-  "cat": "nom",
-  "sens": "fusil",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 9",
-  "statut": "grammaire"
- },
- {
-  "mot": "ŋò̰tí",
-  "cat": "nom",
-  "sens": "nez",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 11",
-  "statut": "grammaire"
- },
- {
-  "mot": "sḛ́sḛ́",
-  "cat": "verbe",
-  "sens": "être fort, être dur, être difficile",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 81",
-  "statut": "grammaire"
- },
- {
-  "mot": "èsrò̰",
-  "cat": "nom",
-  "sens": "époux, épouse",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 13",
-  "statut": "grammaire"
- },
- {
-  "mot": "èsrò̰ŋúsù",
-  "cat": "nom",
-  "sens": "époux, mari",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 14",
-  "statut": "grammaire"
- },
- {
-  "mot": "èsrò̰nyɔ́nù",
-  "cat": "nom",
-  "sens": "épouse",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 14",
-  "statut": "grammaire"
- },
- {
-  "mot": "àvṵ̌sú",
-  "cat": "nom",
-  "sens": "chien (mâle)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 15",
-  "statut": "grammaire"
- },
- {
-  "mot": "àvṵ̌nɔ́",
-  "cat": "nom",
-  "sens": "chienne",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 15",
-  "statut": "grammaire"
- },
- {
-  "mot": "nyágá̰",
-  "cat": "nom",
-  "sens": "vieille femme",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 16",
-  "statut": "grammaire"
- },
- {
-  "mot": "pàpá",
-  "cat": "nom",
-  "sens": "papa, père",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "àtàgá̰",
-  "cat": "nom",
-  "sens": "oncle paternel aîné (frère aîné du père)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "àtàví",
-  "cat": "nom",
-  "sens": "oncle paternel cadet (frère cadet du père), beau-frère",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "tásígá̰",
-  "cat": "nom",
-  "sens": "tante paternelle aînée",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "tásíví",
-  "cat": "nom",
-  "sens": "tante paternelle cadette",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "nyìnégá̰",
-  "cat": "nom",
-  "sens": "oncle maternel aîné",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "nyìnéví",
-  "cat": "nom",
-  "sens": "oncle maternel cadet",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "nàgà̰",
-  "cat": "nom",
-  "sens": "tante maternelle aînée",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "nàví",
-  "cat": "nom",
-  "sens": "tante maternelle cadette, belle-sœur",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "tɔ́gbégá̰",
-  "cat": "nom",
-  "sens": "grand-oncle (frère aîné d'un grand-parent)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "tɔ́gbéví",
-  "cat": "nom",
-  "sens": "grand-oncle (frère cadet d'un grand-parent)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "màmá̰gá̰",
-  "cat": "nom",
-  "sens": "grand-tante (sœur aînée d'un grand-parent)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "lò̰hó",
-  "cat": "nom",
-  "sens": "belle-mère",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "ètɔ́ɖèká",
-  "cat": "nom",
-  "sens": "demi-frère ou demi-sœur de même père",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "ènɔ̀ɖèká",
-  "cat": "nom",
-  "sens": "demi-frère ou demi-sœur de même mère",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "yɔ́ví",
-  "cat": "nom",
-  "sens": "neveu, nièce (après le nom de l'oncle ou de la tante)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "Djóɖá",
-  "cat": "nom",
-  "sens": "lundi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 19",
-  "statut": "grammaire"
- },
- {
-  "mot": "Bláɖá",
-  "cat": "nom",
-  "sens": "mardi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 19",
-  "statut": "grammaire"
- },
- {
-  "mot": "Kúɖá",
-  "cat": "nom",
-  "sens": "mercredi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 19",
-  "statut": "grammaire"
- },
- {
-  "mot": "Yáwòɖá",
-  "cat": "nom",
-  "sens": "jeudi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 19",
-  "statut": "grammaire"
- },
- {
-  "mot": "Fíɖá",
-  "cat": "nom",
-  "sens": "vendredi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 19",
-  "statut": "grammaire"
- },
- {
-  "mot": "Mémléɖá",
-  "cat": "nom",
-  "sens": "samedi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 19",
-  "statut": "grammaire"
- },
- {
-  "mot": "Kɔ̀síɖá",
-  "cat": "nom",
-  "sens": "dimanche",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 19",
-  "statut": "grammaire"
- },
- {
-  "mot": "àyǐ",
-  "cat": "nom",
-  "sens": "haricot",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 20",
-  "statut": "grammaire"
- },
- {
-  "mot": "mɔ́lú",
-  "cat": "nom",
-  "sens": "riz",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 20",
-  "statut": "grammaire"
- },
- {
-  "mot": "àhědádá",
-  "cat": "nom",
-  "sens": "pauvreté",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 20",
-  "statut": "grammaire"
- },
- {
-  "mot": "là̰klḭ̀",
-  "cat": "nom",
-  "sens": "léopard",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 22",
-  "statut": "grammaire"
- },
- {
-  "mot": "àŋò̰",
-  "cat": "nom",
-  "sens": "peinture",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 31",
-  "statut": "grammaire"
- },
- {
-  "mot": "yìbɔ̀",
-  "cat": "adjectif",
-  "sens": "noir",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 31",
-  "statut": "grammaire"
- },
- {
-  "mot": "désì",
-  "cat": "nom",
-  "sens": "sauce",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 33",
-  "statut": "grammaire"
- },
- {
-  "mot": "kúvíá̰tɔ́",
-  "cat": "nom",
-  "sens": "paresseux",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 33",
-  "statut": "grammaire"
- },
- {
-  "mot": "àtíkúsḛ́sḛ́",
-  "cat": "nom",
-  "sens": "fruit",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 33",
-  "statut": "grammaire"
- },
- {
-  "mot": "éyà",
-  "cat": "pronom démonstratif",
-  "sens": "ceci, celui-ci",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 38",
-  "statut": "grammaire"
- },
- {
-  "mot": "wó̰á",
-  "cat": "déterminant démonstratif",
-  "sens": "ce …-là, cette …-là",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 38",
-  "statut": "grammaire"
- },
- {
-  "mot": "sìgbè",
-  "cat": "conjonction",
-  "sens": "comme",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 38",
-  "statut": "grammaire"
- },
- {
-  "mot": "èxlô̰",
-  "cat": "nom",
-  "sens": "ami",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 40",
-  "statut": "grammaire"
- },
- {
-  "mot": "kɛ́yàò",
-  "cat": "interjection",
-  "sens": "quel … ! (exclamation)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 43",
-  "statut": "grammaire"
- },
- {
-  "mot": "dúkù",
-  "cat": "nom",
-  "sens": "foulard",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 44",
-  "statut": "grammaire"
- },
- {
-  "mot": "kéŋkéŋm",
-  "cat": "adverbe",
-  "sens": "tout, entièrement",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 44",
-  "statut": "grammaire"
- },
- {
-  "mot": "èɖéwó",
-  "cat": "pronom",
-  "sens": "quelques-uns",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 44",
-  "statut": "grammaire"
- },
- {
-  "mot": "èbǔ",
-  "cat": "pronom",
-  "sens": "un autre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 44",
-  "statut": "grammaire"
- },
- {
-  "mot": "fṵ́",
-  "cat": "adverbe",
-  "sens": "beaucoup",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 44",
-  "statut": "grammaire"
- },
- {
-  "mot": "ŋ́ɖé",
-  "cat": "pronom",
-  "sens": "quelque chose",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 44",
-  "statut": "grammaire"
- },
- {
-  "mot": "àlòfá̰",
-  "cat": "numéral",
-  "sens": "cent",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
-  "statut": "grammaire"
- },
- {
-  "mot": "blávè",
-  "cat": "numéral",
-  "sens": "vingt",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
-  "statut": "grammaire"
- },
- {
-  "mot": "blátò̰",
-  "cat": "numéral",
-  "sens": "trente",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
-  "statut": "grammaire"
- },
- {
-  "mot": "blánè",
-  "cat": "numéral",
-  "sens": "quarante",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
-  "statut": "grammaire"
- },
- {
-  "mot": "kàvè",
-  "cat": "numéral",
-  "sens": "quatre-vingts",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
-  "statut": "grammaire"
- },
- {
-  "mot": "kàtò̰",
-  "cat": "numéral",
-  "sens": "cent vingt",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
-  "statut": "grammaire"
- },
- {
-  "mot": "kànè",
-  "cat": "numéral",
-  "sens": "cent soixante",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
-  "statut": "grammaire"
- },
- {
-  "mot": "kàwùì",
-  "cat": "numéral",
-  "sens": "huit cents",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
-  "statut": "grammaire"
- },
- {
-  "mot": "èfá̰",
-  "cat": "numéral",
-  "sens": "moitié, demi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 47",
-  "statut": "grammaire"
- },
- {
-  "mot": "gbɔ̀ɛ̌",
-  "cat": "adverbe",
-  "sens": "d'abord",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 49",
-  "statut": "grammaire"
- },
- {
-  "mot": "ŋkèkè",
-  "cat": "nom",
-  "sens": "jour",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 52",
-  "statut": "grammaire"
- },
- {
-  "mot": "ŋ́tɔ́",
-  "cat": "adverbe",
-  "sens": "très, même",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 54",
-  "statut": "grammaire"
- },
- {
-  "mot": "ɖókúé",
-  "cat": "pronom",
-  "sens": "soi-même",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 55",
-  "statut": "grammaire"
- },
- {
-  "mot": "nɔ̀nɔ̌",
-  "cat": "pronom",
-  "sens": "l'un l'autre (réciproque)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 56",
-  "statut": "grammaire"
- },
- {
-  "mot": "mèkɛ́",
-  "cat": "pronom",
-  "sens": "qui ?",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 59",
-  "statut": "grammaire"
- },
- {
-  "mot": "àmèɖé",
-  "cat": "pronom",
-  "sens": "quelqu'un",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 60",
-  "statut": "grammaire"
- },
- {
-  "mot": "àmèsíámè",
-  "cat": "pronom",
-  "sens": "chacun, tout le monde",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 60",
-  "statut": "grammaire"
- },
- {
-  "mot": "àmékè",
-  "cat": "pronom",
-  "sens": "quiconque",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 60",
-  "statut": "grammaire"
- },
- {
-  "mot": "mló̰ ànyí",
-  "cat": "expression",
-  "sens": "se coucher, être couché",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 62",
-  "statut": "grammaire"
- },
- {
-  "mot": "gḛ̌",
-  "cat": "verbe",
-  "sens": "tomber",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 69",
-  "statut": "grammaire"
- },
- {
-  "mot": "ŋlò̰",
-  "cat": "verbe",
-  "sens": "écrire",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 69",
-  "statut": "grammaire"
- },
- {
-  "mot": "màɖótó",
-  "cat": "adjectif",
-  "sens": "désobéissant",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 88",
-  "statut": "grammaire"
- },
- {
-  "mot": "djǐ … kpɔ̌",
-  "cat": "expression",
-  "sens": "rendre visite à",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 77",
-  "statut": "grammaire"
- },
- {
-  "mot": "ɖɔ̌ … kpɔ̌",
-  "cat": "expression",
-  "sens": "goûter",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 77",
-  "statut": "grammaire"
- },
- {
-  "mot": "èsì kɔ̀ tì",
-  "cat": "expression",
-  "sens": "avoir soif",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 79",
-  "statut": "grammaire"
- },
- {
-  "mot": "ɖù fìɔ̀",
-  "cat": "expression",
-  "sens": "régner",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 84",
-  "statut": "grammaire"
- },
- {
-  "mot": "ɖì kù",
-  "cat": "expression",
-  "sens": "être maigre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 84",
-  "statut": "grammaire"
- },
- {
-  "mot": "wɔ̀ ŋúsù",
-  "cat": "expression",
-  "sens": "être courageux",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 84",
-  "statut": "grammaire"
- },
- {
-  "mot": "lé dɔ̀",
-  "cat": "expression",
-  "sens": "être malade",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 84",
-  "statut": "grammaire"
- },
- {
-  "mot": "kpɔ̌ djìdjɔ̌",
-  "cat": "expression",
-  "sens": "être content",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 84",
-  "statut": "grammaire"
- },
- {
-  "mot": "àdɔ̀ wù",
-  "cat": "expression",
-  "sens": "avoir faim",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 85",
-  "statut": "grammaire"
- },
- {
-  "mot": "àdɔ̀mè ɖù",
-  "cat": "expression",
-  "sens": "avoir mal au ventre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 85",
-  "statut": "grammaire"
- },
- {
-  "mot": "màbùmàbǔ",
-  "cat": "nom",
-  "sens": "manque de respect",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 88",
-  "statut": "grammaire"
- },
- {
-  "mot": "lò̰",
-  "cat": "verbe",
-  "sens": "aimer, préférer, consentir",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 88",
-  "statut": "grammaire"
- },
- {
-  "mot": "kròà … ò",
-  "cat": "expression",
-  "sens": "pas du tout",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 88",
-  "statut": "grammaire"
- },
- {
-  "mot": "hàɖé … ò",
-  "cat": "expression",
-  "sens": "pas encore",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 95",
-  "statut": "grammaire"
- },
- {
-  "mot": "núkɛ́ŋtí",
-  "cat": "adverbe",
-  "sens": "pourquoi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 90",
-  "statut": "grammaire"
- },
- {
-  "mot": "sùkúlù",
-  "cat": "nom",
-  "sens": "école",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 97",
-  "statut": "grammaire"
- },
- {
-  "mot": "àhòà",
-  "cat": "nom",
-  "sens": "guerre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 97",
-  "statut": "grammaire"
- },
- {
-  "mot": "àló",
-  "cat": "conjonction",
-  "sens": "ou",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 101",
-  "statut": "grammaire"
- },
- {
-  "mot": "ènúkèŋ́tí",
-  "cat": "conjonction",
-  "sens": "parce que",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 102",
-  "statut": "grammaire"
- },
- {
-  "mot": "éyéŋtí",
-  "cat": "conjonction",
-  "sens": "c'est pourquoi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 102",
-  "statut": "grammaire"
- },
- {
-  "mot": "kéŋgbɔ̀ɛ̌",
-  "cat": "conjonction",
-  "sens": "avant que, d'abord",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 102",
-  "statut": "grammaire"
- },
- {
-  "mot": "núfíɔ́tɔ́",
-  "cat": "nom",
-  "sens": "maître, enseignant",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 104",
-  "statut": "grammaire"
- },
- {
-  "mot": "hámà",
-  "cat": "nom",
-  "sens": "marteau",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 104",
-  "statut": "grammaire"
- },
- {
-  "mot": "àbɔ̀bɔ́",
-  "cat": "nom",
-  "sens": "escargot",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 105",
-  "statut": "grammaire"
- },
- {
-  "mot": "ègḛ̀",
-  "cat": "nom",
-  "sens": "barbe",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 105",
-  "statut": "grammaire"
- },
- {
-  "mot": "èbè",
-  "cat": "nom",
-  "sens": "chaume",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 105",
-  "statut": "grammaire"
- },
- {
-  "mot": "èxɔ̀tɔ́",
-  "cat": "nom",
-  "sens": "propriétaire de la maison",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "krístòtɔ́",
-  "cat": "nom",
-  "sens": "chrétien",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "núbíɔ́tɔ́",
-  "cat": "nom",
-  "sens": "mendiant",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "ŋkúví",
-  "cat": "nom",
-  "sens": "œil",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "ŋkúvíɖèkánɔ̀",
-  "cat": "nom",
-  "sens": "borgne",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "kpótɔ́nɔ̀",
-  "cat": "nom",
-  "sens": "bossu",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "èsɔ́sú",
-  "cat": "nom",
-  "sens": "étalon",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "dɔ̌wɔ̀nú",
-  "cat": "nom",
-  "sens": "outil",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "èxɔ̀mɔ́nú",
-  "cat": "nom",
-  "sens": "seuil de la chambre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "flésɛ̀",
-  "cat": "nom",
-  "sens": "fenêtre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "gòglò",
-  "cat": "adjectif",
-  "sens": "profond",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "gòglòmè",
-  "cat": "nom",
-  "sens": "profondeur",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "tɔ̌trɔ́mè",
-  "cat": "nom",
-  "sens": "retour",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "àzǎ̰gbè",
-  "cat": "nom",
-  "sens": "jour de fête",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "kúgbè",
-  "cat": "nom",
-  "sens": "jour de la mort",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "djìgbè",
-  "cat": "nom",
-  "sens": "jour de naissance",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "dɔ̌wɔ̀gbè",
-  "cat": "nom",
-  "sens": "jour ouvrable",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "zòdópé",
-  "cat": "nom",
-  "sens": "cuisine",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "àtíkèsàpé",
-  "cat": "nom",
-  "sens": "pharmacie",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "dìdìpé",
-  "cat": "nom",
-  "sens": "lointain",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "àsé",
-  "cat": "nom",
-  "sens": "chat",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 34",
-  "statut": "grammaire"
- },
- {
-  "mot": "ŋ́tílá̰",
-  "cat": "nom",
-  "sens": "corps",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "kpéɖóŋtí",
-  "cat": "nom",
-  "sens": "aide",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "Máwúnyínyí",
-  "cat": "nom",
-  "sens": "divinité",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "kɔ̀kɔ̌ényínyí",
-  "cat": "nom",
-  "sens": "sainteté",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "èxɔ̀tǎ",
-  "cat": "nom",
-  "sens": "toit",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "àgɔ̀tí",
-  "cat": "nom",
-  "sens": "rônier",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "núvó̰ḛ́",
-  "cat": "nom",
-  "sens": "péché, mal",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "àmèdjḛ́",
-  "cat": "nom",
-  "sens": "albinos",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "àmìdjḛ̌",
-  "cat": "nom",
-  "sens": "huile de palme",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "nyànyúíé",
-  "cat": "nom",
-  "sens": "bonne nouvelle, Évangile",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "wòètrɔ́",
-  "cat": "nom",
-  "sens": "après-midi, soir",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "djìkú",
-  "cat": "nom",
-  "sens": "colère",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "fḛ̀tú",
-  "cat": "nom",
-  "sens": "salaire",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "dɔ̌wɔ̀wɔ̌",
-  "cat": "nom",
-  "sens": "travail",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "wlídódó",
-  "cat": "nom",
-  "sens": "cri",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "kḛ̀lélé",
-  "cat": "nom",
-  "sens": "haine",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "núkpákplá",
-  "cat": "nom",
-  "sens": "leçon",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "núfíɔ́fíɔ́",
-  "cat": "nom",
-  "sens": "enseignement",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "djìfáfá",
-  "cat": "nom",
-  "sens": "consolation",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "tètěkpɔ́",
-  "cat": "nom",
-  "sens": "tentation, épreuve",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "sɔ̌sɔ́kè",
-  "cat": "nom",
-  "sens": "pardon",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "gbèdódóɖá",
-  "cat": "nom",
-  "sens": "prière",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "yɔ̀dó",
-  "cat": "nom",
-  "sens": "tombe",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "àdɔ̀wùàmè",
-  "cat": "nom",
-  "sens": "faim",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "sìkɔ̀tìàmè",
-  "cat": "nom",
-  "sens": "soif",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "djǐɖègbè",
-  "cat": "nom",
-  "sens": "tonnerre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "gbò̰",
-  "cat": "verbe",
-  "sens": "respirer",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "kɔ̀kɔ̌é",
-  "cat": "adjectif",
-  "sens": "saint",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 108",
-  "statut": "grammaire"
- },
- {
-  "mot": "nyó",
-  "cat": "verbe",
-  "sens": "être bon",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 108",
-  "statut": "grammaire"
- },
- {
-  "mot": "nyúíé",
-  "cat": "adjectif",
-  "sens": "bon, beau",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 108",
-  "statut": "grammaire"
- },
- {
-  "mot": "nyánú",
-  "cat": "adjectif",
-  "sens": "savant",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 108",
-  "statut": "grammaire"
- },
- {
-  "mot": "wɔ̀àdá̰",
-  "cat": "adjectif",
-  "sens": "féroce",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 108",
-  "statut": "grammaire"
- },
- {
-  "mot": "lègbè",
-  "cat": "adjectif",
-  "sens": "élancé",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 108",
-  "statut": "grammaire"
- },
- {
-  "mot": "fǒ̰",
-  "cat": "verbe",
-  "sens": "se lever",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 109",
-  "statut": "grammaire"
- },
- {
-  "mot": "tùgù",
-  "cat": "verbe",
-  "sens": "écraser",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 109",
-  "statut": "grammaire"
- },
- {
-  "mot": "fǎ̰nyà",
-  "cat": "verbe",
-  "sens": "pétrir",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 109",
-  "statut": "grammaire"
- },
- {
-  "mot": "ɖǐɖɔ́",
-  "cat": "verbe",
-  "sens": "lécher",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 109",
-  "statut": "grammaire"
- },
- {
-  "mot": "kísì",
-  "cat": "verbe",
-  "sens": "embrasser",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 109",
-  "statut": "grammaire"
- },
- {
-  "mot": "fíè",
-  "cat": "adverbe",
-  "sens": "ici",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 110",
-  "statut": "grammaire"
- },
- {
-  "mot": "édjíédjí",
-  "cat": "adverbe",
-  "sens": "souvent",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 110",
-  "statut": "grammaire"
- },
- {
-  "mot": "énúénú",
-  "cat": "adverbe",
-  "sens": "fréquemment",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 110",
-  "statut": "grammaire"
- },
- {
-  "mot": "bèběmè",
-  "cat": "adverbe",
-  "sens": "en secret",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 110",
-  "statut": "grammaire"
- },
- {
-  "mot": "fǎfáɖé",
-  "cat": "adverbe",
-  "sens": "facilement",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 110",
-  "statut": "grammaire"
- },
- {
-  "mot": "nyúíéɖé",
-  "cat": "adverbe",
-  "sens": "bien",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 110",
-  "statut": "grammaire"
- },
- {
-  "mot": "hò̰trú",
-  "cat": "nom",
-  "sens": "porte",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 81",
-  "statut": "grammaire"
- },
- {
-  "mot": "àzì",
-  "cat": "nom",
-  "sens": "œuf",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 126",
-  "statut": "grammaire"
- },
- {
-  "mot": "blèwù",
-  "cat": "adverbe",
-  "sens": "lentement, doucement",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 91",
-  "statut": "grammaire"
- },
- {
-  "mot": "klóé",
-  "cat": "adverbe",
-  "sens": "presque",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 92",
-  "statut": "grammaire"
- },
- {
-  "mot": "blèmàmè",
-  "cat": "adverbe",
-  "sens": "autrefois",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
-  "statut": "grammaire"
- },
- {
-  "mot": "gàsìágàmè",
-  "cat": "adverbe",
-  "sens": "toujours, chaque fois",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
-  "statut": "grammaire"
- },
- {
-  "mot": "nyìsɔ̀",
-  "cat": "adverbe",
-  "sens": "après-demain, avant-hier",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
-  "statut": "grammaire"
- },
- {
-  "mot": "vlàvò",
-  "cat": "adverbe",
-  "sens": "rarement",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
-  "statut": "grammaire"
- },
- {
-  "mot": "gàɖéwómè",
-  "cat": "adverbe",
-  "sens": "parfois",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
-  "statut": "grammaire"
- },
- {
-  "mot": "hóhó",
-  "cat": "adverbe",
-  "sens": "il y a longtemps, déjà",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
-  "statut": "grammaire"
- },
- {
-  "mot": "gò̰mè",
-  "cat": "postposition",
-  "sens": "sous, dessous",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 96",
-  "statut": "grammaire"
- },
- {
-  "mot": "ŋkɔ̀",
-  "cat": "postposition",
-  "sens": "devant",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 94",
-  "statut": "grammaire"
- },
- {
-  "mot": "émè",
-  "cat": "adverbe",
-  "sens": "dedans",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 94",
-  "statut": "grammaire"
- },
- {
-  "mot": "égódó",
-  "cat": "adverbe",
-  "sens": "derrière",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 94",
-  "statut": "grammaire"
- },
- {
-  "mot": "mìɔ̀mè",
-  "cat": "adverbe",
-  "sens": "à gauche",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 94",
-  "statut": "grammaire"
- },
- {
-  "mot": "àfíɖé",
-  "cat": "adverbe",
-  "sens": "quelque part",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 94",
-  "statut": "grammaire"
- },
- {
-  "mot": "ŋtɔ́ŋtɔ̌",
-  "cat": "adverbe",
-  "sens": "vraiment",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 95",
-  "statut": "grammaire"
- },
- {
-  "mot": "tǎmúnyóòà",
-  "cat": "adverbe",
-  "sens": "peut-être",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 95",
-  "statut": "grammaire"
- },
- {
-  "mot": "dòndòmè",
-  "cat": "postposition",
-  "sens": "au milieu de",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 96",
-  "statut": "grammaire"
- },
- {
-  "mot": "ŋ́tí",
-  "cat": "postposition",
-  "sens": "autour de, à cause de, contre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 96",
-  "statut": "grammaire"
- },
- {
-  "mot": "ŋkúmè",
-  "cat": "nom",
-  "sens": "visage ; devant, en présence de",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 96",
-  "statut": "grammaire"
- },
- {
-  "mot": "mgbédòmè",
-  "cat": "postposition",
-  "sens": "derrière",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 96",
-  "statut": "grammaire"
- },
- {
-  "mot": "kúkú",
-  "cat": "nom",
-  "sens": "chapeau",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 4",
-  "statut": "grammaire"
- },
- {
-  "mot": "zò̰",
-  "cat": "verbe",
-  "sens": "marcher",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 5",
-  "statut": "grammaire"
- },
- {
-  "mot": "àvṵ̌",
-  "cat": "nom",
-  "sens": "chien",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 5",
-  "statut": "grammaire"
- },
- {
-  "mot": "àgò",
-  "cat": "interjection",
-  "sens": "pardon, attention",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 6",
-  "statut": "grammaire"
- },
- {
-  "mot": "àfḭ̀",
-  "cat": "nom",
-  "sens": "souris",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 9",
-  "statut": "grammaire"
- },
- {
-  "mot": "nɔ̀víŋúsù",
-  "cat": "nom",
-  "sens": "frère",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 14",
-  "statut": "grammaire"
- },
- {
-  "mot": "nɔ̀vínyɔ́nù",
-  "cat": "nom",
-  "sens": "sœur",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 14",
-  "statut": "grammaire"
- },
- {
-  "mot": "èvǐŋúsù",
-  "cat": "nom",
-  "sens": "fils",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "èvǐnyɔ́nù",
-  "cat": "nom",
-  "sens": "fille",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "ɖésìàɖè",
-  "cat": "déterminant",
-  "sens": "chaque",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 44",
-  "statut": "grammaire"
- },
- {
-  "mot": "gàpòpǒ",
-  "cat": "nom",
-  "sens": "heure (durée)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 52",
-  "statut": "grammaire"
- },
- {
-  "mot": "àfíkè",
-  "cat": "adverbe",
-  "sens": "là où",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 58",
-  "statut": "grammaire"
- },
- {
-  "mot": "gàkɛ́mè",
-  "cat": "adverbe",
-  "sens": "quand ?",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 59",
-  "statut": "grammaire"
- },
- {
-  "mot": "ɖǒ tó",
-  "cat": "expression",
-  "sens": "écouter, prêter l'oreille",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 75",
-  "statut": "grammaire"
- },
- {
-  "mot": "pò xlá",
-  "cat": "expression",
-  "sens": "entourer",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 98",
-  "statut": "grammaire"
- },
- {
-  "mot": "ɖèvímè",
-  "cat": "nom",
-  "sens": "enfance",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "dàdà",
-  "cat": "nom",
-  "sens": "maman, mère",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "màmá̰",
-  "cat": "nom",
-  "sens": "grand-mère",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "tásí",
-  "cat": "nom",
-  "sens": "belle-sœur, tante paternelle",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
- },
- {
-  "mot": "èwùì",
-  "cat": "numéral",
-  "sens": "vingt",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
-  "statut": "grammaire"
- },
- {
-  "mot": "kàkà",
-  "cat": "verbe",
-  "sens": "répandre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 109",
-  "statut": "grammaire"
- },
- {
-  "mot": "èkpó",
-  "cat": "nom",
-  "sens": "bosse",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "gbò̰gbǒ̰",
-  "cat": "nom",
-  "sens": "souffle",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
- },
- {
-  "mot": "kɔ̌kɔ́",
-  "cat": "adjectif",
-  "sens": "haut",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 108",
-  "statut": "grammaire"
- },
- {
-  "mot": "ɖèɖě",
-  "cat": "adverbe",
-  "sens": "seulement",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 110",
-  "statut": "grammaire"
- },
- {
-  "mot": "kpḛ̀",
-  "cat": "verbe",
-  "sens": "être lourd",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 81",
-  "statut": "grammaire"
- },
- {
-  "mot": "fǎ",
-  "cat": "verbe",
-  "sens": "être froid",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 81",
-  "statut": "grammaire"
- },
- {
-  "mot": "fǎfá",
-  "cat": "adjectif",
-  "sens": "froid",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 81",
-  "statut": "grammaire"
- },
- {
-  "mot": "xà",
-  "cat": "verbe",
-  "sens": "se chagriner, se donner la peine",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 119",
-  "statut": "grammaire"
- },
- {
-  "mot": "ákpá",
-  "cat": "adverbe",
-  "sens": "trop",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 92",
-  "statut": "grammaire"
- },
- {
-  "mot": "énú",
-  "cat": "adverbe",
-  "sens": "tout de suite",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
-  "statut": "grammaire"
- },
- {
-  "mot": "èsɔ̀",
-  "cat": "adverbe",
-  "sens": "demain, hier",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
-  "statut": "grammaire"
- },
- {
-  "mot": "dě",
-  "cat": "nom",
-  "sens": "patrie, pays natal",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 97",
-  "statut": "grammaire"
- },
- {
-  "mot": "dǒ̰",
-  "cat": "verbe",
-  "sens": "dormir",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 99",
-  "statut": "grammaire"
- },
- {
-  "mot": "bɔ̀bɔ̌",
-  "cat": "adjectif",
-  "sens": "mou",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 105",
-  "statut": "grammaire"
- },
- {
-  "mot": "kɔ̀",
-  "cat": "verbe",
-  "sens": "être haut",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 62",
-  "statut": "grammaire"
- },
- {
-  "mot": "mè",
-  "cat": "postposition",
-  "sens": "dans",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 96",
-  "statut": "grammaire"
- },
- {
-  "mot": "kè",
-  "cat": "pronom relatif",
-  "sens": "qui, que",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 58",
-  "statut": "grammaire"
- },
- {
-  "mot": "ètómè",
-  "cat": "nom",
-  "sens": "tempe",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
-  "statut": "grammaire"
- },
- {
-  "mot": "ètó",
-  "cat": "nom",
-  "sens": "beau-père",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
-  "statut": "grammaire"
  }
 ]
