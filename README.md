@@ -3,8 +3,8 @@
 Site : https://akossakossiwa9-lang.github.io/dictionnaire-mina/
 
 ## Fichiers
-- `index.html` : la page (recherche mina / français, tri alphabétique).
-- `mots.json` : les entrées. Une entrée = `mot`, `sens`, `exemple`, `ref`, `statut`.
+- `docs/index.html` : la page (recherche mina / français, tri alphabétique).
+- `docs/mots.json` : les entrées. Une entrée = `mot`, `sens`, `exemple`, `ref`, `statut`.
 
 ## Règles
 - Source : l'alignement mot à mot de la Bible Gɛ̃gbe avec la Bible en français courant (dépôt privé `Projetmina`).
