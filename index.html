@@ -49,13 +49,23 @@
   <footer>Projet Mina — alignement Bible Gɛ̃gbe / BFC. Dictionnaire enrichi au fil des chapitres.</footer>
 </main>
 <script>
-const ALPHA = "a b c d ɖ e ɛ f g h i j k l m n ŋ o ɔ p r s t u v w x y z".split(" ");
+const ALPHA = "a b c d ɖ e ɛ f ƒ g ɣ h i j k l m n ŋ o ɔ p r s t u v ʋ w x y z".split(" ");
 function base(s) {
   return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 }
+function sansDebut(mot) {
+  return base(mot).replace(/^[-…( ]+/, "");
+}
 function initiale(mot) {
-  const b = base(mot).replace(/^[-( ]+/, "");
-  return b.charAt(0);
+  return sansDebut(mot).charAt(0);
+}
+function cle(mot) {
+  return [...sansDebut(mot)].map(c => { const i = ALPHA.indexOf(c); return i < 0 ? 99 : i; });
+}
+function comparer(a, b) {
+  const x = cle(a.mot), y = cle(b.mot);
+  for (let i = 0; i < Math.min(x.length, y.length); i++) if (x[i] !== y[i]) return x[i] - y[i];
+  return x.length - y.length;
 }
 function esc(s) {
   return s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -78,7 +88,7 @@ function afficher() {
     ).join("")
   ).join("");
 }
-fetch("mots.json").then(r => r.json()).then(d => { MOTS = d; afficher(); });
+fetch("mots.json").then(r => r.json()).then(d => { MOTS = d.sort(comparer); afficher(); });
 document.getElementById("q").addEventListener("input", afficher);
 </script>
 </body>
