@@ -37,10 +37,10 @@
   <details>
     <summary>À lire avant d'utiliser ce dictionnaire</summary>
     <p><b>Statut des sens.</b> Les sens viennent d'un alignement mot à mot de la Bible Gɛ̃gbe avec la Bible en français courant. Seuls les sens jugés sûrs figurent ici (les sens marqués « (?) » sont exclus). La mention <span class="badge">confirmé</span> signale un mot vérifié dans au moins deux passages. Tous restent à valider par des locuteurs.</p>
-    <p><b>Orthographe.</b> Les mots suivent la graphie de la Bible Gɛ̃gbe : <i>j</i> s'y lit « dj » et <i>c</i> se lit « ts ».</p>
+    <p><b>Orthographe.</b> Le <i>j</i> et le <i>c</i> n'existent pas en mina : là où la Bible Gɛ̃gbe écrit <i>j</i> et <i>c</i>, le dictionnaire écrit <i>dj</i> et <i>ts</i>, dans les mots comme dans les exemples.</p>
     <p><b>Tons.</b> La Bible ne note que les tons bas (accent grave). Les syllabes sans accent sont lues ici, provisoirement, comme hautes. Les tons montants et descendants sont à trancher par des locuteurs.</p>
     <p><b>Catégories.</b> Chaque mot porte sa catégorie grammaticale (nom, verbe, adjectif, adverbe, pronom, numéral, conjonction, postposition, particule, interjection, idéophone, expression). En mina, beaucoup de qualités s'expriment par des verbes (<i>kèkè</i>, « être large ») : la catégorie suit l'emploi vu dans l'exemple. Un « ? » signale un doute, à trancher par des locuteurs.</p>
-    <p><b>Exemples.</b> Les exemples sont de courts extraits de la Bible Gɛ̃gbe (© Bible Society of Togo, 2014), avec leur référence.</p>
+    <p><b>Exemples.</b> Les exemples sont de courts extraits de la Bible Gɛ̃gbe (© Bible Society of Togo, 2014), avec leur référence ; seuls <i>j</i> et <i>c</i> y sont réécrits <i>dj</i> et <i>ts</i>.</p>
   </details>
 
   <input id="q" type="search" placeholder="Chercher un mot mina ou français…" autocomplete="off">
@@ -51,7 +51,7 @@
   <footer>Projet Mina — alignement Bible Gɛ̃gbe / BFC. Dictionnaire enrichi au fil des chapitres.</footer>
 </main>
 <script>
-const ALPHA = "a b c d ɖ e ɛ f ƒ g ɣ h i j k l m n ŋ o ɔ p r s t u v ʋ w x y z".split(" ");
+const ALPHA = "a b d ɖ e ɛ f ƒ g ɣ h i k l m n ŋ o ɔ p r s t u v ʋ w x y z".split(" ");
 function base(s) {
   return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 }
