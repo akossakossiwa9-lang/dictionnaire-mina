@@ -2297,8 +2297,8 @@
  {
   "mot": "àyǐ",
   "cat": "nom",
-  "sens": "haricot (se dit aussi àyḭ̌)",
-  "exemple": "Mǎɖú àyḭ̌.",
+  "sens": "haricot",
+  "exemple": "Mǎɖú àyǐ.",
   "trad": "Je mangerai des haricots.",
   "ref": "",
   "statut": "grammaire"
@@ -11901,7 +11901,7 @@
   "mot": "kúkú",
   "cat": "nom",
   "sens": "chapeau",
-  "exemple": "Kúkú l'àsínyè.",
+  "exemple": "Kúkú l'àsínyè (ou : Kúkú lè àsí nyè).",
   "trad": "J'ai un chapeau.",
   "ref": "",
   "statut": "grammaire"
