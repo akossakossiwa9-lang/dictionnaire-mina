@@ -975,9 +975,9 @@
   "mot": "àkpé àkpéwó",
   "cat": "expression",
   "sens": "des milliers et des milliers",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "exemple": "Àmè àkpé àkpéwó vá.",
+  "trad": "Des milliers et des milliers de personnes sont venues.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -2064,9 +2064,9 @@
   "mot": "àtɔ̰́gɔ̰́á",
   "cat": "numéral",
   "sens": "cinquième",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 46",
+  "exemple": "Àmà nyí àtɔ̰́gɔ̰́á.",
+  "trad": "Ama est la cinquième.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -2325,9 +2325,9 @@
   "mot": "àzǎ̰gbè",
   "cat": "nom",
   "sens": "jour de fête",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Égbè nyí àzǎ̰gbè.",
+  "trad": "Aujourd'hui, c'est jour de fête.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -2613,9 +2613,9 @@
   "mot": "blátɔ̰̀",
   "cat": "numéral",
   "sens": "trente",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "exemple": "Ɖèví blátɔ̰̀ lè sùkúlù.",
+  "trad": "Il y a trente enfants à l'école.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -3603,9 +3603,9 @@
   "mot": "dɔ̌wɔ̀gbè",
   "cat": "nom",
   "sens": "jour ouvrable",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Djóɖá nyí dɔ̌wɔ̀gbè.",
+  "trad": "Lundi est un jour ouvrable.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -3621,9 +3621,9 @@
   "mot": "dɔ̌wɔ̀wɔ̌",
   "cat": "nom",
   "sens": "travail",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "exemple": "Dɔ̌wɔ̀wɔ̌ nyó.",
+  "trad": "Le travail, c'est bien.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -5664,9 +5664,9 @@
   "mot": "djìgbèza̰",
   "cat": "nom",
   "sens": "jour de naissance",
-  "exemple": "Herod le ɖù yebe djìgbèza̰",
-  "trad": "Hérode fêtait son anniversaire",
-  "ref": "Marc 6:21",
+  "exemple": "Égbè nyí djìgbèza̰ nyè.",
+  "trad": "Aujourd'hui, c'est mon anniversaire.",
+  "ref": "",
   "statut": "attesté"
  },
  {
@@ -8157,9 +8157,9 @@
   "mot": "èvègɔ̰́á",
   "cat": "numéral",
   "sens": "deuxième, deuxièmement",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 46",
+  "exemple": "Kofí nyí èvègɔ̰́á.",
+  "trad": "Kofi est le deuxième.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -8949,9 +8949,9 @@
   "mot": "flésɛ̀",
   "cat": "nom",
   "sens": "fenêtre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Mùkpɔ́ Kofí tó flésɛ̀.",
+  "trad": "J'ai vu Kofi par la fenêtre.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -11100,9 +11100,9 @@
   "mot": "kè",
   "cat": "pronom relatif",
   "sens": "qui, que",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 58",
+  "exemple": "Ɖèví kè mùkpɔ́á nyí Kofí.",
+  "trad": "L'enfant que j'ai vu, c'est Kofi.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -13710,9 +13710,9 @@
   "mot": "mlɔ̰́ ànyí",
   "cat": "expression",
   "sens": "se coucher, être couché",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 62",
+  "exemple": "Kofí mlɔ̰́ ànyí.",
+  "trad": "Kofi s'est couché.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -16383,9 +16383,9 @@
   "mot": "sɔ́ yì",
   "cat": "expression",
   "sens": "jusqu'à (litt. « emporter »)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 98",
+  "exemple": "Mùzɔ̰̀ só fíè sɔ́ yì Ánexɔ.",
+  "trad": "J'ai marché d'ici jusqu'à Aného.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -18507,9 +18507,9 @@
   "mot": "wɔ̰́á",
   "cat": "déterminant démonstratif",
   "sens": "ce …-là, cette …-là",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 38",
+  "exemple": "Ɖèví wɔ̰́á nyí èxlɔ̰̂nyè.",
+  "trad": "Cet enfant-là est mon ami.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
