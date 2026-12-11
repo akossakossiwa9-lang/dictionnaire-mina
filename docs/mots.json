@@ -336,9 +336,9 @@
   "mot": "àfíɖé",
   "cat": "adverbe",
   "sens": "quelque part",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 94",
+  "exemple": "Kofí yì àfíɖé.",
+  "trad": "Kofi est allé quelque part.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -354,9 +354,9 @@
   "mot": "àfíwɔ̰́á",
   "cat": "adverbe",
   "sens": "là",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 94",
+  "exemple": "Kofí lè àfíwɔ̰́á.",
+  "trad": "Kofi est là.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -1110,9 +1110,9 @@
   "mot": "àlòfá̰",
   "cat": "numéral",
   "sens": "cent",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "exemple": "Ègá àlòfá̰ l'àsínyè (ou : Ègá àlòfá̰ lè àsí nyè).",
+  "trad": "J'ai cent francs.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -2595,18 +2595,18 @@
   "mot": "Bláɖá",
   "cat": "nom",
   "sens": "mardi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 19",
+  "exemple": "Mǎvá Bláɖá.",
+  "trad": "Je viendrai mardi.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
   "mot": "blánè",
   "cat": "numéral",
   "sens": "quarante",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "exemple": "Àtí blánè lè àgblèà mè.",
+  "trad": "Il y a quarante arbres dans le champ.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -2622,9 +2622,9 @@
   "mot": "blávè",
   "cat": "numéral",
   "sens": "vingt",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "exemple": "Ɖèví blávè lè fíè.",
+  "trad": "Il y a vingt enfants ici.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -2928,9 +2928,9 @@
   "mot": "dàdà",
   "cat": "nom",
   "sens": "maman, mère",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "exemple": "Dàdà nyè lè àgblè.",
+  "trad": "Ma mère est au champ.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -3027,9 +3027,9 @@
   "mot": "désì",
   "cat": "nom",
   "sens": "sauce",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 33",
+  "exemple": "Mùlèdjí désì víɖé.",
+  "trad": "Je voudrais un peu de sauce.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -3186,12 +3186,12 @@
   "statut": "attesté"
  },
  {
-  "mot": "dòndòmè",
-  "cat": "postposition",
-  "sens": "au milieu de",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 96",
+  "mot": "dòdòmè",
+  "cat": "nom",
+  "sens": "milieu, entre ; au milieu de (écrit dòndòmè dans la grammaire)",
+  "exemple": "Àséá lè kplɔ̰̌á bé dòdòmè.",
+  "trad": "Le chat est au milieu de la table.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -5052,9 +5052,9 @@
   "mot": "ɖɔ̀ɖɔ̀ɖɔ̀",
   "cat": "adverbe",
   "sens": "lentement",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 91",
+  "exemple": "Ɖèvíá lè zɔ̰̀ ɖɔ̀ɖɔ̀ɖɔ̀.",
+  "trad": "L'enfant marche lentement.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -12099,9 +12099,9 @@
   "mot": "kpḛ̀",
   "cat": "verbe",
   "sens": "être lourd",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 81",
+  "exemple": "Àɖǎkèà kpḛ̀.",
+  "trad": "La caisse est lourde.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -14844,9 +14844,9 @@
   "mot": "nyó wú",
   "cat": "adverbe",
   "sens": "mieux",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 91",
+  "exemple": "Àyǐ nyó wú ètè.",
+  "trad": "Les haricots sont meilleurs que l'igname.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -15762,9 +15762,9 @@
   "mot": "sá̰ hóhó",
   "cat": "adverbe",
   "sens": "autrefois, avant",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "exemple": "Sá̰ hóhó, pàpá nyè nɔ̀ Ánexɔ.",
+  "trad": "Autrefois, mon père habitait à Aného.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -18840,9 +18840,9 @@
   "mot": "wɔ̀ kɔ́",
   "cat": "expression",
   "sens": "être sablonneux",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 84",
+  "exemple": "Àgblèà wɔ̀ kɔ́.",
+  "trad": "Le champ est sablonneux.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
