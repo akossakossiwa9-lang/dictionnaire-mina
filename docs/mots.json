@@ -48,9 +48,9 @@
   "mot": "àbɔ̀bɔ́",
   "cat": "nom",
   "sens": "escargot",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 105",
+  "exemple": "Àbɔ̀bɔ́ɖé lè fíè.",
+  "trad": "Il y a un escargot ici.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -507,9 +507,9 @@
   "mot": "àgɔ̀tí",
   "cat": "nom",
   "sens": "rônier",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "exemple": "Àgɔ̀tíá lè lègbè.",
+  "trad": "Le rônier est élancé.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -777,9 +777,9 @@
   "mot": "àhóé",
   "cat": "nom",
   "sens": "maison, foyer",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 9",
+  "exemple": "Àhóé lè Kofí sí.",
+  "trad": "Kofi a une maison.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -1956,9 +1956,9 @@
   "mot": "àtàví",
   "cat": "nom",
   "sens": "oncle paternel cadet (frère cadet du père), beau-frère",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "exemple": "Àtàví nyè múvá ò.",
+  "trad": "Mon oncle paternel cadet n'est pas venu.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -2748,9 +2748,9 @@
   "mot": "bɔ̀bɔ̌",
   "cat": "adjectif",
   "sens": "mou",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 105",
+  "exemple": "Mɔ́lúá lè bɔ̀bɔ̌.",
+  "trad": "Le riz est mou.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -4026,9 +4026,9 @@
   "mot": "ɖètígblè",
   "cat": "nom",
   "sens": "champ de coton",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 9",
+  "exemple": "Ɖètígblè lè Kofí sí.",
+  "trad": "Kofi a un champ de coton.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -6726,9 +6726,9 @@
   "mot": "èxɔ̀tɔ́",
   "cat": "nom",
   "sens": "propriétaire de la maison",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Kofí nyí èxɔ̀tɔ́.",
+  "trad": "Kofi est le propriétaire de la maison.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -8238,18 +8238,18 @@
   "mot": "èvǐnyɔ́nù",
   "cat": "nom",
   "sens": "fille",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "exemple": "Àmà nyí èvǐnyɔ́nù nyè.",
+  "trad": "Ama est ma fille.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
   "mot": "èvǐŋúsù",
   "cat": "nom",
   "sens": "fils",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "exemple": "Kofí nyí èvǐŋúsù nyè.",
+  "trad": "Kofi est mon fils.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -11595,9 +11595,9 @@
   "mot": "kɔ̀kɔ̌é",
   "cat": "adjectif",
   "sens": "saint",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 108",
+  "exemple": "Máwú lè kɔ̀kɔ̌é.",
+  "trad": "Dieu est saint.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -13062,9 +13062,9 @@
   "mot": "lò̰hó",
   "cat": "nom",
   "sens": "belle-mère",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "exemple": "Lò̰hó nyè lè fíè.",
+  "trad": "Ma belle-mère est ici.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -13269,9 +13269,9 @@
   "mot": "màmá̰",
   "cat": "nom",
   "sens": "grand-mère",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "exemple": "Màmá̰ nyè vá.",
+  "trad": "Ma grand-mère est venue.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -13944,9 +13944,9 @@
   "mot": "nàgà̰",
   "cat": "nom",
   "sens": "tante maternelle aînée",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "exemple": "Nàgà̰ nyè lè nyúíéɖé.",
+  "trad": "Ma tante maternelle aînée se porte bien.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -19416,9 +19416,9 @@
   "mot": "yɔ̀dó",
   "cat": "nom",
   "sens": "tombe",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "exemple": "Yɔ̀dóá lè gòglò.",
+  "trad": "La tombe est profonde.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
