@@ -948,9 +948,9 @@
   "mot": "ákpá",
   "cat": "adverbe",
   "sens": "trop",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 92",
+  "exemple": "Mùɖù nú ákpá.",
+  "trad": "J'ai trop mangé.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -1254,9 +1254,9 @@
   "mot": "àmèɖé",
   "cat": "pronom",
   "sens": "quelqu'un",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 60",
+  "exemple": "Àmèɖé lè fíè.",
+  "trad": "Il y a quelqu'un ici.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -1416,9 +1416,9 @@
   "mot": "àmèsíámè",
   "cat": "pronom",
   "sens": "chacun, tout le monde",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 60",
+  "exemple": "Àmèsíámè vá.",
+  "trad": "Tout le monde est venu.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -1992,9 +1992,9 @@
   "mot": "àtíkèsàpé",
   "cat": "nom",
   "sens": "pharmacie",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Àtíkèsàpéɖé lè fíè.",
+  "trad": "Il y a une pharmacie ici.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -2181,9 +2181,9 @@
   "mot": "àvṵ̌sú",
   "cat": "nom",
   "sens": "chien (mâle)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 15",
+  "exemple": "Àvṵ̌sú lè Kofí sí.",
+  "trad": "Kofi a un chien (mâle).",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -2649,9 +2649,9 @@
   "mot": "blèwù",
   "cat": "adverbe",
   "sens": "lentement, doucement",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 91",
+  "exemple": "Ɖèvíá lè zɔ̰̀ blèwù.",
+  "trad": "L'enfant marche lentement.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -7311,9 +7311,9 @@
   "mot": "émè",
   "cat": "adverbe",
   "sens": "dedans",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 94",
+  "exemple": "Kofí lè émè.",
+  "trad": "Kofi est dedans.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -7878,9 +7878,9 @@
   "mot": "èsrò̰ŋúsù",
   "cat": "nom",
   "sens": "époux, mari",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 14",
+  "exemple": "Èsrò̰ŋúsù lè Àmà sí.",
+  "trad": "Ama a un mari.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -9102,9 +9102,9 @@
   "mot": "fṵ́",
   "cat": "adverbe",
   "sens": "beaucoup",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 44",
+  "exemple": "Mùɖù nú fṵ́.",
+  "trad": "J'ai beaucoup mangé.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -9345,9 +9345,9 @@
   "mot": "gàsìágàmè",
   "cat": "adverbe",
   "sens": "toujours, chaque fois",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "exemple": "Mùyìnà sùkúlù gàsìágàmè.",
+  "trad": "Je vais toujours à l'école.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -9513,12 +9513,12 @@
   "statut": "attesté"
  },
  {
-  "mot": "gò̰mè",
+  "mot": "gɔ̰̀mè",
   "cat": "postposition",
-  "sens": "sous, dessous",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 96",
+  "sens": "sous, dessous (écrit gò̰mè dans la grammaire)",
+  "exemple": "Àséá lè àtíá gɔ̰̀mè.",
+  "trad": "Le chat est sous l'arbre.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -13539,9 +13539,9 @@
   "mot": "mgbédòmè",
   "cat": "postposition",
   "sens": "derrière",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 96",
+  "exemple": "Àvṵ̌á lè àhóéá mgbédòmè.",
+  "trad": "Le chien est derrière la maison.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -16833,9 +16833,9 @@
   "mot": "tásíví",
   "cat": "nom",
   "sens": "tante paternelle cadette",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "exemple": "Tásíví nyè vá.",
+  "trad": "Ma tante paternelle cadette est venue.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -18174,9 +18174,9 @@
   "mot": "vlàvò",
   "cat": "adverbe",
   "sens": "rarement",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "exemple": "Mùyìnà Ánexɔ vlàvò.",
+  "trad": "Je vais rarement à Aného.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -19647,10 +19647,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "zò̰",
+  "mot": "zɔ̰̀",
   "cat": "verbe",
-  "sens": "marcher",
-  "exemple": "Ɖèvíá lè zò̰.",
+  "sens": "marcher (écrit zò̰ dans la grammaire)",
+  "exemple": "Ɖèvíá lè zɔ̰̀.",
   "trad": "L'enfant est en train de marcher.",
   "ref": "",
   "statut": "grammaire"
