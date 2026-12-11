@@ -9002,10 +9002,10 @@
  {
   "mot": "fɔ̰̌",
   "cat": "verbe",
-  "sens": "se lever",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 109",
+  "sens": "se lever, s'éveiller, se réveiller, réveiller, relever",
+  "exemple": "Kofí fɔ̰̌.",
+  "trad": "Kofi s'est réveillé.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -9219,9 +9219,9 @@
   "mot": "gàɖéwómè",
   "cat": "adverbe",
   "sens": "parfois",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "exemple": "Mùyìnà àgblè gàɖéwómè.",
+  "trad": "Je vais parfois au champ.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -9408,9 +9408,9 @@
   "mot": "gḛ̌",
   "cat": "verbe",
   "sens": "tomber",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 69",
+  "exemple": "Ɖèvíá gḛ̌.",
+  "trad": "L'enfant est tombé.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -10254,9 +10254,9 @@
   "mot": "hóhó",
   "cat": "adverbe",
   "sens": "il y a longtemps, déjà",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "exemple": "Kofí vá hóhó.",
+  "trad": "Kofi est venu il y a longtemps.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -11172,9 +11172,9 @@
   "mot": "kéŋgbɔ̀ɛ̌",
   "cat": "conjonction",
   "sens": "avant que, d'abord",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 102",
+  "exemple": "Vǎ gbɔ́nyè kéŋgbɔ̀ɛ̌ ǎyì àhómè.",
+  "trad": "Viens chez moi avant de rentrer chez toi.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -11856,9 +11856,9 @@
   "mot": "Kúɖá",
   "cat": "nom",
   "sens": "mercredi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 19",
+  "exemple": "Mǎvá Kúɖá.",
+  "trad": "Je viendrai mercredi.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -13521,9 +13521,9 @@
   "mot": "Mémléɖá",
   "cat": "nom",
   "sens": "samedi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 19",
+  "exemple": "Mǎyì àgblè Mémléɖá.",
+  "trad": "J'irai au champ samedi.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -13665,9 +13665,9 @@
   "mot": "mìɔ̀mè",
   "cat": "adverbe",
   "sens": "à gauche",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 94",
+  "exemple": "Àvṵ̌á lè mìɔ̀mè.",
+  "trad": "Le chien est à gauche.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -14475,9 +14475,9 @@
   "mot": "núkɛ́ŋtí",
   "cat": "adverbe",
   "sens": "pourquoi",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 90",
+  "exemple": "Núkɛ́ŋtí òvá ò ?",
+  "trad": "Pourquoi es-tu venu ?",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -14826,9 +14826,9 @@
   "mot": "nyìsɔ̀ɖéà",
   "cat": "adverbe",
   "sens": "récemment",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "exemple": "Kofí vá nyìsɔ̀ɖéà.",
+  "trad": "Kofi est venu récemment.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -15087,9 +15087,9 @@
   "mot": "ŋ́tɔ́",
   "cat": "adverbe",
   "sens": "très, même",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 54",
+  "exemple": "Désìà víví ŋ́tɔ́.",
+  "trad": "La sauce est très douce.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -16212,9 +16212,9 @@
   "mot": "só gàkèmè",
   "cat": "conjonction",
   "sens": "depuis que",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 102",
+  "exemple": "Só gàkèmè édjóá, nyè múgbàkpɔ́ɛ̀ kpɔ́ ò.",
+  "trad": "Depuis qu'il est parti, je ne l'ai plus revu.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -16779,9 +16779,9 @@
   "mot": "tǎmúnyóòà",
   "cat": "adverbe",
   "sens": "peut-être",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 95",
+  "exemple": "Tǎmúnyóòà, Kofí lává.",
+  "trad": "Peut-être que Kofi viendra.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -19488,9 +19488,9 @@
   "mot": "zǎ̰ɖéà",
   "cat": "adverbe",
   "sens": "bientôt, tout à l'heure",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "exemple": "Mǎvá zǎ̰ɖéà.",
+  "trad": "Je viendrai tout à l'heure.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
