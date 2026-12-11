@@ -174,9 +174,9 @@
   "mot": "àdɔ̀mè ɖù",
   "cat": "expression",
   "sens": "avoir mal au ventre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 85",
+  "exemple": "Àdɔ̀mè lè ɖù Kofí.",
+  "trad": "Kofi a mal au ventre.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -1803,9 +1803,9 @@
   "mot": "àséví",
   "cat": "nom",
   "sens": "petit chat",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Àsévíɖé lè fíè.",
+  "trad": "Il y a un petit chat ici.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -2297,10 +2297,10 @@
  {
   "mot": "àyǐ",
   "cat": "nom",
-  "sens": "haricot",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 20",
+  "sens": "haricot (se dit aussi àyḭ̌)",
+  "exemple": "Mǎɖú àyḭ̌.",
+  "trad": "Je mangerai des haricots.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -2342,10 +2342,10 @@
  {
   "mot": "àzì",
   "cat": "nom",
-  "sens": "œuf",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 126",
+  "sens": "œuf (se dit aussi àzḭ̀)",
+  "exemple": "Mùɖù àzḭ̀.",
+  "trad": "J'ai mangé un œuf.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -7806,9 +7806,9 @@
   "mot": "èsɔ̀",
   "cat": "adverbe",
   "sens": "demain, hier",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "exemple": "Èsɔ̀à, mǎyì àgblè.",
+  "trad": "Demain, j'irai au champ.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -7959,9 +7959,9 @@
   "mot": "ètè",
   "cat": "nom",
   "sens": "igname",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 9",
+  "exemple": "Mùɖùnà ètè.",
+  "trad": "Je mange de l'igname (d'habitude).",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -7977,9 +7977,9 @@
   "mot": "ètó",
   "cat": "nom",
   "sens": "beau-père",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "exemple": "Ètónyè múvá ò.",
+  "trad": "Mon beau-père n'est pas venu.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -9354,9 +9354,9 @@
   "mot": "gàzé",
   "cat": "nom",
   "sens": "W.-C., toilettes",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Yí gàzé.",
+  "trad": "Va aux toilettes.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -11775,9 +11775,9 @@
   "mot": "krístòtɔ́",
   "cat": "nom",
   "sens": "chrétien",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Mùnyí krístòtɔ́.",
+  "trad": "Je suis chrétienne.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -11901,9 +11901,9 @@
   "mot": "kúkú",
   "cat": "nom",
   "sens": "chapeau",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 4",
+  "exemple": "Kúkú l'àsínyè.",
+  "trad": "J'ai un chapeau.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -11928,9 +11928,9 @@
   "mot": "kúvíá̰tɔ́",
   "cat": "nom",
   "sens": "paresseux",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 33",
+  "exemple": "Kofí nyí kúvíá̰tɔ́.",
+  "trad": "Kofi est paresseux.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
