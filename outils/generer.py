@@ -35,7 +35,7 @@ def entree(m):
     if not m.get("exemple"): return s + f'<div class="ex">Source : {e(m["ref"])}</div></div>'
     s += f'<div class="ex"><i>{e(m["exemple"])}</i>'
     if m.get("trad"): s += f' <span class="trad">« {e(m["trad"])} »</span>'
-    return s + f' — {e(m["ref"])}</div></div>'
+    return s + (f' — {e(m["ref"])}' if m.get("ref") else "") + '</div></div>'
 liste = "".join(f'<h2 id="l-{l}">{maj(l)}</h2>' + "".join(entree(m) for m in groupes[l]) for l in ordre)
 boutons = "".join(f'<a href="#l-{l}">{maj(l)}</a>' for l in ordre)
 n = len(mots); nb = f"{n:,}".replace(",", " ")
