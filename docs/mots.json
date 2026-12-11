@@ -15012,22 +15012,13 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ŋlɔ̰̀",
-  "cat": "verbe",
-  "sens": "écrire",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 69",
-  "statut": "grammaire"
- },
- {
   "mot": "ŋlɔ̀",
   "cat": "verbe",
-  "sens": "écrire",
+  "sens": "écrire (se dit aussi ŋlɔ̰̀)",
   "exemple": "Vɔ̀a, nukɛ ŋuti ye wo ŋlɔ̀ ɖɛ be",
   "trad": "mais pourquoi est-il écrit que",
   "ref": "Marc 9:12",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ŋlɔ̀be",
@@ -15037,15 +15028,6 @@
   "trad": "et qu'il aura oublié ce que tu lui as fait",
   "ref": "Genèse 27:45",
   "statut": "attesté"
- },
- {
-  "mot": "ŋò̰ŋlǒ̰",
-  "cat": "nom",
-  "sens": "action d'écrire",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 69",
-  "statut": "grammaire"
  },
  {
   "mot": "ŋò̰tí",
@@ -15066,13 +15048,13 @@
   "statut": "attesté"
  },
  {
-  "mot": "ŋɔ̀ŋlɔ̰",
+  "mot": "ŋɔ̀ŋlɔ̰̌",
   "cat": "nom",
-  "sens": "écrit",
+  "sens": "écrit, écriture ; action d'écrire (se dit aussi ŋɔ̰̀ŋlɔ̰̌)",
   "exemple": "ne ŋɔ̀ŋlɔ̰awo ne zɔ̰ sù",
   "trad": "pour que les Écritures s'accomplissent",
   "ref": "Marc 14:49",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ŋɔ̀ti",
