@@ -3827,7 +3827,7 @@
  {
   "mot": "ɖè",
   "cat": "verbe",
-  "sens": "enlever, retirer, extraire, prendre, épouser",
+  "sens": "enlever, retirer, extraire, prendre, épouser ; atteindre, survenir",
   "exemple": "sɔ ɖè",
   "trad": "pour l'épouser",
   "ref": "Marc 6:17",
@@ -19806,6 +19806,15 @@
   "exemple": "zṵnà ɛ̀",
   "trad": "l'insultaient",
   "ref": "Marc 15:29",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èdùmèmèga̰",
+  "cat": "nom",
+  "sens": "notable, grand personnage, ancien du peuple",
+  "exemple": "Galilea be èdùmèmèga̰wo",
+  "trad": "les notables de Galilée",
+  "ref": "Marc 6:21",
   "statut": "attesté"
  }
 ]
