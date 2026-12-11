@@ -3116,11 +3116,11 @@
  {
   "mot": "dòdòmè",
   "cat": "nom",
-  "sens": "milieu, entre",
-  "exemple": "le àmèawo be dòdòmè",
-  "trad": "au milieu des gens",
-  "ref": "Marc 3:3",
-  "statut": "attesté"
+  "sens": "milieu, entre ; au milieu de (écrit dòndòmè dans la grammaire)",
+  "exemple": "Àséá lè kplɔ̰̌á bé dòdòmè.",
+  "trad": "Le chat est au milieu de la table.",
+  "ref": "",
+  "statut": "confirmé"
  },
  {
   "mot": "dodjì",
@@ -3184,15 +3184,6 @@
   "trad": "certains des disciples de Jésus",
   "ref": "Marc 7:2",
   "statut": "attesté"
- },
- {
-  "mot": "dòdòmè",
-  "cat": "nom",
-  "sens": "milieu, entre ; au milieu de (écrit dòndòmè dans la grammaire)",
-  "exemple": "Àséá lè kplɔ̰̌á bé dòdòmè.",
-  "trad": "Le chat est au milieu de la table.",
-  "ref": "",
-  "statut": "grammaire"
  },
  {
   "mot": "doŋùkpɛ̰",
