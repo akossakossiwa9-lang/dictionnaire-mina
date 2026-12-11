@@ -351,7 +351,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àfíwó̰á",
+  "mot": "àfíwɔ̰́á",
   "cat": "adverbe",
   "sens": "là",
   "exemple": "",
@@ -1269,7 +1269,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "àmèɖókúélò̰lǒ̰",
+  "mot": "àmèɖókúélɔ̰̀lɔ̰̌",
   "cat": "nom",
   "sens": "amour-propre",
   "exemple": "",
@@ -1593,7 +1593,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "àŋò̰",
+  "mot": "àŋɔ̰̀",
   "cat": "nom",
   "sens": "peinture",
   "exemple": "",
@@ -1719,7 +1719,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "àpùdjízò̰zǒ̰",
+  "mot": "àpùdjízɔ̰̀zɔ̰̌",
   "cat": "nom",
   "sens": "voyage en mer",
   "exemple": "",
@@ -2001,7 +2001,7 @@
   "mot": "àtíkúsḛ́sḛ́",
   "cat": "nom",
   "sens": "fruit",
-  "exemple": "Àtíkúsḛ́sḛ́ wó̰á víví.",
+  "exemple": "Àtíkúsḛ́sḛ́ wɔ̰́á víví.",
   "trad": "Ce fruit-là est sucré.",
   "ref": "",
   "statut": "grammaire"
@@ -2061,7 +2061,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "àtó̰gó̰á",
+  "mot": "àtɔ̰́gɔ̰́á",
   "cat": "numéral",
   "sens": "cinquième",
   "exemple": "",
@@ -2610,7 +2610,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "blátò̰",
+  "mot": "blátɔ̰̀",
   "cat": "numéral",
   "sens": "trente",
   "exemple": "",
@@ -3096,7 +3096,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "dǒ̰",
+  "mot": "dɔ̰̌",
   "cat": "verbe",
   "sens": "dormir",
   "exemple": "",
@@ -6678,10 +6678,10 @@
   "statut": "attesté"
  },
  {
-  "mot": "èxlô̰",
+  "mot": "èxlɔ̰̂",
   "cat": "nom",
   "sens": "ami",
-  "exemple": "Kofí nyí èxlô̰nyè.",
+  "exemple": "Kofí nyí èxlɔ̰̂nyè.",
   "trad": "Kofi est mon ami.",
   "ref": "",
   "statut": "grammaire"
@@ -7857,28 +7857,28 @@
   "statut": "confirmé"
  },
  {
-  "mot": "èsrò̰",
+  "mot": "èsrɔ̰̀",
   "cat": "nom",
   "sens": "époux, épouse",
-  "exemple": "Kofí nyí èsrò̰ nyè.",
+  "exemple": "Kofí nyí èsrɔ̰̀ nyè.",
   "trad": "Kofi est mon époux.",
   "ref": "",
   "statut": "grammaire"
  },
  {
-  "mot": "èsrò̰nyɔ́nù",
+  "mot": "èsrɔ̰̀nyɔ́nù",
   "cat": "nom",
   "sens": "épouse",
-  "exemple": "Èsrò̰nyɔ́nù lè Kofí sí.",
+  "exemple": "Èsrɔ̰̀nyɔ́nù lè Kofí sí.",
   "trad": "Kofi a une épouse.",
   "ref": "",
   "statut": "grammaire"
  },
  {
-  "mot": "èsrò̰ŋúsù",
+  "mot": "èsrɔ̰̀ŋúsù",
   "cat": "nom",
   "sens": "époux, mari",
-  "exemple": "Èsrò̰ŋúsù lè Àmà sí.",
+  "exemple": "Èsrɔ̰̀ŋúsù lè Àmà sí.",
   "trad": "Ama a un mari.",
   "ref": "",
   "statut": "grammaire"
@@ -8163,7 +8163,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "èvègó̰á",
+  "mot": "èvègɔ̰́á",
   "cat": "numéral",
   "sens": "deuxième, deuxièmement",
   "exemple": "",
@@ -8406,7 +8406,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "èwógó̰á",
+  "mot": "èwógɔ̰́á",
   "cat": "numéral",
   "sens": "dixième",
   "exemple": "",
@@ -9000,7 +9000,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "fǒ̰",
+  "mot": "fɔ̰̌",
   "cat": "verbe",
   "sens": "se lever",
   "exemple": "",
@@ -9515,7 +9515,7 @@
  {
   "mot": "gɔ̰̀mè",
   "cat": "postposition",
-  "sens": "sous, dessous (écrit gò̰mè dans la grammaire)",
+  "sens": "sous, dessous",
   "exemple": "Àséá lè àtíá gɔ̰̀mè.",
   "trad": "Le chat est sous l'arbre.",
   "ref": "",
@@ -9891,7 +9891,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "gbò̰",
+  "mot": "gbɔ̰̀",
   "cat": "verbe",
   "sens": "respirer",
   "exemple": "",
@@ -9909,7 +9909,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "gbò̰gbǒ̰",
+  "mot": "gbɔ̰̀gbɔ̰̌",
   "cat": "nom",
   "sens": "souffle",
   "exemple": "",
@@ -10260,7 +10260,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "hò̰trú",
+  "mot": "hɔ̰̀trú",
   "cat": "nom",
   "sens": "porte",
   "exemple": "",
@@ -11025,7 +11025,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "kàtò̰",
+  "mot": "kàtɔ̰̀",
   "cat": "numéral",
   "sens": "cent vingt",
   "exemple": "",
@@ -13050,19 +13050,19 @@
   "statut": "attesté"
  },
  {
-  "mot": "lò̰",
+  "mot": "lɔ̰̀",
   "cat": "verbe",
   "sens": "aimer, préférer, consentir",
-  "exemple": "Mùlò̰ dàdà nyè.",
+  "exemple": "Mùlɔ̰̀ dàdà nyè.",
   "trad": "J'aime ma mère.",
   "ref": "",
   "statut": "grammaire"
  },
  {
-  "mot": "lò̰hó",
+  "mot": "lɔ̰̀hó",
   "cat": "nom",
   "sens": "belle-mère",
-  "exemple": "Lò̰hó nyè lè fíè.",
+  "exemple": "Lɔ̰̀hó nyè lè fíè.",
   "trad": "Ma belle-mère est ici.",
   "ref": "",
   "statut": "grammaire"
@@ -13095,7 +13095,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "lò̰ àmè",
+  "mot": "lɔ̰̀ àmè",
   "cat": "expression",
   "sens": "être aimable",
   "exemple": "",
@@ -13239,7 +13239,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "màlò̰ àmè",
+  "mot": "màlɔ̰̀ àmè",
   "cat": "expression",
   "sens": "ne pas être aimable",
   "exemple": "",
@@ -13707,7 +13707,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "mlǒ̰",
+  "mot": "mlɔ̰̌",
   "cat": "verbe",
   "sens": "être couché",
   "exemple": "",
@@ -13716,7 +13716,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "mló̰ ànyí",
+  "mot": "mlɔ̰́ ànyí",
   "cat": "expression",
   "sens": "se coucher, être couché",
   "exemple": "",
@@ -14553,7 +14553,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "núvó̰ḛ́",
+  "mot": "núvɔ̰́ḛ́",
   "cat": "nom",
   "sens": "péché, mal",
   "exemple": "",
@@ -14562,7 +14562,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "núvó̰ḛ́mèdjèdjě",
+  "mot": "núvɔ̰́ḛ́mèdjèdjě",
   "cat": "nom",
   "sens": "faute, chute",
   "exemple": "",
@@ -15030,7 +15030,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "ŋò̰tí",
+  "mot": "ŋɔ̰̀tí",
   "cat": "nom",
   "sens": "nez",
   "exemple": "",
@@ -18513,7 +18513,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "wó̰á",
+  "mot": "wɔ̰́á",
   "cat": "déterminant démonstratif",
   "sens": "ce …-là, cette …-là",
   "exemple": "",
@@ -19649,7 +19649,7 @@
  {
   "mot": "zɔ̰̀",
   "cat": "verbe",
-  "sens": "marcher (écrit zò̰ dans la grammaire)",
+  "sens": "marcher",
   "exemple": "Ɖèvíá lè zɔ̰̀.",
   "trad": "L'enfant est en train de marcher.",
   "ref": "",
