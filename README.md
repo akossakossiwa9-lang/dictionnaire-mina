@@ -2,6 +2,10 @@
 
 Site : https://akossakossiwa9-lang.github.io/dictionnaire-mina/
 
+## Auteur et licence
+- © 2026 Miss Mina Éwé. Licence CC BY-NC-SA 4.0 (voir `LICENSE`) : citer l'autrice, pas d'usage commercial, partage sous la même licence.
+- Les extraits de la Bible Gɛ̃gbe (© Bible Society of Togo, 2014) ne sont pas couverts par cette licence.
+
 ## Fichiers
 - `docs/index.html` : la page (recherche mina / français, tri alphabétique).
 - `docs/mots.json` : les entrées. Une entrée = `mot`, `cat`, `sens`, `exemple`, `trad` (traduction française de l'exemple, tirée de l'alignement), `ref`, `statut`.
