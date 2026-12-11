@@ -1497,9 +1497,9 @@
   "mot": "àmìdjḛ̌",
   "cat": "nom",
   "sens": "huile de palme",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "exemple": "Àmìdjḛ̌ lè désìà mè.",
+  "trad": "Il y a de l'huile de palme dans la sauce.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -3765,9 +3765,9 @@
   "mot": "dúkù",
   "cat": "nom",
   "sens": "foulard",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 44",
+  "exemple": "Dúkùɖé lè fíè.",
+  "trad": "Il y a un foulard ici.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -6402,9 +6402,9 @@
   "mot": "ègḛ̀",
   "cat": "nom",
   "sens": "barbe",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 105",
+  "exemple": "Ègḛ̀ lè pàpá nyè sí.",
+  "trad": "Mon père a une barbe.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -8103,9 +8103,9 @@
   "mot": "ètú",
   "cat": "nom",
   "sens": "fusil",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 9",
+  "exemple": "Ètú lè Kofí sí.",
+  "trad": "Kofi a un fusil.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -10110,9 +10110,9 @@
   "mot": "hámà",
   "cat": "nom",
   "sens": "marteau",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 104",
+  "exemple": "Hámà l'àsínyè (ou : Hámà lè àsí nyè).",
+  "trad": "J'ai un marteau.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -12306,9 +12306,9 @@
   "mot": "kpótɔ́nɔ̀",
   "cat": "nom",
   "sens": "bossu",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Kofí nyí kpótɔ́nɔ̀.",
+  "trad": "Kofi est bossu.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -12576,9 +12576,9 @@
   "mot": "là̰klḭ̀",
   "cat": "nom",
   "sens": "léopard",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 22",
+  "exemple": "Là̰klḭ̀ɖé lè fíè.",
+  "trad": "Il y a un léopard ici.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -12639,9 +12639,9 @@
   "mot": "lègbè",
   "cat": "adjectif",
   "sens": "élancé",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 108",
+  "exemple": "Àtíá lè lègbè.",
+  "trad": "L'arbre est élancé.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -13053,9 +13053,9 @@
   "mot": "lò̰",
   "cat": "verbe",
   "sens": "aimer, préférer, consentir",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 88",
+  "exemple": "Mùlò̰ dàdà nyè.",
+  "trad": "J'aime ma mère.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -13233,9 +13233,9 @@
   "mot": "màɖótó",
   "cat": "adjectif",
   "sens": "désobéissant",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 88",
+  "exemple": "Kofí nyí ɖèví màɖótó.",
+  "trad": "Kofi est un enfant désobéissant.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -14421,9 +14421,9 @@
   "mot": "núbíɔ́tɔ́",
   "cat": "nom",
   "sens": "mendiant",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Núbíɔ́tɔ́ɖé lè àhóéá bé ŋkɔ̀.",
+  "trad": "Il y a un mendiant devant la maison.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -14655,9 +14655,9 @@
   "mot": "nyánú",
   "cat": "adjectif",
   "sens": "savant",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 108",
+  "exemple": "Núfíɔ́tɔ́á nyí àmè nyánú.",
+  "trad": "Le maître est un homme savant.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -14799,9 +14799,9 @@
   "mot": "nyìnéví",
   "cat": "nom",
   "sens": "oncle maternel cadet",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "exemple": "Nyìnéví nyè lè Ánexɔ.",
+  "trad": "Mon oncle maternel cadet est à Aného.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -16815,9 +16815,9 @@
   "mot": "tásí",
   "cat": "nom",
   "sens": "belle-sœur, tante paternelle",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "exemple": "Tásí nyè vá.",
+  "trad": "Ma tante paternelle est venue.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -19650,9 +19650,9 @@
   "mot": "zò̰",
   "cat": "verbe",
   "sens": "marcher",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 5",
+  "exemple": "Ɖèvíá lè zò̰.",
+  "trad": "L'enfant est en train de marcher.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
