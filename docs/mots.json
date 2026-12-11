@@ -786,9 +786,9 @@
   "mot": "àhóéfḭ́",
   "cat": "nom",
   "sens": "souris domestique",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 9",
+  "exemple": "Àhóéfḭ́ɖé lè fíè.",
+  "trad": "Il y a une souris ici.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -2172,9 +2172,9 @@
   "mot": "àvṵ̌nɔ́",
   "cat": "nom",
   "sens": "chienne",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 15",
+  "exemple": "Àvṵ̌nɔ́ l'àsínyè (ou : Àvṵ̌nɔ́ lè àsí nyè).",
+  "trad": "J'ai une chienne.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -3621,9 +3621,9 @@
   "mot": "dɔ̌wɔ̀nú",
   "cat": "nom",
   "sens": "outil",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Dɔ̌wɔ̀nú lè Kofí sí.",
+  "trad": "Kofi a des outils.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -4485,9 +4485,9 @@
   "mot": "ɖì kù",
   "cat": "expression",
   "sens": "être maigre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 84",
+  "exemple": "Kofí ɖì kù.",
+  "trad": "Kofi est maigre.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -4899,9 +4899,9 @@
   "mot": "ɖǒ tó",
   "cat": "expression",
   "sens": "écouter, prêter l'oreille",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 75",
+  "exemple": "Ɖǒ tó dàdàwò !",
+  "trad": "Écoute ta mère !",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -5250,9 +5250,9 @@
   "mot": "ɖù fìɔ̀",
   "cat": "expression",
   "sens": "régner",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 84",
+  "exemple": "Kofí ɖù fìɔ̀ lè Ánexɔ.",
+  "trad": "Kofi est roi à Aného.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -7662,9 +7662,9 @@
   "mot": "ènyìsú",
   "cat": "nom",
   "sens": "taureau",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 15",
+  "exemple": "Ènyìsú lè Kofí sí.",
+  "trad": "Kofi a un taureau.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -7824,9 +7824,9 @@
   "mot": "èsɔ́sú",
   "cat": "nom",
   "sens": "étalon",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Èsɔ́sú lè nyìnégá̰ nyè sí.",
+  "trad": "Mon oncle maternel aîné a un étalon.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -7860,18 +7860,18 @@
   "mot": "èsrò̰",
   "cat": "nom",
   "sens": "époux, épouse",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 13",
+  "exemple": "Kofí nyí èsrò̰ nyè.",
+  "trad": "Kofi est mon époux.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
   "mot": "èsrò̰nyɔ́nù",
   "cat": "nom",
   "sens": "épouse",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 14",
+  "exemple": "Èsrò̰nyɔ́nù lè Kofí sí.",
+  "trad": "Kofi a une épouse.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -9705,9 +9705,9 @@
   "mot": "gbèdódóɖá",
   "cat": "nom",
   "sens": "prière",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "exemple": "Gbèdódóɖá nyó.",
+  "trad": "La prière est bonne.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -11469,9 +11469,9 @@
   "mot": "kòklôsú",
   "cat": "nom",
   "sens": "coq",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Kòklôsúɖé lè fíè.",
+  "trad": "Il y a un coq ici.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -14511,9 +14511,9 @@
   "mot": "núkpákplá",
   "cat": "nom",
   "sens": "leçon",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "exemple": "Núkpákpláá sḛ́sḛ́.",
+  "trad": "La leçon est difficile.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -17229,9 +17229,9 @@
   "mot": "tɔ́gbégá̰",
   "cat": "nom",
   "sens": "grand-oncle (frère aîné d'un grand-parent)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 17",
+  "exemple": "Tɔ́gbégá̰ nyè vá.",
+  "trad": "Mon grand-oncle est venu.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
