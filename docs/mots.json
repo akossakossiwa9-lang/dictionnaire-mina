@@ -2766,9 +2766,9 @@
   "mot": "bɔ̀bɔ̌ɛ́ɖé",
   "cat": "adverbe",
   "sens": "aisément",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 91",
+  "exemple": "Kofí wɔ̀ dɔ̌á bɔ̀bɔ̌ɛ́ɖé.",
+  "trad": "Kofi a fait le travail aisément.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -3985,15 +3985,6 @@
   "trad": "… de ne rien dire du tout à Jacob",
   "ref": "Genèse 31:24",
   "statut": "attesté"
- },
- {
-  "mot": "ɖěnyí bé",
-  "cat": "conjonction",
-  "sens": "si, au cas où",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 102",
-  "statut": "grammaire"
  },
  {
   "mot": "ɖésìàɖè",
@@ -8652,9 +8643,9 @@
   "mot": "fǎfáɖé",
   "cat": "adverbe",
   "sens": "facilement",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "exemple": "Àmà wɔ̀ dɔ̌á fǎfáɖé.",
+  "trad": "Ama a fait le travail facilement.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -9183,18 +9174,18 @@
   "mot": "gàbǔmè",
   "cat": "adverbe",
   "sens": "après",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "exemple": "Gàbǔmè, Kofí yì àhómè.",
+  "trad": "Après, Kofi est rentré chez lui.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
   "mot": "gàɖémè",
   "cat": "adverbe",
   "sens": "une fois",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "exemple": "Gàɖémè, Kofí vá Lomé.",
+  "trad": "Une fois, Kofi est venu à Lomé.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -9309,9 +9300,9 @@
   "mot": "gàpòpǒ",
   "cat": "nom",
   "sens": "heure (durée)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 52",
+  "exemple": "Mùzɔ̰̀ gàpòpǒ ɖèká.",
+  "trad": "J'ai marché une heure.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -10884,9 +10875,9 @@
   "mot": "kákáká",
   "cat": "adverbe",
   "sens": "beaucoup, très",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 92",
+  "exemple": "Désìà víví kákáká.",
+  "trad": "La sauce est très douce.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -11010,18 +11001,18 @@
   "mot": "kàtɔ̰̀",
   "cat": "numéral",
   "sens": "cent vingt",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "exemple": "Àtí kàtɔ̰̀ lè àgblèà mè.",
+  "trad": "Il y a cent vingt arbres dans le champ.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
   "mot": "kàvè",
   "cat": "numéral",
   "sens": "quatre-vingts",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "exemple": "Ɖèví kàvè lè sùkúlù.",
+  "trad": "Il y a quatre-vingts enfants à l'école.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -11811,9 +11802,9 @@
   "mot": "kúdógbè",
   "cat": "adverbe",
   "sens": "jusqu'ici",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 93",
+  "exemple": "Kúdógbè, Kofí múvá ò.",
+  "trad": "Jusqu'ici, Kofi n'est pas venu.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -14142,9 +14133,9 @@
   "mot": "nényí bé",
   "cat": "conjonction",
   "sens": "si, au cas où",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 102",
+  "exemple": "Nényí b'éváá, ǎyɔ̂m.",
+  "trad": "Au cas où il viendrait, appelle-moi.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -14277,9 +14268,9 @@
   "mot": "nɔ̀vítɔ̀",
   "cat": "adverbe",
   "sens": "en frère",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "exemple": "Mílɔ̰̀nà míànɔ̀nɔ̌ nɔ̀vítɔ̀.",
+  "trad": "Nous nous aimons en frères.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -15330,9 +15321,9 @@
   "mot": "ŋúsùtɔ̀",
   "cat": "adverbe",
   "sens": "courageusement",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 110",
+  "exemple": "Kofí lè wɔ̀ dɔ̌ ŋúsùtɔ̀.",
+  "trad": "Kofi travaille courageusement.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
