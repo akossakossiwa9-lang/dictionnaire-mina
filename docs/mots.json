@@ -705,9 +705,9 @@
   "mot": "àgbómɔ́nú",
   "cat": "nom",
   "sens": "seuil de la porte extérieure",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Kofí lè àgbómɔ́nú.",
+  "trad": "Kofi est sur le seuil de la porte.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -4035,9 +4035,9 @@
   "mot": "ɖèvímè",
   "cat": "nom",
   "sens": "enfance",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Lè ɖèvímè, mùnɔ̀nà Ánexɔ.",
+  "trad": "Dans mon enfance, j'habitais à Aného.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -6015,9 +6015,9 @@
   "mot": "èdɔ̌gàmè",
   "cat": "nom",
   "sens": "temps du travail",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Èdɔ̌gàmè sù.",
+  "trad": "C'est l'heure du travail.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -8418,9 +8418,9 @@
   "mot": "èwùì",
   "cat": "numéral",
   "sens": "vingt",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "exemple": "Ègá èwùì l'àsínyè (ou : Ègá èwùì lè àsí nyè).",
+  "trad": "J'ai vingt francs.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -9291,9 +9291,9 @@
   "mot": "gànúví",
   "cat": "nom",
   "sens": "petite boîte en métal",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Èdjè lè gànúvíá mè.",
+  "trad": "Le sel est dans la petite boîte.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -9867,9 +9867,9 @@
   "mot": "gbɔ̰̀",
   "cat": "verbe",
   "sens": "respirer",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "exemple": "Kofí lè gbɔ̰̀ blèwù.",
+  "trad": "Kofi respire lentement.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -10821,9 +10821,9 @@
   "mot": "kàdḛ́",
   "cat": "numéral",
   "sens": "deux cent quarante (40 × 6)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "exemple": "Àtí kàdḛ́ lè àgblèà mè.",
+  "trad": "Il y a deux cent quarante arbres dans le champ.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -10839,9 +10839,9 @@
   "mot": "kàgbà̰",
   "cat": "numéral",
   "sens": "mille deux cents (40 × 30)",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "exemple": "Àmè kàgbà̰ vá.",
+  "trad": "Mille deux cents personnes sont venues.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -10983,9 +10983,9 @@
   "mot": "kànè",
   "cat": "numéral",
   "sens": "cent soixante",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 45",
+  "exemple": "Ɖèví kànè lè sùkúlù.",
+  "trad": "Il y a cent soixante enfants à l'école.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -14403,9 +14403,9 @@
   "mot": "núfíɔ́fíɔ́",
   "cat": "nom",
   "sens": "enseignement",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "exemple": "Núfíɔ́fíɔ́á nyó.",
+  "trad": "L'enseignement est bon.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -14520,9 +14520,9 @@
   "mot": "núvɔ̰́ḛ́",
   "cat": "nom",
   "sens": "péché, mal",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
+  "exemple": "Kofí wɔ̀ núvɔ̰́ḛ́.",
+  "trad": "Kofi a fait le mal.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -14952,9 +14952,9 @@
   "mot": "ŋkúmè",
   "cat": "nom",
   "sens": "visage ; devant, en présence de",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 96",
+  "exemple": "Kofí lè ŋkúmè nyè.",
+  "trad": "Kofi est devant moi.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -15033,9 +15033,9 @@
   "mot": "ŋ́tí",
   "cat": "postposition",
   "sens": "autour de, à cause de, contre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 96",
+  "exemple": "Àséá lè àtíá ŋ́tí.",
+  "trad": "Le chat est contre l'arbre.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -15060,9 +15060,9 @@
   "mot": "ŋtɔ́ŋtɔ̌",
   "cat": "adverbe",
   "sens": "vraiment",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 95",
+  "exemple": "Désìà víví ŋtɔ́ŋtɔ̌.",
+  "trad": "La sauce est vraiment bonne.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
@@ -17283,9 +17283,9 @@
   "mot": "tɔ̌trɔ́mè",
   "cat": "nom",
   "sens": "retour",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 106",
+  "exemple": "Tɔ̌trɔ́mè, Kofí vá gbɔ́nyè.",
+  "trad": "Au retour, Kofi est passé chez moi.",
+  "ref": "",
   "statut": "grammaire"
  },
  {
