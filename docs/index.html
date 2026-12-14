@@ -50,11 +50,6 @@
   .ex i { color:var(--texte); }
   .trad { color:var(--texte); }
   .badge.prop { color:#8a5a12; border-color:#e6cf9c; background:#fbf4e4; }
-  #proposer label { display:block; font-size:.9rem; margin-top:8px; color:var(--doux); }
-  #proposer textarea { width:100%; font:inherit; padding:8px 10px; border:1px solid var(--trait); border-radius:8px; background:#fff; min-height:60px; }
-  #proposer button { margin-top:10px; font:inherit; padding:8px 14px; border:0; border-radius:8px; background:var(--accent); color:#fff; cursor:pointer; }
-  #proposer .accord { display:flex; gap:8px; align-items:flex-start; }
-  #proposer .accord input { width:auto; margin-top:5px; }
   footer { margin-top:34px; color:var(--doux); font-size:.85rem; }
 </style>
 </head>
@@ -77,15 +72,7 @@
   <details id="proposer">
     <summary>Proposer un mot ou une correction</summary>
     <p>Vous parlez mina ? Vos ajouts sont les bienvenus, même si vous n'êtes qu'à peu près sûr : ils apparaîtront avec la mention <span class="badge prop">proposé</span> jusqu'à ce qu'ils soient vérifiés dans une autre source ou par d'autres locuteurs.</p>
-    <label>Mot mina<input id="p-mot" type="text"></label>
-    <label>Sens en français<input id="p-sens" type="text"></label>
-    <label>Exemple en mina (facultatif)<input id="p-ex" type="text"></label>
-    <label>Traduction de l'exemple (facultatif)<input id="p-trad" type="text"></label>
-    <label>Région ou variante (Lomé, Aného, Bénin…) et remarques<textarea id="p-rem"></textarea></label>
-    <label>Votre nom ou pseudo, pour être cité (facultatif)<input id="p-nom" type="text"></label>
-    <label class="accord"><input id="p-ok" type="checkbox"> <span>J'accepte que ma proposition soit publiée sous la licence du dictionnaire (CC BY-NC-SA 4.0) et que Miss Mina Éwé puisse l'utiliser librement, y compris dans une future édition du dictionnaire.</span></label>
-    <button id="p-envoi" type="button">Envoyer la proposition</button>
-    <p style="font-size:.85rem">L'envoi ouvre une page GitHub déjà remplie (un compte GitHub gratuit est nécessaire). Chaque proposition est relue avant d'être ajoutée.</p>
+    <p><a href="https://tally.so/r/QoAy7X" target="_blank" rel="noopener"><b>Ouvrir le formulaire de proposition</b></a> (aucun compte nécessaire). Chaque proposition est relue avant d'être ajoutée.</p>
   </details>
 
   <details id="abrev">
@@ -162,13 +149,6 @@ document.getElementById("q").addEventListener("input", afficher);
 const LEGENDE = [["n.","nom"],["v.","verbe"],["a.","adjectif"],["adv.","adverbe"],["pr.","pronom"],["num.","numéral"],["conj.","conjonction"],["postp.","postposition"],["part.","particule"],["intj.","interjection"],["id.","idéophone (mot qui imite un son, une manière)"],["loc.","locution (tournure de plusieurs mots)"],["dét.","déterminant"],["pers.","personnel"],["poss.","possessif"],["log.","logophorique (renvoie à celui qui parle ou pense)"],["réfl.","réfléchi"],["dém.","démonstratif"],["int.","interrogatif"],["ind.","indéfini"],["rel.","relatif"],["nég.","négation"],["fut.","futur"],["foc.","focalisateur (met un mot en relief)"],["?","catégorie à vérifier"]];
 document.getElementById("liste-abrev").innerHTML = LEGENDE.map(([a, l]) => `<div><i>${a}</i> ${l}</div>`).join("");
 document.getElementById("liste").addEventListener("click", e => { if (e.target.classList.contains("cat")) e.target.classList.toggle("ouvert"); });
-document.getElementById("p-envoi").addEventListener("click", () => {
-  const v = id => document.getElementById(id).value.trim();
-  if (!v("p-mot") || !v("p-sens")) { alert("Indiquez au moins le mot et son sens."); return; }
-  if (!document.getElementById("p-ok").checked) { alert("Cochez la case d'accord pour envoyer."); return; }
-  const corps = `**Mot mina :** ${v("p-mot")}\n**Sens :** ${v("p-sens")}\n**Exemple :** ${v("p-ex")}\n**Traduction :** ${v("p-trad")}\n**Région / remarques :** ${v("p-rem")}\n**Nom pour être cité :** ${v("p-nom")}\n\n- [x] J'accepte que ma proposition soit publiée sous la licence du dictionnaire (CC BY-NC-SA 4.0) et que Miss Mina Éwé puisse l'utiliser librement, y compris dans une future édition.`;
-  window.open("https://github.com/akossakossiwa9-lang/dictionnaire-mina/issues/new?labels=proposition&title=" + encodeURIComponent("Proposition : " + v("p-mot")) + "&body=" + encodeURIComponent(corps), "_blank");
-});
 </script>
 </body>
 </html>

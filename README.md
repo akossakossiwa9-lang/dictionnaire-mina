@@ -7,7 +7,7 @@ Site : https://akossakossiwa9-lang.github.io/dictionnaire-mina/
 - Les extraits de la Bible Gɛ̃gbe (© Bible Society of Togo, 2014) ne sont pas couverts par cette licence.
 
 ## Contributions
-- Le site a un formulaire « Proposer un mot ou une correction » : il ouvre une issue GitHub préremplie (étiquette `proposition`).
+- Le site renvoie vers un formulaire Tally (https://tally.so/r/QoAy7X, sans compte) ; les réponses arrivent dans le compte Tally de l'autrice. Le modèle d'issue GitHub (étiquette `proposition`) reste possible.
 - En envoyant, le contributeur accepte que sa proposition soit publiée sous CC BY-NC-SA 4.0 et que Miss Mina Éwé puisse l'utiliser librement, y compris dans une future édition.
 - Une proposition retenue entre avec `statut` = `proposé`, `ref` = « Proposé par NOM » (ou « Proposition d'un locuteur » sans nom). Elle passe en `attesté` ou `confirmé` quand une autre source (Bible, grammaire, autre locuteur) la vérifie.
 
