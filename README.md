@@ -6,6 +6,11 @@ Site : https://akossakossiwa9-lang.github.io/dictionnaire-mina/
 - © 2026 Miss Mina Éwé. Licence CC BY-NC-SA 4.0 (voir `LICENSE`) : citer l'autrice, pas d'usage commercial, partage sous la même licence.
 - Les extraits de la Bible Gɛ̃gbe (© Bible Society of Togo, 2014) ne sont pas couverts par cette licence.
 
+## Contributions
+- Le site a un formulaire « Proposer un mot ou une correction » : il ouvre une issue GitHub préremplie (étiquette `proposition`).
+- En envoyant, le contributeur accepte que sa proposition soit publiée sous CC BY-NC-SA 4.0 et que Miss Mina Éwé puisse l'utiliser librement, y compris dans une future édition.
+- Une proposition retenue entre avec `statut` = `proposé`, `ref` = « Proposé par NOM » (ou « Proposition d'un locuteur » sans nom). Elle passe en `attesté` ou `confirmé` quand une autre source (Bible, grammaire, autre locuteur) la vérifie.
+
 ## Fichiers
 - `docs/index.html` : la page (recherche mina / français, tri alphabétique).
 - `docs/mots.json` : les entrées. Une entrée = `mot`, `cat`, `sens`, `exemple`, `trad` (traduction française de l'exemple, tirée de l'alignement), `ref`, `statut`.
@@ -19,7 +24,7 @@ Site : https://akossakossiwa9-lang.github.io/dictionnaire-mina/
 ## Règles
 - Source : l'alignement mot à mot de la Bible Gɛ̃gbe avec la Bible en français courant (dépôt privé `Projetmina`).
 - On ne met que les sens sûrs (jamais ceux marqués « (?) »).
-- `statut` : `confirmé` = vérifié dans au moins deux passages ; `attesté` = sens sûr, vu dans un seul contexte.
+- `statut` : `confirmé` = vérifié dans au moins deux passages ; `attesté` = sens sûr, vu dans un seul contexte ; `proposé` = apporté par un contributeur, pas encore vérifié.
 - La *Grammaire mina* d'Ako et de Barros (1969) compte comme second témoin : un sens vu dans la Bible et dans cette grammaire passe en `confirmé`. On ne reprend de la grammaire que le mot et son sens, jamais ses phrases d'exemple (un mot cité seul pour illustrer une règle peut être repris, avec son sens), ses tableaux ou son texte (document à usage personnel).
 - Les mots qui ne sont attestés que par cette grammaire ont `statut` = `grammaire`, `exemple` et `trad` vides, et `ref` = « Grammaire Ako & de Barros (1969), § N ». Leur graphie suit les règles du dictionnaire (*dj*, *ts*, tilde sous la voyelle) ; leurs tons sont ceux du livre imprimé (PDF), pas d'une transcription (règle du § 7 : syllabe initiale non marquée = basse, syllabe non marquée = ton de la précédente), écrits en écriture pédagogique : chaque voyelle porte son accent (grave, aigu, ǎ, â) ; le ŋ́ syllabique haut garde son aigu. Les mots `confirmé` par la grammaire reçoivent ses tons quand toutes ses formes concordent avec les tons bas de la Bible.
 - Phrases d'exemple écrites pour le dictionnaire (pour remplacer peu à peu la Bible) : `ref` est vide (la page n'affiche alors aucune référence) ; la note « Sources » de la page couvre ces phrases.

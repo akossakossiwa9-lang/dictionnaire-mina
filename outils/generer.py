@@ -31,6 +31,7 @@ def entree(m):
     s = f'<div class="entree"><span class="mot">{e(m["mot"])}</span>'
     if c: s += f' <abbr class="cat" title="{e(l)}" data-long="{e(l)}">{e(c)}</abbr>'
     if m["statut"] == "confirmé": s += ' <span class="badge">confirmé</span>'
+    elif m["statut"] == "proposé": s += ' <span class="badge prop">proposé</span>'
     s += f' <span class="sens">: {e(m["sens"])}</span>'
     if not m.get("exemple"): return s + f'<div class="ex">Source : {e(m["ref"])}</div></div>'
     s += f'<div class="ex"><i>{e(m["exemple"])}</i>'
