@@ -21,7 +21,9 @@ def abrev(cat):
     doute = cat.endswith("?"); c = re.sub(r"\s*\?$", "", cat)
     return (ABREV.get(c, c) + (" ?" if doute else ""), c + (" (à vérifier)" if doute else ""))
 e = html.escape
-guill = lambda t: re.sub(r"\s*»", "”", re.sub(r"«\s*", "“", t))  # guillemets intérieurs
+def phrase(t):  # majuscule au début, point à la fin
+    t = t.strip()
+    return t[:1].upper() + t[1:] + ("" if re.search(r"[.!?…]\)?$", t) else ".")
 # un syntagme verbal est rangé sous son nom, juste après lui
 mots.sort(key=lambda m: cle(m.get("nom") or m["mot"]) + [-1] + cle(m.get("verbe") or "") + [-1] + cle(m.get("suite") or ""))
 groupes = {}
@@ -44,8 +46,8 @@ def entree(m):
         if a["exemples"]:
             s += '<ul class="ex">'
             for x in a["exemples"]:
-                s += f'<li><i>{e(x["mina"])}</i>'
-                if x.get("trad"): s += f' <span class="trad">« {e(guill(x["trad"]))} »</span>'
+                s += f'<li><i>{e(phrase(x["mina"]))}</i>'
+                if x.get("trad"): s += f' <span class="trad">{e(phrase(x["trad"]))}</span>'
                 if x.get("ref"): s += f' <span class="ref">{e(x["ref"])}</span>'
                 s += '</li>'
             s += '</ul>'
