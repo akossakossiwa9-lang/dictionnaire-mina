@@ -1793,7 +1793,7 @@
   "cat": "nom",
   "sens": "mer, océan",
   "exemple": "be àpù",
-  "trad": "« mer »",
+  "trad": "mer",
   "ref": "Genèse 1:10",
   "statut": "confirmé"
  },
@@ -1982,7 +1982,7 @@
   "cat": "nom",
   "sens": "cuisse",
   "exemple": "Sɔ àpo àlɔ̀ dà ɖo àpe àta gɔ̰mè",
-  "trad": "mets ta main sous ma cuisse (àta = cuisse",
+  "trad": "mets ta main sous ma cuisse",
   "ref": "Genèse 24:2",
   "statut": "confirmé"
  },
@@ -2540,7 +2540,7 @@
   "cat": "pronom personnel",
   "sens": "qu'il, subjonctif",
   "exemple": "bèa kpe èfṵ sùgbɔ",
-  "trad": "souffre beaucoup (bèa = qu'il + kpe èfũ = rencontrer la souffrance",
+  "trad": "souffre beaucoup",
   "ref": "Marc 8:31",
   "statut": "attesté"
  },
@@ -2906,7 +2906,7 @@
   "cat": "nom",
   "sens": "tas",
   "exemple": "Kpɔɖa èkpe bɔ̀ɖodu kèa",
-  "trad": "regarde ce tas de pierres (bɔ̀ɖodu = tas",
+  "trad": "regarde ce tas de pierres",
   "ref": "Genèse 31:51",
   "statut": "attesté"
  },
@@ -3122,12 +3122,16 @@
  },
  {
   "mot": "dà èdɔ̀ na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "guérir",
   "exemple": "Yesù dà èdɔ̀ … na",
   "trad": "Jésus guérit … de la maladie",
   "ref": "Marc 1:34",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "dà",
+  "nom": "èdɔ̀",
+  "suite": "na",
+  "litt": "soigner/maladie"
  },
  {
   "mot": "dè",
@@ -3423,12 +3427,16 @@
  },
  {
   "mot": "do àsi na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "confier, remettre, mettre dans la main de",
   "exemple": "e sɔ wo do àsi na èvia ŋusùwo",
   "trad": "et il les confia à ses fils",
   "ref": "Genèse 30:35",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "àsi",
+  "suite": "na",
+  "litt": "mettre/main"
  },
  {
   "mot": "do àsi … mè",
@@ -3464,21 +3472,29 @@
  },
  {
   "mot": "do àwù na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "habiller",
   "exemple": "Wo do àwù dìdi djɛ̰ɛ ɖe na Yesù",
   "trad": "ils mirent à Jésus un long vêtement rouge",
   "ref": "Marc 15:17",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "àwù",
+  "suite": "na",
+  "litt": "mettre/vêtement"
  },
  {
   "mot": "do àyà na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "faire souffrir",
   "exemple": "mù gbà do àyà na mù ò",
   "trad": "ne me fais pas souffrir",
   "ref": "Marc 5:7",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "àyà",
+  "suite": "na",
+  "litt": "mettre/misère"
  },
  {
   "mot": "do bùbu … ŋuti",
@@ -3503,12 +3519,16 @@
  },
  {
   "mot": "do djìdjɔɛ na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "réjouir, plaire à",
   "exemple": "… be ènyàwo do djìdjɔɛ na Hamɔ̀r kudo èvia …",
   "trad": "… les paroles réjouirent Hamor et son fils …",
   "ref": "Genèse 34:18",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "djìdjɔɛ",
+  "suite": "na",
+  "litt": "mettre/joie"
  },
  {
   "mot": "do èdjì",
@@ -3543,12 +3563,15 @@
  },
  {
   "mot": "do ègbè na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "saluer",
   "exemple": "be yèwoa do ègbè na ɛ̀",
   "trad": "pour le saluer",
   "ref": "Marc 9:15",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "ègbè",
+  "suite": "na"
  },
  {
   "mot": "do èxɔ̀",
@@ -3598,12 +3621,16 @@
  },
  {
   "mot": "do èse na",
-  "cat": "expression",
-  "sens": "ordonner, édicter une loi pour, donner un ordre, donner une loi, un ordre",
+  "cat": "syntagme verbal",
+  "sens": "ordonner, donner un ordre, une loi à",
   "exemple": "Yesù do èse na wo",
   "trad": "Jésus leur ordonna",
   "ref": "Marc 5:43",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "èse",
+  "suite": "na",
+  "litt": "poser/loi"
  },
  {
   "mot": "do èta gṵ",
@@ -4268,12 +4295,15 @@
  },
  {
   "mot": "ɖè èfṵ na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "tourmenter, faire souffrir",
   "exemple": "ɖo wo la ɖèfṵ na mì",
   "trad": "car on vous fera souffrir",
   "ref": "Marc 13:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "verbe": "ɖè",
+  "nom": "èfṵ",
+  "suite": "na"
  },
  {
   "mot": "ɖè ègà",
@@ -4309,12 +4339,15 @@
  },
  {
   "mot": "ɖè ègbè na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "commander",
   "exemple": "Mù le ɖè ègbè na wò",
   "trad": "je t'ordonne, je te commande",
   "ref": "Marc 2:11",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖè",
+  "nom": "ègbè",
+  "suite": "na"
  },
  {
   "mot": "ɖè èmɔ̰",
@@ -4329,12 +4362,15 @@
  },
  {
   "mot": "ɖè ènyà na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "rapporter, annoncer",
   "exemple": "va ɖè ènyà a na Abràm Hebrùvi a",
   "trad": "vint raconter l'affaire à Abram l'Hébreu",
   "ref": "Genèse 14:13",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖè",
+  "nom": "ènyà",
+  "suite": "na"
  },
  {
   "mot": "ɖè èsrɔ̰",
@@ -5017,12 +5053,16 @@
  },
  {
   "mot": "ɖo nyikɔ na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "nommer",
   "exemple": "ekè be ɖo nyikɔ na",
   "trad": "celui à qui il donna le nom",
   "ref": "Marc 3:16",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖo",
+  "nom": "nyikɔ",
+  "suite": "na",
+  "litt": "poser/nom"
  },
  {
   "mot": "ɖo ŋùkɔ̀",
@@ -5652,12 +5692,15 @@
  },
  {
   "mot": "djè àyè na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "se méfier de",
   "exemple": "Mì djè àyè na ènuŋlɔ̀tɔwo",
   "trad": "méfiez-vous des scribes",
   "ref": "Marc 12:38",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "djè",
+  "nom": "àyè",
+  "suite": "na"
  },
  {
   "mot": "djè ɖo",
@@ -5755,12 +5798,15 @@
  },
  {
   "mot": "djè ŋùmè na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "plaire à, trouver grâce auprès de",
   "exemple": "djè ŋùmè na Tɔhonɔ̀",
   "trad": "plurent au Seigneur",
   "ref": "Genèse 4:4",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "djè",
+  "nom": "ŋùmè",
+  "suite": "na"
  },
  {
   "mot": "djè yo X mè",
@@ -6018,12 +6064,16 @@
  },
  {
   "mot": "djì èvi na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "enfanter pour quelqu'un",
   "exemple": "mu djì èvi na ɛ̀ ò",
   "trad": "ne lui avait pas enfanté d'enfant",
   "ref": "Genèse 16:1",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "djì",
+  "nom": "èvi",
+  "suite": "na",
+  "litt": "enfanter/enfant"
  },
  {
   "mot": "dji-kpɔtɔ",
@@ -6291,7 +6341,7 @@
   "cat": "nom",
   "sens": "travail, œuvre",
   "exemple": "èdɔ djiŋɔ kèawo",
-  "trad": "ces œuvres merveilleuses (èdɔ = travail",
+  "trad": "ces œuvres merveilleuses",
   "ref": "Marc 6:2",
   "statut": "confirmé"
  },
@@ -6579,7 +6629,7 @@
   "cat": "nom",
   "sens": "souffrance ; kpe èfṵ : souffrir",
   "exemple": "bèa kpe èfṵ sùgbɔ",
-  "trad": "souffre beaucoup (bèa = qu'il + kpe èfũ = rencontrer la souffrance",
+  "trad": "souffre beaucoup",
   "ref": "Marc 8:31",
   "statut": "confirmé"
  },
@@ -7326,7 +7376,7 @@
   "cat": "nom",
   "sens": "sable, terre",
   "exemple": "eye wo lɔ èkɔ tu wo kpata",
-  "trad": "et ils ramassèrent de la terre et les bouchèrent tous (lɔ = ramasser + èkɔ = terre",
+  "trad": "et ils ramassèrent de la terre et les bouchèrent tous",
   "ref": "Genèse 26:15",
   "statut": "confirmé"
  },
@@ -7857,7 +7907,7 @@
   "cat": "expression",
   "sens": "cadeau, chose donnée",
   "exemple": "ènu nana kè wo tsa̰ ɖɛ na Mawu a",
-  "trad": "une offrande mise de côté pour Dieu (ènu nana = chose donnée + cã … ɖɛ = ramasser",
+  "trad": "une offrande mise de côté pour Dieu",
   "ref": "Marc 7:11-12",
   "statut": "attesté"
  },
@@ -9244,12 +9294,16 @@
  },
  {
   "mot": "fiɔ àsi na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "indiquer",
   "exemple": "… èdù kè ma fiɔ àsi na wòa mè",
   "trad": "… le pays que je t'indiquerai",
   "ref": "Genèse 26:2",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "fiɔ",
+  "nom": "àsi",
+  "suite": "na",
+  "litt": "montrer/main"
  },
  {
   "mot": "fìtì",
@@ -9298,12 +9352,16 @@
  },
  {
   "mot": "flù àyè na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "tromper, ruser avec",
   "exemple": "Yakɔb flù àyè na Aràmtɔ Labàn",
   "trad": "Jacob trompa Laban l'Araméen",
   "ref": "Genèse 31:20",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "flù",
+  "nom": "àyè",
+  "suite": "na",
+  "litt": "tromper/ruse"
  },
  {
   "mot": "fɔ̰̌",
@@ -9778,7 +9836,7 @@
   "cat": "nom",
   "sens": "rencontre (cf. dogò : rencontrer)",
   "exemple": "na be ma wɔ̀ gòdo nyuɛ̰ egbè",
-  "trad": "fais que je fasse une bonne rencontre aujourd'hui (gòdo = rencontre",
+  "trad": "fais que je fasse une bonne rencontre aujourd'hui",
   "ref": "Genèse 24:12",
   "statut": "confirmé"
  },
@@ -11437,12 +11495,15 @@
  },
  {
   "mot": "ka̰ ŋùmè na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "reprocher",
   "exemple": "E ka̰ ŋùmè na wo",
   "trad": "il leur fit des reproches",
   "ref": "Marc 16:14",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ka̰",
+  "nom": "ŋùmè",
+  "suite": "na"
  },
  {
   "mot": "ka … ɖo … ŋuti",
@@ -12381,12 +12442,15 @@
  },
  {
   "mot": "ku ŋuzḭzḭ na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "avoir pitié, avoir pitié de",
   "exemple": "ɖo Tɔhonɔ̀ ku ŋuzḭzḭ na ɛ̀",
   "trad": "car le Seigneur eut pitié de lui",
   "ref": "Genèse 19:16",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ku",
+  "nom": "ŋuzḭzḭ",
+  "suite": "na"
  },
  {
   "mot": "ku tɔgbe",
@@ -12519,7 +12583,7 @@
   "cat": "syntagme verbal",
   "sens": "souffrir, endurer la peine",
   "exemple": "bèa kpe èfṵ sùgbɔ",
-  "trad": "souffre beaucoup (bèa = qu'il + kpe èfũ = rencontrer la souffrance",
+  "trad": "souffre beaucoup",
   "ref": "Marc 8:31",
   "statut": "attesté",
   "verbe": "kpe",
@@ -13137,12 +13201,16 @@
  },
  {
   "mot": "le àlɔ̀ na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "prendre par la main",
   "exemple": "Vɔ̀a ŋusù èvèawo le àlɔ̀ na Lɔt",
   "trad": "mais les deux hommes saisirent Loth par la main",
   "ref": "Genèse 19:10",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "le",
+  "nom": "àlɔ̀",
+  "suite": "na",
+  "litt": "saisir/main"
  },
  {
   "mot": "lè àsi",
@@ -15756,7 +15824,7 @@
   "cat": "nom",
   "sens": "homme",
   "exemple": "e ɖo ŋusùti èkàwo ɖo àsi",
-  "trad": "il a avec lui des hommes par quarantaines (ŋusùti = homme ; èkàwo est une coquille pour èkà èwo = 400",
+  "trad": "il a avec lui des hommes par quarantaines",
   "ref": "Genèse 32:7",
   "statut": "attesté"
  },
@@ -16432,7 +16500,7 @@
   "cat": "verbe",
   "sens": "annoncer, prévenir",
   "exemple": "E pu dù yì sìa ètɔa",
-  "trad": "elle courut l'annoncer à son père (sì = annoncer",
+  "trad": "elle courut l'annoncer à son père",
   "ref": "Genèse 29:12",
   "statut": "confirmé"
  },
@@ -16584,12 +16652,15 @@
  },
  {
   "mot": "sì àmì na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "frotter d'huile, oindre",
   "exemple": "Wo sì àmì na èdɔ̀nɔ̀ sùgbɔ",
   "trad": "ils oignirent d'huile beaucoup de malades",
   "ref": "Marc 6:13",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "sì",
+  "nom": "àmì",
+  "suite": "na"
  },
  {
   "mot": "si djo",
@@ -18307,7 +18378,7 @@
   "cat": "expression",
   "sens": "ramasser, mettre de côté",
   "exemple": "ènu nana kè wo tsa̰ ɖɛ na Mawu a",
-  "trad": "une offrande mise de côté pour Dieu (ènu nana = chose donnée + cã … ɖɛ = ramasser",
+  "trad": "une offrande mise de côté pour Dieu",
   "ref": "Marc 7:11-12",
   "statut": "attesté"
  },
@@ -19192,7 +19263,7 @@
   "cat": "verbe",
   "sens": "faire, passer du temps",
   "exemple": "le wɔ̀",
-  "trad": "« faisait » → avoir",
+  "trad": "faisait",
   "ref": "Marc 1:30",
   "statut": "confirmé"
  },
@@ -19399,12 +19470,16 @@
  },
  {
   "mot": "wɔ̀ ŋùda̰ na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "étonner",
   "exemple": "… kpata ye Yesù be ènufiɔfiɔa wɔ̀nà ŋùda̰ na",
   "trad": "… l'enseignement de Jésus étonnait tout le monde",
   "ref": "Marc 11:18",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "wɔ̀",
+  "nom": "ŋùda̰",
+  "suite": "na",
+  "litt": "faire/étonnement"
  },
  {
   "mot": "wɔ̀ ŋúsù",
@@ -19486,7 +19561,7 @@
   "cat": "adjectif",
   "sens": "rayé",
   "exemple": "eye àtiviawo wɔ̀ wùa̰ta̰-wùa̰ta̰",
-  "trad": "et les baguettes devinrent rayées (wùãtã-wùãtã = rayé",
+  "trad": "et les baguettes devinrent rayées",
   "ref": "Genèse 30:37",
   "statut": "confirmé"
  },

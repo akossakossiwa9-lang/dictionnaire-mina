@@ -21,8 +21,9 @@ def abrev(cat):
     doute = cat.endswith("?"); c = re.sub(r"\s*\?$", "", cat)
     return (ABREV.get(c, c) + (" ?" if doute else ""), c + (" (à vérifier)" if doute else ""))
 e = html.escape
+guill = lambda t: re.sub(r"\s*»", "”", re.sub(r"«\s*", "“", t))  # guillemets intérieurs
 # un syntagme verbal est rangé sous son nom, juste après lui
-mots.sort(key=lambda m: cle(m.get("nom") or m["mot"]) + [-1] + cle(m.get("verbe") or ""))
+mots.sort(key=lambda m: cle(m.get("nom") or m["mot"]) + [-1] + cle(m.get("verbe") or "") + [-1] + cle(m.get("suite") or ""))
 groupes = {}
 for m in mots: groupes.setdefault((lettres(m.get("nom") or m["mot"]) or [""])[0], []).append(m)
 ordre = [l for l in ALPHA if l in groupes]
@@ -31,7 +32,7 @@ def entree(m):
     c, l = abrev(m["cat"]) if m.get("cat") else ("", "")
     acc = m.get("acceptions") or [{"sens": m["sens"], "exemples": [{"mina": m["exemple"], "trad": m.get("trad"), "ref": m.get("ref")}] if m.get("exemple") else []}]
     s = f'<div class="entree"><span class="mot">{e(m.get("nom") or m["mot"])}</span>'
-    if m.get("verbe"): s += f' <span class="verbe">({e(m["verbe"])} –)</span>'
+    if m.get("verbe"): s += f' <span class="verbe">({e(m["verbe"])} –{" " + e(m["suite"]) if m.get("suite") else ""})</span>'
     if c: s += f' · <abbr class="cat" title="{e(l)}" data-long="{e(l)}">{e(c)}</abbr>'
     if m["statut"] == "confirmé": s += ' <span class="badge">confirmé</span>'
     elif m["statut"] == "proposé": s += ' <span class="badge prop">proposé</span>'
@@ -44,7 +45,7 @@ def entree(m):
             s += '<ul class="ex">'
             for x in a["exemples"]:
                 s += f'<li><i>{e(x["mina"])}</i>'
-                if x.get("trad"): s += f' <span class="trad">{e(x["trad"])}</span>'
+                if x.get("trad"): s += f' <span class="trad">« {e(guill(x["trad"]))} »</span>'
                 if x.get("ref"): s += f' <span class="ref">{e(x["ref"])}</span>'
                 s += '</li>'
             s += '</ul>'
