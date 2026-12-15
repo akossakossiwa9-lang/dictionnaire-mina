@@ -46,5 +46,5 @@ page = re.sub(r'<div id="liste">.*?</div>\n\n  <footer>', lambda _: f'<div id="l
 page = re.sub(r"\d[\d  ]* mots mina", f"{nb} mots mina", page)
 (R / "index.html").write_text(page, encoding="utf-8")
 URL = "https://akossakossiwa9-lang.github.io/dictionnaire-mina/"
-(R / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>{URL}</loc><lastmod>{datetime.date.today()}</lastmod></url>\n</urlset>\n', encoding="utf-8")
+(R / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>{URL}clavier/</loc></url>\n  <url><loc>{URL}</loc><lastmod>{datetime.date.today()}</lastmod></url>\n</urlset>\n', encoding="utf-8")
 print(n, "mots écrits dans la page")
