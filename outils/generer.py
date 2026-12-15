@@ -21,18 +21,21 @@ def abrev(cat):
     doute = cat.endswith("?"); c = re.sub(r"\s*\?$", "", cat)
     return (ABREV.get(c, c) + (" ?" if doute else ""), c + (" (à vérifier)" if doute else ""))
 e = html.escape
-mots.sort(key=lambda m: cle(m["mot"]))
+# un syntagme verbal est rangé sous son nom, juste après lui
+mots.sort(key=lambda m: cle(m.get("nom") or m["mot"]) + [-1] + cle(m.get("verbe") or ""))
 groupes = {}
-for m in mots: groupes.setdefault((lettres(m["mot"]) or [""])[0], []).append(m)
+for m in mots: groupes.setdefault((lettres(m.get("nom") or m["mot"]) or [""])[0], []).append(m)
 ordre = [l for l in ALPHA if l in groupes]
 maj = lambda l: l[:1].upper() + l[1:]
 def entree(m):
     c, l = abrev(m["cat"]) if m.get("cat") else ("", "")
     acc = m.get("acceptions") or [{"sens": m["sens"], "exemples": [{"mina": m["exemple"], "trad": m.get("trad"), "ref": m.get("ref")}] if m.get("exemple") else []}]
-    s = f'<div class="entree"><span class="mot">{e(m["mot"])}</span>'
+    s = f'<div class="entree"><span class="mot">{e(m.get("nom") or m["mot"])}</span>'
+    if m.get("verbe"): s += f' <span class="verbe">({e(m["verbe"])} –)</span>'
     if c: s += f' · <abbr class="cat" title="{e(l)}" data-long="{e(l)}">{e(c)}</abbr>'
     if m["statut"] == "confirmé": s += ' <span class="badge">confirmé</span>'
     elif m["statut"] == "proposé": s += ' <span class="badge prop">proposé</span>'
+    if m.get("litt"): s += f' <span class="litt">({e(m["litt"])})</span>'
     for i, a in enumerate(acc, 1):
         s += '<div class="sens">' + (f'<b>{i}</b> ' if len(acc) > 1 else "") + e(a["sens"])
         if a.get("var"): s += f' <span class="var">(var. {e(a["var"])})</span>'

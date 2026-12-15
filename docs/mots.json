@@ -2645,21 +2645,27 @@
  },
  {
   "mot": "biɔ èhlɔ̰",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "venger, demander compte",
   "exemple": "mù la biɔ yebe èhlɔ̰ èla̰ ɖekpekpe",
   "trad": "j'en demanderai compte à tout animal",
   "ref": "Genèse 9:5",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "biɔ",
+  "nom": "èhlɔ̰",
+  "litt": "demander/vengeance"
  },
  {
   "mot": "biɔ ènu",
-  "cat": "expression",
-  "sens": "« demander des choses », mendier",
+  "cat": "syntagme verbal",
+  "sens": "mendier",
   "exemple": "le biɔ ènu",
   "trad": "et demandait l'aumône",
   "ref": "Marc 10:46",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "biɔ",
+  "nom": "ènu",
+  "litt": "demander/chose"
  },
  {
   "mot": "biɔ ènyà sè",
@@ -3005,12 +3011,15 @@
  },
  {
   "mot": "bù ènu",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "penser",
   "exemple": "ɖo wo mu bùnà ènu sìgbè Mawu nène ò",
   "trad": "car tu ne penses pas comme Dieu",
   "ref": "Marc 8:33",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "bù",
+  "nom": "ènu",
+  "litt": "penser/chose"
  },
  {
   "mot": "dà",
@@ -3320,21 +3329,26 @@
  },
  {
   "mot": "do àbì",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "blesser",
   "exemple": "dona àbì ye ɖokoe ŋuti",
   "trad": "pour se blesser lui-même",
   "ref": "Marc 5:5",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "àbì",
+  "litt": "mettre/blessure"
  },
  {
   "mot": "do àdɔ̀mèze",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "se fâcher",
   "exemple": "Yakɔb do àdɔ̀mèze ɖo Raxɛ̀l ŋuti",
   "trad": "Jacob se mit en colère contre Rachel",
   "ref": "Genèse 30:2",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "àdɔ̀mèze"
  },
  {
   "mot": "do àɖìka",
@@ -3356,21 +3370,25 @@
  },
  {
   "mot": "do àlɔ̀",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "« donner la main » = aider",
   "exemple": "ne wòa do mi àlɔ̀",
   "trad": "et aide-nous",
   "ref": "Marc 9:22",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "àlɔ̀"
  },
  {
   "mot": "do àmà",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "produire des feuilles",
   "exemple": "funua do àmà",
   "trad": "c'était verdoyant",
   "ref": "Genèse 13:10",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "àmà"
  },
  {
   "mot": "do àmì èta na",
@@ -3383,21 +3401,25 @@
  },
  {
   "mot": "do àŋɛ̀",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "annoncer",
   "exemple": "le do … àŋɛ̀a",
   "trad": "annonçait le message",
   "ref": "Marc 1:4",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "àŋɛ̀"
  },
  {
   "mot": "do àpa",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "crier",
   "exemple": "do àpa be",
   "trad": "s'écria",
   "ref": "Genèse 20:4",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "àpa"
  },
  {
   "mot": "do àsi na",
@@ -3419,21 +3441,26 @@
  },
  {
   "mot": "do àta",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "enjamber, franchir",
   "exemple": "… mu la do àta èkpe kèawo va gbɔ …",
   "trad": "… je ne franchirai pas ces pierres pour venir …",
   "ref": "Genèse 31:52",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "àta"
  },
  {
   "mot": "do àwù",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "porter un vêtement",
   "exemple": "do àwù",
   "trad": "vêtu",
   "ref": "Marc 5:15",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "àwù",
+  "litt": "mettre/vêtement"
  },
  {
   "mot": "do àwù na",
@@ -3464,12 +3491,15 @@
  },
  {
   "mot": "do djèsìdo",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "mettre un signe",
   "exemple": "Eye Tɔhonɔ̀ do djèsìdo Kaɛ̰ ŋuti",
   "trad": "et le Seigneur mit un signe sur Caïn",
   "ref": "Genèse 4:15",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "djèsìdo",
+  "litt": "mettre/signe"
  },
  {
   "mot": "do djìdjɔɛ na",
@@ -3482,21 +3512,25 @@
  },
  {
   "mot": "do èdjì",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "prendre courage, tenir bon",
   "exemple": "vɔ̀a àmè kè la do èdjì",
   "trad": "mais celui qui tiendra bon",
   "ref": "Marc 13:13",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "èdjì"
  },
  {
   "mot": "do ègbè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "parler une langue",
   "exemple": "dona ègbè ɖèka",
   "trad": "parlait une seule langue",
   "ref": "Genèse 11:1",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "ègbè"
  },
  {
   "mot": "do ègbè àsi na",
@@ -3518,39 +3552,49 @@
  },
  {
   "mot": "do èxɔ̀",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "faire entrer dans la chambre",
   "exemple": "Ènyè ye sɔ àpe sumɔ̰via do èxɔ̀ na wò",
   "trad": "c'est moi qui ai mis ma servante dans ta chambre",
   "ref": "Genèse 16:5",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "èxɔ̀",
+  "litt": "mettre/chambre"
  },
  {
   "mot": "do èlo",
-  "cat": "expression",
-  "sens": "dire un proverbe, une parabole, dire une parabole",
+  "cat": "syntagme verbal",
+  "sens": "dire un proverbe, une parabole",
   "exemple": "èlo mà do",
   "trad": "sans parabole",
   "ref": "Marc 4:34",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "èlo"
  },
  {
   "mot": "do ènu",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "semer",
   "exemple": "Izàk do ènuwo ɖo ànyigba̰ kèa dji",
   "trad": "Isaac sema dans ce pays",
   "ref": "Genèse 26:12",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "ènu"
  },
  {
   "mot": "do èse",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "donner un ordre, une loi",
   "exemple": "Yesù do èse na wo be",
   "trad": "Jésus leur ordonna que",
   "ref": "Marc 9:9",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "èse",
+  "litt": "poser/loi"
  },
  {
   "mot": "do èse na",
@@ -3608,30 +3652,38 @@
  },
  {
   "mot": "do ŋùkpɛ̰",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "faire honte, déshonorer",
   "exemple": "ɖo wo do ŋùkpɛ̰ woa nɔ̀vi nyɔ̰nù",
   "trad": "parce qu'on avait déshonoré leur sœur",
   "ref": "Genèse 34:27",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "ŋùkpɛ̰",
+  "litt": "mettre/honte"
  },
  {
   "mot": "do ŋusɛ̰",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "fortifier, donner de la force, confirmer",
   "exemple": "le do ŋusɛ̰ ènyàa",
   "trad": "et confirmait la parole",
   "ref": "Marc 16:20",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "ŋusɛ̰",
+  "litt": "mettre/force"
  },
  {
   "mot": "do vìvìti",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "devenir sombre",
   "exemple": "èwè la do vìvìti",
   "trad": "le soleil s'obscurcira",
   "ref": "Marc 13:24",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "vìvìti"
  },
  {
   "mot": "do … àsi",
@@ -3743,21 +3795,26 @@
  },
  {
   "mot": "dɔ̰ àlɔ̰",
-  "cat": "expression",
-  "sens": "dormir, « coucher le sommeil »",
+  "cat": "syntagme verbal",
+  "sens": "dormir",
   "exemple": "dɔ̰ àlɔ̰ yì emè",
   "trad": "dorme profondément",
   "ref": "Genèse 2:21",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "dɔ̰",
+  "nom": "àlɔ̰",
+  "litt": "coucher/sommeil"
  },
  {
   "mot": "dɔ̰ ènyà",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "discuter, débattre",
   "exemple": "Wo tɔ ènyà dɔ̰dɔ̰ ku ì",
   "trad": "ils se mirent à discuter avec lui",
   "ref": "Marc 8:11",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "dɔ̰",
+  "nom": "ènyà"
  },
  {
   "mot": "dɔ̰ ku",
@@ -3797,21 +3854,27 @@
  },
  {
   "mot": "drɛ̰ àlɔ̀",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "tendre la main",
   "exemple": "Abràham drɛ̰ àlɔ̀ la sɔ kàkla",
   "trad": "Abraham tendit la main pour prendre le couteau",
   "ref": "Genèse 22:10",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "drɛ̰",
+  "nom": "àlɔ̀",
+  "litt": "tendre/main"
  },
  {
   "mot": "drɛ̰ àsi",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "tendre la main",
   "exemple": "Nɔà drɛ̰ àsi ɖoɖa",
   "trad": "Noé tendit la main au-dehors",
   "ref": "Genèse 8:9",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "drɛ̰",
+  "nom": "àsi",
+  "litt": "tendre/main"
  },
  {
   "mot": "dri",
@@ -3914,12 +3977,15 @@
  },
  {
   "mot": "ɖà ènu",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "cuisiner",
   "exemple": "Gbè ɖèka, Yakɔb le ɖà ènu",
   "trad": "un jour, Jacob faisait la cuisine",
   "ref": "Genèse 25:29",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖà",
+  "nom": "ènu",
+  "litt": "cuire/chose"
  },
  {
   "mot": "ɖe",
@@ -4211,21 +4277,26 @@
  },
  {
   "mot": "ɖè ègà",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "enlever les fers, libérer",
   "exemple": "Pilatò ne ɖè ègà Barabas bòhṵ",
   "trad": "que Pilate libère plutôt Barabbas",
   "ref": "Marc 15:11",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖè",
+  "nom": "ègà",
+  "litt": "enlever/fer"
  },
  {
   "mot": "ɖè ègbè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "donner de la voix",
   "exemple": "E ɖènà ègbè",
   "trad": "il donne des ordres",
   "ref": "Marc 1:27",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖè",
+  "nom": "ègbè"
  },
  {
   "mot": "ɖè ègbè ɖo … dji",
@@ -4247,12 +4318,14 @@
  },
  {
   "mot": "ɖè èmɔ̰",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "ouvrir le chemin, permettre, laisser un passage, un intervalle",
   "exemple": "Miabe kɔ̀dowo mu ɖè èmɔ̰ be",
   "trad": "nos coutumes ne permettent pas que",
   "ref": "Genèse 29:26",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖè",
+  "nom": "èmɔ̰"
  },
  {
   "mot": "ɖè ènyà na",
@@ -4265,21 +4338,27 @@
  },
  {
   "mot": "ɖè èsrɔ̰",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "épouser, se marier",
   "exemple": "Ne ŋusù ɖe ɖè èsrɔ̰",
   "trad": "si un homme prend femme",
   "ref": "Marc 12:19",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖè",
+  "nom": "èsrɔ̰",
+  "litt": "prendre/conjoint"
  },
  {
   "mot": "ɖè gɔ̰mè",
-  "cat": "expression",
-  "sens": "« sortir le fond » = expliquer",
+  "cat": "syntagme verbal",
+  "sens": "expliquer",
   "exemple": "ne ɖè … gɔ̰mè na yèwo",
   "trad": "de leur expliquer le sens de",
   "ref": "Marc 4:10",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖè",
+  "nom": "gɔ̰mè",
+  "litt": "extraire/fond"
  },
  {
   "mot": "ɖè kuku na",
@@ -4292,12 +4371,14 @@
  },
  {
   "mot": "ɖè ŋùku",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "lever les yeux",
   "exemple": "E ɖè ŋùku kpɔ",
   "trad": "il leva les yeux et regarda",
   "ref": "Genèse 29:2",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖè",
+  "nom": "ŋùku"
  },
  {
   "mot": "ɖè ŋùku kpɔ",
@@ -4328,12 +4409,14 @@
  },
  {
   "mot": "ɖè vudo",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "creuser un puits",
   "exemple": "be ènyè ye ɖè vudo kèa",
   "trad": "que c'est moi qui ai creusé ce puits",
   "ref": "Genèse 21:30",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖè",
+  "nom": "vudo"
  },
  {
   "mot": "ɖè yeɖokoe fiɔ",
@@ -4769,12 +4852,14 @@
  },
  {
   "mot": "ɖo àwàda",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "avoir des ailes",
   "exemple": "èla̰ zòzrowo ku èla̰ ɖo àwàdawo",
   "trad": "les animaux qui volent et les animaux qui ont des ailes",
   "ref": "Genèse 7:14",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖo",
+  "nom": "àwàda"
  },
  {
   "mot": "ɖo dji",
@@ -4787,21 +4872,26 @@
  },
  {
   "mot": "ɖo èxɔ̀",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "arriver à la maison",
   "exemple": "Ekè èwè le ɖo èxɔ̀a",
   "trad": "quand le soleil se couchait",
   "ref": "Genèse 24:62",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖo",
+  "nom": "èxɔ̀"
  },
  {
   "mot": "ɖo èkpe",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "sceller, confirmer",
   "exemple": "ma sɔ ɖo èkpe zòɖùɖu",
   "trad": "je donnerai pour sceller",
   "ref": "Genèse 9:12",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "verbe": "ɖo",
+  "nom": "èkpe",
+  "litt": "poser/pierre"
  },
  {
   "mot": "ɖo èkpe dji",
@@ -4832,12 +4922,15 @@
  },
  {
   "mot": "ɖo èto",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "prêter l'oreille, écouter, être attentif, entendre",
   "exemple": "mì ɖo èto è",
   "trad": "écoutez-le",
   "ref": "Marc 9:7",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖo",
+  "nom": "èto",
+  "litt": "poser/oreille"
  },
  {
   "mot": "ɖo èto … ŋuti",
@@ -4913,12 +5006,14 @@
  },
  {
   "mot": "ɖo nyikɔ",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "avoir un nom",
   "exemple": "ne ènu àgbèagbe kèawo woa ɖo nyikɔ",
   "trad": "et que ces êtres vivants aient le nom",
   "ref": "Genèse 2:19",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖo",
+  "nom": "nyikɔ"
  },
  {
   "mot": "ɖo nyikɔ na",
@@ -4967,21 +5062,25 @@
  },
  {
   "mot": "ɖo ŋusɛ̰",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "avoir le pouvoir, avoir de la force",
   "exemple": "ɖo ŋusɛ̰ ɖo dji wò",
   "trad": "ayant le pouvoir sur toi",
   "ref": "Genèse 3:16",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖo",
+  "nom": "ŋusɛ̰"
  },
  {
   "mot": "ɖo ŋutila̰",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "avoir un corps",
   "exemple": "ènu ɖekpekpe kè ɖo ŋutila̰",
   "trad": "tout être qui a un corps",
   "ref": "Genèse 8:17",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖo",
+  "nom": "ŋutila̰"
  },
  {
   "mot": "ɖo tèpe",
@@ -5012,12 +5111,14 @@
  },
  {
   "mot": "ɖo vɔ̰vɔ̰",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "être redoutable, « avoir de la peur »",
   "exemple": "… do àpa be: Tèpea ɖo vɔ̰vɔ̰ ŋutɔ !",
   "trad": "… il s'écria : cet endroit est redoutable !",
   "ref": "Genèse 28:17",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖo",
+  "nom": "vɔ̰vɔ̰"
  },
  {
   "mot": "ɖo (è)to",
@@ -5324,12 +5425,15 @@
  },
  {
   "mot": "ɖù àgbè",
-  "cat": "expression",
-  "sens": "« manger la vie », jouir de la vie",
+  "cat": "syntagme verbal",
+  "sens": "jouir de la vie",
   "exemple": "ne wò ɖù àgbè lè àpo sḭsḭ mè vɔ̀a",
   "trad": "après avoir joui de la vie dans ta vieillesse",
   "ref": "Genèse 15:15",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖù",
+  "nom": "àgbè",
+  "litt": "manger/vie"
  },
  {
   "mot": "ɖù àza̰",
@@ -5342,21 +5446,27 @@
  },
  {
   "mot": "ɖù ɖase",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "témoigner",
   "exemple": "ɖù àdjè ɖase so Yesù ŋuti",
   "trad": "portèrent de faux témoignages contre Jésus",
   "ref": "Marc 14:56",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖù",
+  "nom": "ɖase",
+  "litt": "manger/témoignage"
  },
  {
   "mot": "ɖù ènu",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "manger",
   "exemple": "le ɖù ènu",
   "trad": "mangeaient, prenaient un repas",
   "ref": "Marc 2:15",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖù",
+  "nom": "ènu",
+  "litt": "manger/chose"
  },
  {
   "mot": "ɖù ètsrɔ̰",
@@ -5369,21 +5479,26 @@
  },
  {
   "mot": "ɖù ètsrɔ̰nu",
-  "cat": "expression",
-  "sens": "hériter, « manger l'héritage »",
+  "cat": "syntagme verbal",
+  "sens": "hériter",
   "exemple": "… àxomè tɔ ɖèka ɖo la ɖù ètsrɔ̰nu nyè",
   "trad": "… quelqu'un de ma maison héritera de moi",
   "ref": "Genèse 15:3",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖù",
+  "nom": "ètsrɔ̰nu",
+  "litt": "manger/héritage"
  },
  {
   "mot": "ɖù èwè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "danser",
   "exemple": "tɔ èwè ɖùɖu",
   "trad": "se mit à danser",
   "ref": "Marc 6:22",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ɖù",
+  "nom": "èwè"
  },
  {
   "mot": "ɖù fìɔ̀",
@@ -5495,12 +5610,14 @@
  },
  {
   "mot": "djè àgɔ̀",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "commettre une faute",
   "exemple": "Eye wo ŋlɔ̀ àgɔ̀ kè be djè a",
   "trad": "et ils écrivirent la faute qu'il avait commise",
   "ref": "Marc 15:26",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "djè",
+  "nom": "àgɔ̀"
  },
  {
   "mot": "djè àgɔ̀ do",
@@ -5513,21 +5630,25 @@
  },
  {
   "mot": "djè ànyi",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "tomber à terre",
   "exemple": "wo djènà ànyi",
   "trad": "ils tombent",
   "ref": "Marc 4:17",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "djè",
+  "nom": "ànyi"
  },
  {
   "mot": "djè àyè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "être avisé, se méfier",
   "exemple": "Ye ŋutia, mì djè àyè",
   "trad": "c'est pourquoi, soyez sur vos gardes",
   "ref": "Marc 13:23",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "djè",
+  "nom": "àyè"
  },
  {
   "mot": "djè àyè na",
@@ -5567,21 +5688,25 @@
  },
  {
   "mot": "djè èklò",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "tomber à genoux",
   "exemple": "E na èkpovè-sɔawo djè èklò",
   "trad": "il fit agenouiller les chameaux",
   "ref": "Genèse 24:11",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "djè",
+  "nom": "èklò"
  },
  {
   "mot": "djè èmɔ̰",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "se mettre en route",
   "exemple": "Ŋusùawo djè èmɔ̰ tùtà Sodɔ̀m",
   "trad": "les hommes prirent le chemin vers Sodome",
   "ref": "Genèse 18:22",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "djè",
+  "nom": "èmɔ̰"
  },
  {
   "mot": "djè èmɔ",
@@ -5873,12 +5998,14 @@
  },
  {
   "mot": "djì èhà",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "chanter",
   "exemple": "wo djì àkpedodo be èhàwo",
   "trad": "ils chantèrent des chants d'action de grâce",
   "ref": "Marc 14:26",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "djì",
+  "nom": "èhà"
  },
  {
   "mot": "dji èmɔ",
@@ -8868,12 +8995,15 @@
  },
  {
   "mot": "fa̰ àvi",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "pleurer",
   "exemple": "le fa̰ àvi",
   "trad": "pleuraient",
   "ref": "Marc 5:38",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "fa̰",
+  "nom": "àvi",
+  "litt": "pleurer/pleurs"
  },
  {
   "mot": "fḛ̀tú",
@@ -8949,12 +9079,15 @@
  },
  {
   "mot": "fìa̰ àdjɔ̀gbè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "faire une promesse, promettre, faire un vœu",
   "exemple": "eye wò fìa̰ àdjɔ̀gbè na mù",
   "trad": "et tu m'as fait un vœu",
   "ref": "Genèse 31:13",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "fìa̰",
+  "nom": "àdjɔ̀gbè",
+  "litt": "promettre/promesse"
  },
  {
   "mot": "fìa̰ na",
@@ -10335,12 +10468,15 @@
  },
  {
   "mot": "hɛ̰ èfu",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "porter une grossesse",
   "exemple": "… na àpo àdɔ̀ bèa hɛ̰ èfu òa !",
   "trad": "… n'a pas permis que ton ventre porte une grossesse !",
   "ref": "Genèse 30:2",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "hɛ̰",
+  "nom": "èfu",
+  "litt": "porter/ventre"
  },
  {
   "mot": "hɛ̰ ènyà ku",
@@ -10804,12 +10940,15 @@
  },
  {
   "mot": "xɔ̀ àbì",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "être blessé",
   "exemple": "pò àmè kèwo xɔ̀ àbìawo wu",
   "trad": "achevèrent ceux qui avaient reçu des blessures",
   "ref": "Genèse 34:27",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "xɔ̀",
+  "nom": "àbì",
+  "litt": "recevoir/blessure"
  },
  {
   "mot": "xɔ̀ ànɔ lè … si",
@@ -10822,48 +10961,63 @@
  },
  {
   "mot": "xɔ̀ àsì",
-  "cat": "expression",
-  "sens": "avoir de la valeur, « prendre un prix », valoir cher",
+  "cat": "syntagme verbal",
+  "sens": "avoir de la valeur, valoir cher",
   "exemple": "xɔ̀ àsì ɖe",
   "trad": "qui coûtait cher",
   "ref": "Marc 14:3",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "xɔ̀",
+  "nom": "àsì",
+  "litt": "prendre/prix"
  },
  {
   "mot": "xɔ̀ ègbè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "prendre la parole, répondre",
   "exemple": "Labàn xɔ̀ ègbèa",
   "trad": "Laban prit la parole",
   "ref": "Genèse 24:50",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "xɔ̀",
+  "nom": "ègbè",
+  "litt": "prendre/parole"
  },
  {
   "mot": "xɔ̀ ènyà",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "reprendre la parole",
   "exemple": "Kè be gbà xɔ̀ ènyàa",
   "trad": "quand il reprit la parole",
   "ref": "Marc 15:12",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "verbe": "xɔ̀",
+  "nom": "ènyà",
+  "litt": "prendre/parole"
  },
  {
   "mot": "xɔ̀ èpè",
-  "cat": "expression",
-  "sens": "« recevoir des années », avoir … ans",
+  "cat": "syntagme verbal",
+  "sens": "avoir … ans",
   "exemple": "Ekè Enɔ̀k xɔ̀ èpè",
   "trad": "quand Énos eut atteint l'âge de",
   "ref": "Genèse 5:9",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "xɔ̀",
+  "nom": "èpè",
+  "litt": "recevoir/année"
  },
  {
   "mot": "xɔ̀ nyikɔ",
-  "cat": "expression",
-  "sens": "« recevoir un nom », être célèbre, recevoir le nom",
+  "cat": "syntagme verbal",
+  "sens": "être célèbre, recevoir un nom",
   "exemple": "àmè xɔ̀ nyikɔ ŋuawo",
   "trad": "ces hommes renommés",
   "ref": "Genèse 6:4",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "xɔ̀",
+  "nom": "nyikɔ",
+  "litt": "recevoir/nom"
  },
  {
   "mot": "xɔ̀ ŋùkèkè",
@@ -11272,12 +11426,14 @@
  },
  {
   "mot": "ka̰ àta̰ŋu",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "jurer",
   "exemple": "eye be ka̰ àta̰ŋu ɖo ènyà kèa dji",
   "trad": "et il jura sur cette parole",
   "ref": "Genèse 24:9",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ka̰",
+  "nom": "àta̰ŋu"
  },
  {
   "mot": "ka̰ ŋùmè na",
@@ -11416,12 +11572,15 @@
  },
  {
   "mot": "kè ènu",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "ouvrir la bouche",
   "exemple": "Vɔ̀a, wo mu kè ènu ò",
   "trad": "mais ils n'ouvrirent pas la bouche",
   "ref": "Marc 9:34",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "kè",
+  "nom": "ènu",
+  "litt": "ouvrir/bouche"
  },
  {
   "mot": "kè … be",
@@ -12163,12 +12322,15 @@
  },
  {
   "mot": "kù èdo",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "creuser un trou",
   "exemple": "eye e kù èdo ɖo Tèrebḭti kè lè …",
   "trad": "et il creusa un trou sous le térébinthe …",
   "ref": "Genèse 35:4",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "kù",
+  "nom": "èdo",
+  "litt": "creuser/trou"
  },
  {
   "mot": "ku ètsi",
@@ -12208,12 +12370,14 @@
  },
  {
   "mot": "ku ŋuzḭzḭ",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "avoir pitié",
   "exemple": "ku ŋuzḭzḭ na mi",
   "trad": "aie pitié de nous",
   "ref": "Marc 9:22",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "ku",
+  "nom": "ŋuzḭzḭ"
  },
  {
   "mot": "ku ŋuzḭzḭ na",
@@ -12352,12 +12516,15 @@
  },
  {
   "mot": "kpe èfṵ",
-  "cat": "expression",
-  "sens": "rencontrer la souffrance, endurer la peine, souffrir",
+  "cat": "syntagme verbal",
+  "sens": "souffrir, endurer la peine",
   "exemple": "bèa kpe èfṵ sùgbɔ",
   "trad": "souffre beaucoup (bèa = qu'il + kpe èfũ = rencontrer la souffrance",
   "ref": "Marc 8:31",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "kpe",
+  "nom": "èfṵ",
+  "litt": "rencontrer/souffrance"
  },
  {
   "mot": "kpe … dji",
@@ -12658,12 +12825,15 @@
  },
  {
   "mot": "kpɔ èmɔ̰",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "trouver le chemin, le moyen",
   "exemple": "bèa kpɔ èmɔ̰ lè àgbètia ŋuti",
   "trad": "il trouve le chemin de l'arbre de vie",
   "ref": "Genèse 3:22",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "kpɔ",
+  "nom": "èmɔ̰",
+  "litt": "trouver/chemin"
  },
  {
   "mot": "kpɔ èmɔ",
@@ -12676,12 +12846,15 @@
  },
  {
   "mot": "kpɔ ènu",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "voir",
   "exemple": "na ne ma gbà kpɔ ènu",
   "trad": "fais que je voie de nouveau",
   "ref": "Marc 10:51",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "kpɔ",
+  "nom": "ènu",
+  "litt": "voir/chose"
  },
  {
   "mot": "kpɔ gbèɖe",
@@ -12919,30 +13092,39 @@
  },
  {
   "mot": "le àfɔ̀",
-  "cat": "expression",
-  "sens": "saisir le pied = supplier",
+  "cat": "syntagme verbal",
+  "sens": "supplier",
   "exemple": "Mù sɔ Mawu le àfɔ̀ na wò",
   "trad": "je te supplie par Dieu",
   "ref": "Marc 5:7",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "le",
+  "nom": "àfɔ̀",
+  "litt": "saisir/pied"
  },
  {
   "mot": "lè àgbè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "être vivant",
   "exemple": "àmè kèwo lè àgbèawo",
   "trad": "ceux qui sont en vie",
   "ref": "Marc 13:30",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "lè",
+  "nom": "àgbè",
+  "litt": "être/vie"
  },
  {
   "mot": "le àlɔ̀",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "saisir la main",
   "exemple": "Vɔ̀a, Yesù le àlɔ̀ na ɛ̀",
   "trad": "mais Jésus lui prit la main",
   "ref": "Marc 9:27",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "le",
+  "nom": "àlɔ̀",
+  "litt": "saisir/main"
  },
  {
   "mot": "lè àlɔ̰ mè",
@@ -13297,12 +13479,15 @@
  },
  {
   "mot": "lɔ̰̀ àmè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "être aimable",
   "exemple": "",
   "trad": "",
   "ref": "Grammaire Ako & de Barros (1969), § 88",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "verbe": "lɔ̰̀",
+  "nom": "àmè",
+  "litt": "aimer/personne"
  },
  {
   "mot": "lɔ",
@@ -13936,12 +14121,15 @@
  },
  {
   "mot": "mlɔ̰ ànyi",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "se coucher",
   "exemple": "Wo mu kpɔ mlɔ̰ ànyi gbɔ̀xue … ò",
   "trad": "ils ne s'étaient pas encore couchés quand…",
   "ref": "Genèse 19:4",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "mlɔ̰",
+  "nom": "ànyi",
+  "litt": "se coucher/sol"
  },
  {
   "mot": "Mòabvi",
@@ -14170,21 +14358,27 @@
  },
  {
   "mot": "na àgbè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "faire vivre",
   "exemple": "… mi la na àgbè djìdjimè kè la to …",
   "trad": "… nous ferons vivre la descendance qui sortira …",
   "ref": "Genèse 19:34",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "na",
+  "nom": "àgbè",
+  "litt": "donner/vie"
  },
  {
   "mot": "na ànɔ",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "allaiter",
   "exemple": "Dèborà, nyɔ̰nù kè na ànɔ Rebekà vifɛ̰mèa ku",
   "trad": "Débora, la femme qui avait allaité Rébecca dans son enfance",
   "ref": "Genèse 35:8",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "verbe": "na",
+  "nom": "ànɔ",
+  "litt": "donner/sein"
  },
  {
   "mot": "na ànɔsi",
@@ -14215,21 +14409,27 @@
  },
  {
   "mot": "na ègbè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "permettre, autoriser",
   "exemple": "e na ègbè Yozɛ̀f",
   "trad": "il donna la permission à Joseph",
   "ref": "Marc 15:45",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "verbe": "na",
+  "nom": "ègbè",
+  "litt": "donner/parole"
  },
  {
   "mot": "na èmɔ̰",
-  "cat": "expression",
-  "sens": "« donner le chemin », laisser, permettre, donner le chemin, ouvrir le chemin",
+  "cat": "syntagme verbal",
+  "sens": "laisser, permettre, ouvrir le chemin",
   "exemple": "ànyigba̰ la na mì èmɔ̰",
   "trad": "le pays vous sera ouvert",
   "ref": "Genèse 34:10",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "na",
+  "nom": "èmɔ̰",
+  "litt": "donner/chemin"
  },
  {
   "mot": "na èmɔ",
@@ -14530,21 +14730,27 @@
  },
  {
   "mot": "nɔ̀ àgbè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "vivre, être en vie",
   "exemple": "Ekè Adàm nɔ̀ àgbè",
   "trad": "quand Adam eut vécu",
   "ref": "Genèse 5:3",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "nɔ̀",
+  "nom": "àgbè",
+  "litt": "être/vie"
  },
  {
   "mot": "nɔ̀ ànyi",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "rester, demeurer, vivre, être assis, s'asseoir",
   "exemple": "nɔ̀ ànyi",
   "trad": "se trouver",
   "ref": "Marc 2:6",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "nɔ̀",
+  "nom": "ànyi",
+  "litt": "rester/sol"
  },
  {
   "mot": "nɔ̀ èdu",
@@ -15930,21 +16136,25 @@
  },
  {
   "mot": "pu dù",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "courir",
   "exemple": "ɖèkadjɛ ɖe pu dù va kpɔ ɛ̀",
   "trad": "un jeune homme vint en courant le voir",
   "ref": "Marc 10:17",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "verbe": "pu",
+  "nom": "dù"
  },
  {
   "mot": "pu èzò",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "se chauffer au feu",
   "exemple": "le pu èzò",
   "trad": "en se chauffant au feu",
   "ref": "Marc 14:54",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "pu",
+  "nom": "èzò"
  },
  {
   "mot": "sà",
@@ -16069,21 +16279,27 @@
  },
  {
   "mot": "sè gɔ̰mè",
-  "cat": "expression",
-  "sens": "« entendre le sens » = comprendre",
+  "cat": "syntagme verbal",
+  "sens": "comprendre",
   "exemple": "wo teŋu sè e gɔ̰mè",
   "trad": "ils pouvaient la comprendre",
   "ref": "Marc 4:33",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "sè",
+  "nom": "gɔ̰mè",
+  "litt": "entendre/sens"
  },
  {
   "mot": "sè veve",
-  "cat": "expression",
-  "sens": "sentir la douleur, souffrir, « entendre la douleur »",
+  "cat": "syntagme verbal",
+  "sens": "souffrir, sentir la douleur",
   "exemple": "E la gbà sè veve tsa̰",
   "trad": "il souffrira aussi des peines",
   "ref": "Marc 10:30",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "sè",
+  "nom": "veve",
+  "litt": "sentir/douleur"
  },
  {
   "mot": "sè … be ègbè",
@@ -16357,12 +16573,14 @@
  },
  {
   "mot": "sì àmì",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "oindre",
   "exemple": "E djèŋùkɔ̀ sì àmì na ŋutila̰ nyè",
   "trad": "elle a d'avance parfumé mon corps",
   "ref": "Marc 14:8",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "sì",
+  "nom": "àmì"
  },
  {
   "mot": "sì àmì na",
@@ -16420,12 +16638,15 @@
  },
  {
   "mot": "sò àxue",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "s'établir, habiter, bâtir sa maison, s'installer, établir sa demeure",
   "exemple": "sò àxue ɖo funu",
   "trad": "pour s'y établir",
   "ref": "Genèse 12:10",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "sò",
+  "nom": "àxue",
+  "litt": "bâtir/maison"
  },
  {
   "mot": "sò djɔ̀djɔɛ",
@@ -16447,21 +16668,27 @@
  },
  {
   "mot": "sò ènyà",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "trancher une affaire, juger, trancher",
   "exemple": "eye lè èza̰ ɖe mèa e sò ènyà",
   "trad": "et la nuit dernière il a tranché",
   "ref": "Genèse 31:42",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "sò",
+  "nom": "ènyà",
+  "litt": "couper/affaire"
  },
  {
   "mot": "sò èvo",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "circoncire",
   "exemple": "la sò èvo",
   "trad": "sera circoncis",
   "ref": "Genèse 17:12",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "sò",
+  "nom": "èvo",
+  "litt": "couper/prépuce"
  },
  {
   "mot": "so e ŋuti",
@@ -16492,12 +16719,15 @@
  },
  {
   "mot": "sò kɔpe",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "fonder un village",
   "exemple": "yì sò kɔpe ɖo Geràr be bàlìmè",
   "trad": "et alla établir un campement dans la vallée de Guérar",
   "ref": "Genèse 26:17",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "sò",
+  "nom": "kɔpe",
+  "litt": "fonder/village"
  },
  {
   "mot": "sò … dòmè",
@@ -16627,12 +16857,15 @@
  },
  {
   "mot": "sɔ nyikɔ",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "prendre un nom",
   "exemple": "Mì na mia sɔ nyikɔ ɖèka",
   "trad": "faisons-nous un nom",
   "ref": "Genèse 11:4",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "sɔ",
+  "nom": "nyikɔ",
+  "litt": "prendre/nom"
  },
  {
   "mot": "sɔ savɔ",
@@ -17356,12 +17589,15 @@
  },
  {
   "mot": "to èfu",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "avoir des poils",
   "exemple": "nyè ya nyè mu to èfu ò",
   "trad": "moi, je n'ai pas de poils",
   "ref": "Genèse 27:11",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "to",
+  "nom": "èfu",
+  "litt": "pousser/poil"
  },
  {
   "mot": "to e dji",
@@ -17599,12 +17835,15 @@
  },
  {
   "mot": "tɔ àsi",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "toucher, mettre la main",
   "exemple": "tɔ ɛ̀ àsi",
   "trad": "le toucha",
   "ref": "Marc 1:41",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "tɔ",
+  "nom": "àsi",
+  "litt": "toucher/main"
  },
  {
   "mot": "tɔ̀ djɔ̀",
@@ -17635,12 +17874,14 @@
  },
  {
   "mot": "tɔ èzò",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "mettre le feu, brûler",
   "exemple": "vɔsa kè wo tɔna èzòa",
   "trad": "les sacrifices qu'on brûle au feu",
   "ref": "Marc 12:33",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "tɔ",
+  "nom": "èzò"
  },
  {
   "mot": "tɔ̀ nyè",
@@ -17968,12 +18209,14 @@
  },
  {
   "mot": "tù ànyi",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "poser à terre",
   "exemple": "kpɔɖa wo sɔ àtsrɔɛ ɖe tù ànyi",
   "trad": "voici, une échelle était posée sur la terre",
   "ref": "Genèse 28:12",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "tù",
+  "nom": "ànyi"
  },
  {
   "mot": "tu èkà",
@@ -17995,12 +18238,15 @@
  },
  {
   "mot": "tu èta̰",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "cracher",
   "exemple": "gbà tu èta̰ kɔ̀ ɖo e ŋuti",
   "trad": "et crachèrent aussi sur lui",
   "ref": "Marc 15:19",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "tu",
+  "nom": "èta̰",
+  "litt": "cracher/salive"
  },
  {
   "mot": "tu sì na",
@@ -18076,12 +18322,15 @@
  },
  {
   "mot": "tsi àgbè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "rester en vie, survivre",
   "exemple": "eye ma gbà tsi àgbè ɖo ŋuti wò",
   "trad": "et que je reste en vie grâce à toi",
   "ref": "Genèse 12:13",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "tsi",
+  "nom": "àgbè",
+  "litt": "rester/vie"
  },
  {
   "mot": "tsi èwì",
@@ -19012,12 +19261,15 @@
  },
  {
   "mot": "wɔ̀ àhùa",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "faire la guerre",
   "exemple": "àlo wo le wɔ̀ àhùa lè àfi ɖe a",
   "trad": "ou qu'on fait la guerre quelque part",
   "ref": "Marc 13:7",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "wɔ̀",
+  "nom": "àhùa",
+  "litt": "faire/guerre"
  },
  {
   "mot": "wɔ̀ àhùa ku",
@@ -19030,30 +19282,39 @@
  },
  {
   "mot": "wɔ̀ àmè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "être gentil",
   "exemple": "Kofí wɔ̀ àmè.",
   "trad": "Kofi est gentil.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "verbe": "wɔ̀",
+  "nom": "àmè",
+  "litt": "faire/personne"
  },
  {
   "mot": "wɔ̀ àvṵ",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "lutter, combattre",
   "exemple": "Ŋusù ɖe wɔ̀ àvṵ kudo è",
   "trad": "un homme lutta avec lui",
   "ref": "Genèse 32:25",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "wɔ̀",
+  "nom": "àvṵ",
+  "litt": "faire/lutte"
  },
  {
   "mot": "wɔ̀ àyè",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "ruser, tromper, user de ruse",
   "exemple": "wɔ̀ àyè sɔ le Yesù",
   "trad": "arrêter Jésus par ruse",
   "ref": "Marc 14:1",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "wɔ̀",
+  "nom": "àyè",
+  "litt": "faire/ruse"
  },
  {
   "mot": "wɔ bèa",
@@ -19066,12 +19327,15 @@
  },
  {
   "mot": "wɔ̀ ɖoɖo",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "s'organiser, se disposer",
   "exemple": "Wo wɔ̀ ɖoɖo sɔ wɔ̀ àhùa ku wo",
   "trad": "ils se rangèrent en ordre de bataille pour leur faire la guerre",
   "ref": "Genèse 14:8",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "wɔ̀",
+  "nom": "ɖoɖo",
+  "litt": "faire/ordre"
  },
  {
   "mot": "wɔ̀ ɖo … dji",
@@ -19093,12 +19357,15 @@
  },
  {
   "mot": "wɔ̀ ètsɔ",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "faire les funérailles, le deuil",
   "exemple": "Abràham va la wɔ̀ ètsɔ na Sarà",
   "trad": "Abraham vint faire le deuil de Sara",
   "ref": "Genèse 23:2",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "wɔ̀",
+  "nom": "ètsɔ",
+  "litt": "faire/deuil"
  },
  {
   "mot": "wɔ̀ kɔ́",
@@ -19120,12 +19387,15 @@
  },
  {
   "mot": "wɔ̀ ŋùda̰",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "être étonnant",
   "exemple": "eye e wɔ̀ ŋùda̰ lè mìabe ŋùmè",
   "trad": "et c'est étonnant à nos yeux",
   "ref": "Marc 12:11",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "wɔ̀",
+  "nom": "ŋùda̰",
+  "litt": "faire/étonnement"
  },
  {
   "mot": "wɔ̀ ŋùda̰ na",
@@ -19138,12 +19408,15 @@
  },
  {
   "mot": "wɔ̀ ŋúsù",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "être courageux",
   "exemple": "Kofí wɔ̀ ŋúsù.",
   "trad": "Kofi a été courageux.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "verbe": "wɔ̀",
+  "nom": "ŋúsù",
+  "litt": "faire/homme"
  },
  {
   "mot": "wɔ̀ sì",
@@ -19237,12 +19510,15 @@
  },
  {
   "mot": "wu ènu",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "semer",
   "exemple": "la yì wu ènu",
   "trad": "pour aller semer",
   "ref": "Marc 4:3",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "wu",
+  "nom": "ènu",
+  "litt": "semer/chose"
  },
  {
   "mot": "wu … nu",
@@ -19552,12 +19828,15 @@
  },
  {
   "mot": "yì èdji",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "aller en haut",
   "exemple": "àtia yìnà èdji",
   "trad": "l'arbre grandit",
   "ref": "Marc 4:32",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "yì",
+  "nom": "èdji",
+  "litt": "aller/haut"
  },
  {
   "mot": "yì emè",
@@ -19984,12 +20263,15 @@
  },
  {
   "mot": "zɔ̰ àzɔ̰lì",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "faire route",
   "exemple": "E zɔ̰ àzɔ̰lì ŋùkèkè adrɛ̰",
   "trad": "il marcha sept jours",
   "ref": "Genèse 31:23",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "zɔ̰",
+  "nom": "àzɔ̰lì",
+  "litt": "marcher/marche"
  },
  {
   "mot": "zɔ̰ ɖo",
