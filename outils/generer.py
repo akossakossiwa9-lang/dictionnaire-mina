@@ -28,15 +28,25 @@ ordre = [l for l in ALPHA if l in groupes]
 maj = lambda l: l[:1].upper() + l[1:]
 def entree(m):
     c, l = abrev(m["cat"]) if m.get("cat") else ("", "")
+    acc = m.get("acceptions") or [{"sens": m["sens"], "exemples": [{"mina": m["exemple"], "trad": m.get("trad"), "ref": m.get("ref")}] if m.get("exemple") else []}]
     s = f'<div class="entree"><span class="mot">{e(m["mot"])}</span>'
-    if c: s += f' <abbr class="cat" title="{e(l)}" data-long="{e(l)}">{e(c)}</abbr>'
+    if c: s += f' · <abbr class="cat" title="{e(l)}" data-long="{e(l)}">{e(c)}</abbr>'
     if m["statut"] == "confirmé": s += ' <span class="badge">confirmé</span>'
     elif m["statut"] == "proposé": s += ' <span class="badge prop">proposé</span>'
-    s += f' <span class="sens">: {e(m["sens"])}</span>'
-    if not m.get("exemple"): return s + f'<div class="ex">Source : {e(m["ref"])}</div></div>'
-    s += f'<div class="ex"><i>{e(m["exemple"])}</i>'
-    if m.get("trad"): s += f' <span class="trad">« {e(m["trad"])} »</span>'
-    return s + (f' — {e(m["ref"])}' if m.get("ref") else "") + '</div></div>'
+    for i, a in enumerate(acc, 1):
+        s += '<div class="sens">' + (f'<b>{i}</b> ' if len(acc) > 1 else "") + e(a["sens"])
+        if a.get("var"): s += f' <span class="var">(var. {e(a["var"])})</span>'
+        s += '</div>'
+        if a["exemples"]:
+            s += '<ul class="ex">'
+            for x in a["exemples"]:
+                s += f'<li><i>{e(x["mina"])}</i>'
+                if x.get("trad"): s += f' <span class="trad">{e(x["trad"])}</span>'
+                if x.get("ref"): s += f' <span class="ref">{e(x["ref"])}</span>'
+                s += '</li>'
+            s += '</ul>'
+    if not any(a["exemples"] for a in acc): s += f'<div class="ref">Source : {e(m["ref"])}</div>'
+    return s + '</div>'
 liste = "".join(f'<h2 id="l-{l}">{maj(l)}</h2>' + "".join(entree(m) for m in groupes[l]) for l in ordre)
 boutons = "".join(f'<a href="#l-{l}">{maj(l)}</a>' for l in ordre)
 n = len(mots); nb = f"{n:,}".replace(",", " ")

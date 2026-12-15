@@ -14,6 +14,7 @@ Site : https://akossakossiwa9-lang.github.io/dictionnaire-mina/
 ## Fichiers
 - `docs/index.html` : la page (recherche mina / français, tri alphabétique).
 - `docs/mots.json` : les entrées. Une entrée = `mot`, `cat`, `sens`, `exemple`, `trad` (traduction française de l'exemple, tirée de l'alignement), `ref`, `statut`.
+- Mot à plusieurs sens ou à plusieurs exemples : champ facultatif `acceptions`, une liste de `{ "sens", "var" (facultatif), "exemples": [{ "mina", "trad", "ref" }] }`. La page numérote les sens et range chaque exemple sous le sien. `sens` garde tous les sens (pour la recherche). Homographes d'origine différente (ex. *èto* montagne / *èto* oreille) : une entrée chacun.
 
 ## Mettre à jour le site
 - Après chaque modification de `docs/mots.json`, lancer `python3 outils/generer.py` : il écrit les mots directement dans `docs/index.html` (pour que Google les lise), met à jour le nombre de mots et `docs/sitemap.xml`.

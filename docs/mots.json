@@ -33,7 +33,24 @@
   "exemple": "Ɛ̰ɛ, mù wù àmè ɖo àpe àbì tèpe",
   "trad": "oui, j'ai tué un homme pour ma blessure",
   "ref": "Genèse 4:23",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "plaie, blessure",
+    "exemples": [
+     {
+      "mina": "Ɛ̰ɛ, mù wù àmè ɖo àpe àbì tèpe",
+      "trad": "oui, j'ai tué un homme pour ma blessure",
+      "ref": "Genèse 4:23"
+     },
+     {
+      "mina": "pò àmè kèwo xɔ̀ àbìawo wu",
+      "trad": "achevèrent ceux qui avaient reçu des blessures",
+      "ref": "Genèse 34:27"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àbɔ̌",
@@ -42,7 +59,38 @@
   "exemple": "àbɔmètiawo be èkusɛ̰sɛ̰",
   "trad": "les fruits des arbres du jardin",
   "ref": "Genèse 3:1",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jardin",
+    "exemples": [
+     {
+      "mina": "àbɔmètiawo be èkusɛ̰sɛ̰",
+      "trad": "les fruits des arbres du jardin",
+      "ref": "Genèse 3:1"
+     }
+    ]
+   },
+   {
+    "sens": "bras",
+    "exemples": []
+   },
+   {
+    "sens": "coudée",
+    "exemples": [
+     {
+      "mina": "eye e la dà èsì àbɔ ɖèka",
+      "trad": "et elle laissera un espace d'une coudée",
+      "ref": "Genèse 6:16"
+     },
+     {
+      "mina": "ɖo èsìa kɔkɔ yì dji àbɔ woeàtɔ̰",
+      "trad": "car l'eau s'éleva de quinze coudées",
+      "ref": "Genèse 7:20"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àbɔ̀bɔ́",
@@ -519,7 +567,38 @@
   "exemple": "ɖo àgba̰ gbɛdjɛ mè",
   "trad": "sur un plat",
   "ref": "Marc 6:25",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "plat",
+    "exemples": [
+     {
+      "mina": "ɖo àgba̰ gbɛdjɛ mè",
+      "trad": "sur un plat",
+      "ref": "Marc 6:25"
+     },
+     {
+      "mina": "kè lè do àsi àgba̰ mè ku mùa ye",
+      "trad": "c'est celui qui met la main dans le plat avec moi",
+      "ref": "Marc 14:20"
+     }
+    ]
+   },
+   {
+    "sens": "mesure",
+    "exemples": [
+     {
+      "mina": "Kù èwɔ tɔ̀tɔ àgba̰ ètɔ̰",
+      "trad": "prends trois mesures de farine fine",
+      "ref": "Genèse 18:6"
+     }
+    ]
+   },
+   {
+    "sens": "charge",
+    "exemples": []
+   }
+  ]
  },
  {
   "mot": "àgbàgba djèdje",
@@ -2319,7 +2398,43 @@
   "exemple": "ne àza̰wo",
   "trad": "pour les fêtes",
   "ref": "Genèse 1:14",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fête",
+    "exemples": [
+     {
+      "mina": "ne àza̰wo",
+      "trad": "pour les fêtes",
+      "ref": "Genèse 1:14"
+     },
+     {
+      "mina": "Abràham ɖù àza̰ ga̰ ɖe",
+      "trad": "Abraham fit une grande fête",
+      "ref": "Genèse 21:8"
+     }
+    ]
+   },
+   {
+    "sens": "jour",
+    "exemples": [
+     {
+      "mina": "Lè àza̰ ŋuawo djia",
+      "trad": "en ces jours-là",
+      "ref": "Marc 1:9"
+     },
+     {
+      "mina": "àza̰ vi ɖe kpò",
+      "trad": "quelques jours seulement",
+      "ref": "Marc 4:17"
+     }
+    ]
+   },
+   {
+    "sens": "délai",
+    "exemples": []
+   }
+  ]
  },
  {
   "mot": "àzǎ̰gbè",
@@ -5082,7 +5197,49 @@
   "exemple": "Herod le ɖù yebe djìgbèza̰",
   "trad": "Hérode fêtait son anniversaire",
   "ref": "Marc 6:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "manger",
+    "exemples": [
+     {
+      "mina": "Àséá ɖù àfḭ̀ ɖé.",
+      "trad": "Le chat a mangé une souris.",
+      "ref": ""
+     },
+     {
+      "mina": "Na ne ɖèviwo woa ɖù ènu ɖɔpò",
+      "trad": "laisse les enfants manger à satiété",
+      "ref": "Marc 7:27"
+     }
+    ]
+   },
+   {
+    "sens": "mordre",
+    "exemples": [
+     {
+      "mina": "eye wò la ɖù àfɔ̀kpodji na ɛ̀",
+      "trad": "et tu lui mordras le talon",
+      "ref": "Genèse 3:15"
+     }
+    ]
+   },
+   {
+    "sens": "fêter, célébrer",
+    "exemples": [
+     {
+      "mina": "Herod le ɖù yebe djìgbèza̰",
+      "trad": "Hérode fêtait son anniversaire",
+      "ref": "Marc 6:21"
+     },
+     {
+      "mina": "Abràham ɖù àza̰ ga̰ ɖe",
+      "trad": "Abraham fit une grande fête",
+      "ref": "Genèse 21:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖùɖǔ",
@@ -7940,11 +8097,54 @@
  {
   "mot": "èto",
   "cat": "nom",
-  "sens": "montagne, colline, oreille",
+  "sens": "montagne, colline",
+  "exemple": "eye e sò àxue ɖo èto mè",
+  "trad": "et il s'installa dans la montagne",
+  "ref": "Genèse 19:30",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "montagne, colline",
+    "exemples": [
+     {
+      "mina": "eye e sò àxue ɖo èto mè",
+      "trad": "et il s'installa dans la montagne",
+      "ref": "Genèse 19:30"
+     },
+     {
+      "mina": "ètowo be àɖɔ̀mèwo ze",
+      "trad": "les sommets des montagnes apparurent",
+      "ref": "Genèse 8:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èto",
+  "cat": "nom",
+  "sens": "oreille",
   "exemple": "ètokunɔ̀ ɖe",
   "trad": "un sourd",
   "ref": "Marc 7:32",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "oreille",
+    "exemples": [
+     {
+      "mina": "èto sènu",
+      "trad": "des oreilles pour entendre",
+      "ref": "Marc 4:23"
+     },
+     {
+      "mina": "Eye sumɔ̰viawo pò èto mè na ɛ̀",
+      "trad": "et les serviteurs le giflèrent",
+      "ref": "Marc 14:65"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ètó",
@@ -10536,7 +10736,44 @@
   "exemple": "wo xɔ̀nà ɛ̀",
   "trad": "ils la reçoivent",
   "ref": "Marc 4:16",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "recevoir",
+    "exemples": [
+     {
+      "mina": "Kofí xɔ̀ yébè fḛ̀tú.",
+      "trad": "Kofi a reçu son salaire.",
+      "ref": ""
+     },
+     {
+      "mina": "wo xɔ̀nà ɛ̀",
+      "trad": "ils la reçoivent",
+      "ref": "Marc 4:16"
+     }
+    ]
+   },
+   {
+    "sens": "prendre, saisir, envahir",
+    "exemples": [
+     {
+      "mina": "Àpo djìdjimèviwo la xɔ̀ woabe èkɛ̰tɔwo be èdù",
+      "trad": "tes descendants prendront les villes de leurs ennemis",
+      "ref": "Genèse 22:17"
+     }
+    ]
+   },
+   {
+    "sens": "valoir",
+    "exemples": [
+     {
+      "mina": "xɔ̀ àsì ɖe",
+      "trad": "qui coûtait cher",
+      "ref": "Marc 14:3"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "xɔ",
@@ -15495,7 +15732,48 @@
   "exemple": "wo pò è",
   "trad": "ils le battirent",
   "ref": "Marc 12:3",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "battre, frapper",
+    "exemples": [
+     {
+      "mina": "wo pò è",
+      "trad": "ils le battirent",
+      "ref": "Marc 12:3"
+     },
+     {
+      "mina": "Wo sɔ àpla pò èta na ɛ̀",
+      "trad": "ils le frappèrent à la tête avec un roseau",
+      "ref": "Marc 15:19"
+     }
+    ]
+   },
+   {
+    "sens": "jouer (d'un instrument)",
+    "exemples": [
+     {
+      "mina": "nɔ pò àsihṵvi kudo kàsa̰ŋùgu",
+      "trad": "en jouant du tambourin et de la lyre",
+      "ref": "Genèse 31:27"
+     }
+    ]
+   },
+   {
+    "sens": "parler (avec nupo)",
+    "exemples": [
+     {
+      "mina": "lè gbè kè gbè Mawu pò nupo ku …",
+      "trad": "le jour même où Dieu parla avec …",
+      "ref": "Genèse 17:23"
+     }
+    ]
+   },
+   {
+    "sens": "souffler",
+    "exemples": []
+   }
+  ]
  },
  {
   "mot": "pòdo",
@@ -15765,7 +16043,29 @@
   "exemple": "Kofí nyí àmè sḛ́sḛ́.",
   "trad": "Kofi est un homme fort.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "être fort",
+    "exemples": [
+     {
+      "mina": "Kofí nyí àmè sḛ́sḛ́.",
+      "trad": "Kofi est un homme fort.",
+      "ref": ""
+     }
+    ]
+   },
+   {
+    "sens": "être dur, être difficile",
+    "exemples": [
+     {
+      "mina": "Núkpákpláá sḛ́sḛ́.",
+      "trad": "La leçon est difficile.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sè gɔ̰mè",
