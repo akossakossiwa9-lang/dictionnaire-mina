@@ -69,11 +69,13 @@
       "trad": "les fruits des arbres du jardin",
       "ref": "Genèse 3:1"
      }
-    ]
+    ],
+    "var": "àbɔ́"
    },
    {
     "sens": "bras",
-    "exemples": []
+    "exemples": [],
+    "var": "àbɔ́"
    },
    {
     "sens": "coudée",
@@ -473,7 +475,7 @@
  {
   "mot": "àfɔ̀kpa",
   "cat": "nom",
-  "sens": "sandale",
+  "sens": "chaussure, sandale",
   "exemple": "àfɔ̀kpa be èkà ɖekpe ŋutɔ tsa̰",
   "trad": "ni même une lanière de sandale",
   "ref": "Genèse 14:23",
@@ -1705,7 +1707,20 @@
   "exemple": "Ào ɖe! Èsrɔ̰ wò Sarà la djì ŋusùvi",
   "trad": "non ! Ta femme Sara t'enfantera un fils",
   "ref": "Genèse 17:19",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "non",
+    "var": "àwò",
+    "exemples": [
+     {
+      "mina": "Ào ɖe! Èsrɔ̰ wò Sarà la djì ŋusùvi",
+      "trad": "non ! Ta femme Sara t'enfantera un fils",
+      "ref": "Genèse 17:19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àpa",
@@ -7765,7 +7780,20 @@
   "exemple": "ekèawo ye la nyi mìabe ènuɖùɖu",
   "trad": "ce sont eux qui seront votre nourriture",
   "ref": "Genèse 1:29",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "nourriture",
+    "exemples": [
+     {
+      "mina": "ekèawo ye la nyi mìabe ènuɖùɖu",
+      "trad": "ce sont eux qui seront votre nourriture",
+      "ref": "Genèse 1:29"
+     }
+    ],
+    "var": "núɖùɖù"
+   }
+  ]
  },
  {
   "mot": "ènuɖùpe",
@@ -8456,7 +8484,20 @@
   "exemple": "Ètú lè Kofí sí.",
   "trad": "Kofi a un fusil.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "fusil",
+    "exemples": [
+     {
+      "mina": "Ètú lè Kofí sí.",
+      "trad": "Kofi a un fusil.",
+      "ref": ""
+     }
+    ],
+    "var": "ètsú"
+   }
+  ]
  },
  {
   "mot": "ètsi",
@@ -12069,11 +12110,27 @@
  {
   "mot": "Kɔ̀síɖá",
   "cat": "nom",
-  "sens": "dimanche",
+  "sens": "dimanche, semaine",
   "exemple": "Mǎvá Kɔ̀síɖá.",
   "trad": "Je viendrai dimanche.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "dimanche",
+    "exemples": [
+     {
+      "mina": "Mǎvá Kɔ̀síɖá.",
+      "trad": "Je viendrai dimanche.",
+      "ref": ""
+     }
+    ]
+   },
+   {
+    "sens": "semaine",
+    "exemples": []
+   }
+  ]
  },
  {
   "mot": "kɔ̀sɔ̀kɔsɔ",
@@ -16211,7 +16268,20 @@
   "ref": "Marc 10:17",
   "statut": "confirmé",
   "verbe": "pu",
-  "nom": "dù"
+  "nom": "dù",
+  "acceptions": [
+   {
+    "sens": "courir",
+    "exemples": [
+     {
+      "mina": "ɖèkadjɛ ɖe pu dù va kpɔ ɛ̀",
+      "trad": "un jeune homme vint en courant le voir",
+      "ref": "Marc 10:17"
+     }
+    ],
+    "var": "púdjù"
+   }
+  ]
  },
  {
   "mot": "pu èzò",
@@ -18177,7 +18247,20 @@
   "exemple": "e tu èta̰",
   "trad": "il cracha",
   "ref": "Marc 7:33",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fermer, boucher, cracher, délier, rejeter",
+    "exemples": [
+     {
+      "mina": "e tu èta̰",
+      "trad": "il cracha",
+      "ref": "Marc 7:33"
+     }
+    ],
+    "var": "tsú"
+   }
+  ]
  },
  {
   "mot": "tù",
@@ -18186,7 +18269,20 @@
   "exemple": "kè àgbètɔwo tùa",
   "trad": "que les hommes ont construit",
   "ref": "Marc 14:58",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "construire, dresser, monter, s'élever, bâtir",
+    "exemples": [
+     {
+      "mina": "kè àgbètɔwo tùa",
+      "trad": "que les hommes ont construit",
+      "ref": "Marc 14:58"
+     }
+    ],
+    "var": "tsù"
+   }
+  ]
  },
  {
   "mot": "tùgù",
@@ -18204,7 +18300,20 @@
   "exemple": "Tùgbɛ̀djɛwo be tùgbɛ̀djɛ",
   "trad": "la plus belle des belles",
   "ref": "Cantique des cantiques 5:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "belle, jeune fille",
+    "exemples": [
+     {
+      "mina": "Tùgbɛ̀djɛwo be tùgbɛ̀djɛ",
+      "trad": "la plus belle des belles",
+      "ref": "Cantique des cantiques 5:9"
+     }
+    ],
+    "var": "tsùgbɛ̀djɛ́"
+   }
+  ]
  },
  {
   "mot": "tùgbɛ̀djɛvi",
@@ -18249,7 +18358,20 @@
   "exemple": "Mù la tutu",
   "trad": "j'effacerai, je balaierai",
   "ref": "Genèse 6:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "effacer, essuyer",
+    "exemples": [
+     {
+      "mina": "Mù la tutu",
+      "trad": "j'effacerai, je balaierai",
+      "ref": "Genèse 6:7"
+     }
+    ],
+    "var": "tsùtsù"
+   }
+  ]
  },
  {
   "mot": "tùtù",
@@ -18258,7 +18380,20 @@
   "exemple": "ye gbɔ̰gbɔ̰ vuɛ̰ a tùtùnà ɛ̀",
   "trad": "que l'esprit mauvais le pousse",
   "ref": "Marc 9:22",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pousser",
+    "exemples": [
+     {
+      "mina": "ye gbɔ̰gbɔ̰ vuɛ̰ a tùtùnà ɛ̀",
+      "trad": "que l'esprit mauvais le pousse",
+      "ref": "Marc 9:22"
+     }
+    ],
+    "var": "tsùtsù"
+   }
+  ]
  },
  {
   "mot": "tututu",
@@ -20437,5 +20572,855 @@
   "trad": "les notables de Galilée",
   "ref": "Marc 6:21",
   "statut": "attesté"
+ },
+ {
+  "mot": "pìpà̰",
+  "cat": "nom",
+  "sens": "train",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àyàmèhṵ́",
+  "cat": "nom",
+  "sens": "avion",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "kěké",
+  "cat": "nom",
+  "sens": "bicyclette",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àtáyà",
+  "cat": "nom",
+  "sens": "pneu",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àhànùpé",
+  "cat": "nom",
+  "sens": "bar",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "núsàpé",
+  "cat": "nom",
+  "sens": "magasin",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "kɔ̰́djí",
+  "cat": "nom",
+  "sens": "hôpital",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "tsɔ́tsì",
+  "cat": "nom",
+  "sens": "église",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àsìmè",
+  "cat": "nom",
+  "sens": "marché",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "màmà",
+  "cat": "nom",
+  "sens": "grand-mère",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "èfìɔ́srɔ̰̀",
+  "cat": "nom",
+  "sens": "reine",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àmèsḭ̀sḭ̀",
+  "cat": "nom",
+  "sens": "adulte",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "vǐblétɔ́",
+  "cat": "nom",
+  "sens": "joueur",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "vǐblèblè",
+  "cat": "nom",
+  "sens": "jeu",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "sùkùlùví",
+  "cat": "nom",
+  "sens": "élève, étudiant",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "tsîtsà",
+  "cat": "nom",
+  "sens": "enseignant",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "ɖɔ́kítà",
+  "cat": "nom",
+  "sens": "médecin",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "dɔ̀létɔ́",
+  "cat": "nom",
+  "sens": "patient, malade",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "fàdà",
+  "cat": "nom",
+  "sens": "prêtre",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "sɔ́djà",
+  "cat": "nom",
+  "sens": "soldat",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "djìpó",
+  "cat": "nom",
+  "sens": "paradis",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "zòmàvɔ̀",
+  "cat": "nom",
+  "sens": "enfer",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "èfɛ̰̀",
+  "cat": "nom",
+  "sens": "dette",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "srɔ̰̀ɖèɖè",
+  "cat": "nom",
+  "sens": "mariage",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àmèwùwù",
+  "cat": "nom",
+  "sens": "meurtre",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "bɔ́lù",
+  "cat": "nom",
+  "sens": "balle, ballon",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "fìm̀",
+  "cat": "nom",
+  "sens": "film",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "èhàdjǐdjì",
+  "cat": "nom",
+  "sens": "chanson, chant",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àhà vévé",
+  "cat": "nom",
+  "sens": "bière",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "nyìnɔ́sí",
+  "cat": "nom",
+  "sens": "lait",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "gàtò",
+  "cat": "nom",
+  "sens": "gâteau",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "klǒklò",
+  "cat": "nom",
+  "sens": "poulet",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àkɔ̀ɖú",
+  "cat": "nom",
+  "sens": "banane",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "ŋ̀tí",
+  "cat": "nom",
+  "sens": "orange (fruit)",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "ŋ̀tísì",
+  "cat": "nom",
+  "sens": "citron",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "gàtí",
+  "cat": "nom",
+  "sens": "cuillère",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "gáfò",
+  "cat": "nom",
+  "sens": "fourchette",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "súklè",
+  "cat": "nom",
+  "sens": "sucre",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àbàtí",
+  "cat": "nom",
+  "sens": "lit",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "xɔ́gá̰mè",
+  "cat": "nom",
+  "sens": "chambre à coucher",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "sìlèpé",
+  "cat": "nom",
+  "sens": "salle de bain",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "sáflɛ̀",
+  "cat": "nom",
+  "sens": "clé",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àlɔ̀gàví",
+  "cat": "nom",
+  "sens": "bague",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "nùtó",
+  "cat": "nom",
+  "sens": "lèvre",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àfɔ̀ví",
+  "cat": "nom",
+  "sens": "orteil",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "dɔ̀lélé",
+  "cat": "nom",
+  "sens": "maladie",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àtsùkpá̰",
+  "cat": "nom",
+  "sens": "verre",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "rɔ̀bà",
+  "cat": "nom",
+  "sens": "plastique",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "mɛ́tá",
+  "cat": "nom",
+  "sens": "mètre",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "klòbòtòtò",
+  "cat": "nom",
+  "sens": "cercle",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àɖàbàpòpò",
+  "cat": "nom",
+  "sens": "seconde",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "miniti",
+  "cat": "nom",
+  "sens": "minute",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "wɛ̀wɛ̀",
+  "cat": "nom",
+  "sens": "exagération",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "kábákábá",
+  "cat": "adverbe",
+  "sens": "vite, rapidement",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "ŋkúgbà̰",
+  "cat": "nom",
+  "sens": "aveugle",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "tókú",
+  "cat": "nom",
+  "sens": "sourd",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "ɛ̰̀ɛ̰̀",
+  "cat": "interjection",
+  "sens": "oui",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "bábáyí",
+  "cat": "interjection",
+  "sens": "au revoir (de l'anglais « bye-bye »)",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "éyìzà̰ɖé",
+  "cat": "expression",
+  "sens": "à bientôt, à plus tard",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "ò fɔ̰́á̰",
+  "cat": "expression",
+  "sens": "comment vas-tu ?",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "mù fɔ̰́",
+  "cat": "expression",
+  "sens": "je vais bien",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "mù ɖèkúkú",
+  "cat": "expression",
+  "sens": "s'il te plaît ; pardon",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "élém ɖé djì mé",
+  "cat": "expression",
+  "sens": "avoir la rancune tenace, ne pas oublier facilement (sur un ton léger)",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "èhṵ́",
+  "cat": "nom",
+  "sens": "voiture",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "núɖùpé",
+  "cat": "nom",
+  "sens": "restaurant",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "dɔ̀wɔ̀pé",
+  "cat": "nom",
+  "sens": "bureau, lieu de travail",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "ègǒ",
+  "cat": "nom",
+  "sens": "poche",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "ègó",
+  "cat": "nom",
+  "sens": "boîte",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àɖí",
+  "cat": "nom",
+  "sens": "savon",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "tsí",
+  "cat": "nom",
+  "sens": "thé",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "tɔ̀gbà",
+  "cat": "nom",
+  "sens": "lac",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "ŋgbódòmè",
+  "cat": "nom",
+  "sens": "dos",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "ŋ́dékɛ̰́",
+  "cat": "nom",
+  "sens": "matin",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "dɔ̰̀",
+  "cat": "verbe",
+  "sens": "tirer, traîner",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "blù",
+  "cat": "verbe",
+  "sens": "mélanger",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "gbḛ̀",
+  "cat": "verbe",
+  "sens": "casser",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "púsì",
+  "cat": "verbe",
+  "sens": "nager",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "tsíkpɔ́",
+  "cat": "verbe",
+  "sens": "sauter",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "kònúvíɖé",
+  "cat": "verbe",
+  "sens": "sourire",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "ŋlɔ̀",
+  "cat": "verbe",
+  "sens": "plier",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "djǐdjì",
+  "cat": "adjectif ?",
+  "sens": "long",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "kpɔ̌kpɔ́è",
+  "cat": "adjectif ?",
+  "sens": "court",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "fò",
+  "cat": "adjectif ?",
+  "sens": "léger",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "klḛ́",
+  "cat": "adjectif ?",
+  "sens": "clair",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "gblɔ̀",
+  "cat": "adjectif ?",
+  "sens": "tiède",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "kpɔ̰́",
+  "cat": "adjectif ?",
+  "sens": "bon marché",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "nyrà",
+  "cat": "adjectif ?",
+  "sens": "laid",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "trálɛ́",
+  "cat": "adjectif ?",
+  "sens": "mince et grand",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "gàtɔ́",
+  "cat": "nom",
+  "sens": "riche",
+  "exemple": "",
+  "trad": "",
+  "ref": "usage de Lomé",
+  "statut": "usage"
+ },
+ {
+  "mot": "àɖúbá",
+  "cat": "nom",
+  "sens": "papaye",
+  "exemple": "Àɖúbá sḛ́wú sígbè ènɛ́ něné.",
+  "trad": "La papaye est dure comme la noix de coco.",
+  "ref": "",
+  "statut": "usage"
+ },
+ {
+  "mot": "ènɛ́",
+  "cat": "nom",
+  "sens": "noix de coco",
+  "exemple": "Àɖúbá sḛ́wú sígbè ènɛ́ něné.",
+  "trad": "La papaye est dure comme la noix de coco.",
+  "ref": "",
+  "statut": "usage"
+ },
+ {
+  "mot": "sḛ́wú",
+  "cat": "verbe",
+  "sens": "être fort, être dur",
+  "exemple": "Mù sḛ́wú.",
+  "trad": "Je suis fort.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "être fort",
+    "exemples": [
+     {
+      "mina": "Mù sḛ́wú.",
+      "trad": "Je suis fort.",
+      "ref": ""
+     }
+    ]
+   },
+   {
+    "sens": "être dur",
+    "exemples": [
+     {
+      "mina": "Àɖúbá sḛ́wú sígbè ènɛ́ něné.",
+      "trad": "La papaye est dure comme la noix de coco.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  }
 ]

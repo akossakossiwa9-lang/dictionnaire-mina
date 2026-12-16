@@ -38,3 +38,5 @@ Site : https://akossakossiwa9-lang.github.io/dictionnaire-mina/
 - L'exemple doit contenir tous les éléments d'une tournure en plusieurs morceaux (ex. pour *dà ɖo … dji*, l'exemple va jusqu'au *dji*).
 - Ordre alphabétique : a b d ɖ dj e ɛ f g gb ɣ h x i k kp l m n ny ŋ o ɔ p r s t ts u v w y z ; *dj*, *gb*, *kp*, *ny*, *ts* comptent comme une seule lettre (accents et « … » initiaux ignorés). Pas de *ƒ* ni de *ʋ* en mina ; *ɣ* est rare (souvent dit *h*).
 - Nasales : tilde **sous** la voyelle (*a̰, ɛ̰, ɔ̰*), jamais au-dessus, pour garder le dessus pour les tons.
+
+Statut `usage` (avec `ref` = `usage de Lomé`) : mot courant donné par l'autrice, sans exemple pour l'instant.
