@@ -42,6 +42,7 @@ def entree(m):
     for i, a in enumerate(acc, 1):
         s += '<div class="sens">' + (f'<b>{i}</b> ' if len(acc) > 1 else "") + e(a["sens"])
         if a.get("var"): s += f' <span class="var">(var. {e(a["var"])})</span>'
+        if a.get("lome"): s += f' <span class="var">(à Lomé : {e(a["lome"])})</span>'
         s += '</div>'
         if a["exemples"]:
             s += '<ul class="ex">'

@@ -40,3 +40,9 @@ Site : https://akossakossiwa9-lang.github.io/dictionnaire-mina/
 - Nasales : tilde **sous** la voyelle (*a̰, ɛ̰, ɔ̰*), jamais au-dessus, pour garder le dessus pour les tons.
 
 Statut `usage` (avec `ref` = `usage de Lomé`) : mot courant donné par l'autrice, sans exemple pour l'instant.
+
+Champ `lome` (facultatif, dans une acception) : forme entendue à Lomé, affichée « à Lomé : … » et trouvée par la recherche (ex. *tù*, à Lomé : *tsù*). `var` reste pour les autres variantes.
+
+La Bible Gɛ̃gbe ne met aucun accent sur les voyelles nasales : une nasale sans accent n'y dit rien du ton (bas compris).
+
+Alignements versés : Marc 1-16, Genèse 1-50 et passages isolés. Prochaine mise à jour : à partir du livre suivant.

@@ -70,12 +70,12 @@
       "ref": "Genèse 3:1"
      }
     ],
-    "var": "àbɔ́"
+    "lome": "àbɔ́"
    },
    {
     "sens": "bras",
     "exemples": [],
-    "var": "àbɔ́"
+    "lome": "àbɔ́"
    },
    {
     "sens": "coudée",
@@ -1068,7 +1068,7 @@
   "exemple": "Mì mu gbà hɛ̰ àkpɛtɛ ò",
   "trad": "ne prenez pas de sac",
   "ref": "Marc 6:8",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àkpiti",
@@ -1113,7 +1113,7 @@
   "exemple": "àleke be mù ɖo la ɖì va kpɔ",
   "trad": "si bien que je dois descendre voir",
   "ref": "Genèse 18:21",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àlekè … ɖo",
@@ -1711,14 +1711,14 @@
   "acceptions": [
    {
     "sens": "non",
-    "var": "àwò",
     "exemples": [
      {
       "mina": "Ào ɖe! Èsrɔ̰ wò Sarà la djì ŋusùvi",
       "trad": "non ! Ta femme Sara t'enfantera un fils",
       "ref": "Genèse 17:19"
      }
-    ]
+    ],
+    "lome": "àwò"
    }
   ]
  },
@@ -4371,7 +4371,7 @@
   "exemple": "Miabe kɔ̀dowo mu ɖè èmɔ̰ be …",
   "trad": "nos coutumes ne permettent pas que …",
   "ref": "Genèse 29:26",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "ɖè",
   "nom": "èmɔ̰"
  },
@@ -4845,7 +4845,7 @@
   "exemple": "Abràham ɖè àlɛ̰nɔvi adrɛ̰ ɖovò",
   "trad": "Abraham mit à part sept brebis",
   "ref": "Genèse 21:28",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖo àda̰",
@@ -6124,7 +6124,7 @@
   "exemple": "Mùdjǐ dàdà nyè kpɔ̌.",
   "trad": "J'ai rendu visite à ma mère.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé"
  },
  {
   "mot": "djo",
@@ -7420,7 +7420,7 @@
   "exemple": "Yudàviwo be èkɔ̀nuwo",
   "trad": "les coutumes des Juifs",
   "ref": "Marc 7:2",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èkú",
@@ -7477,7 +7477,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "èkpe",
+  "mot": "èkpé",
   "cat": "nom",
   "sens": "pierre, brique",
   "exemple": "djè èkpe nyigba̰ dji",
@@ -7531,7 +7531,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "èla̰",
+  "mot": "èlà̰",
   "cat": "nom",
   "sens": "animal, chair, viande, bête, muscle",
   "exemple": "lè èla̰ha gomè",
@@ -7666,7 +7666,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "èmɔ̰",
+  "mot": "èmɔ̰́",
   "cat": "nom",
   "sens": "chemin, possibilité, place",
   "exemple": "gbɔ̰djɛ̰ lè èmɔ̰a dji",
@@ -7791,7 +7791,7 @@
       "ref": "Genèse 1:29"
      }
     ],
-    "var": "núɖùɖù"
+    "lome": "núɖùɖù"
    }
   ]
  },
@@ -8045,7 +8045,7 @@
   "exemple": "Kè èŋù kè",
   "trad": "quand le jour se leva",
   "ref": "Marc 11:20",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èŋù kpɛ̰ X",
@@ -8084,13 +8084,13 @@
   "statut": "attesté"
  },
  {
-  "mot": "èpu",
+  "mot": "èpú",
   "cat": "nom",
   "sens": "os",
   "exemple": "èpu so èpu nyèwo mè",
   "trad": "l'os de mes os",
   "ref": "Genèse 2:23",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èse",
@@ -8129,7 +8129,7 @@
   "statut": "grammaire"
  },
  {
-  "mot": "èsɔ",
+  "mot": "èsɔ́",
   "cat": "nom",
   "sens": "cheval",
   "exemple": "èsɔ-kponɔ̀",
@@ -8495,7 +8495,7 @@
       "ref": ""
      }
     ],
-    "var": "ètsú"
+    "lome": "ètsú"
    }
   ]
  },
@@ -8599,7 +8599,7 @@
   "statut": "attesté"
  },
  {
-  "mot": "èvi",
+  "mot": "èvǐ",
   "cat": "nom",
   "sens": "enfant",
   "exemple": "lè èvidjìdji be gàmè",
@@ -10050,7 +10050,7 @@
   "exemple": "E kpɔ wo gba̰nà",
   "trad": "il les vit venir",
   "ref": "Genèse 19:1",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "gbàze",
@@ -10311,7 +10311,7 @@
   "exemple": "na àmè gbogbo kèawo",
   "trad": "pour tous ces gens",
   "ref": "Marc 8:4",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "gbɔ̰̀gbɔ̰̌",
@@ -11065,7 +11065,7 @@
   "exemple": "xɔ̀ àsì ɖe",
   "trad": "qui coûtait cher",
   "ref": "Marc 14:3",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "xɔ̀",
   "nom": "àsì",
   "litt": "prendre/prix"
@@ -11835,7 +11835,7 @@
   "exemple": "lè klòsalò ku sìka gomè",
   "trad": "en argent et en or",
   "ref": "Genèse 13:2",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "klòsalò gà",
@@ -13191,7 +13191,7 @@
   "exemple": "e do àpa lelele",
   "trad": "il cria très fort",
   "ref": "Marc 5:7",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "lètè",
@@ -13303,7 +13303,7 @@
   "exemple": "… nya be yè le dja si djo ò",
   "trad": "… qu'il était sur le point de s'enfuir",
   "ref": "Genèse 31:20",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "lè e mè",
@@ -15937,7 +15937,7 @@
   "exemple": "… ku yebe ŋutimewoa, èsì ne woa sɔ klɔ …",
   "trad": "… et à ses compagnons, de l'eau pour se laver …",
   "ref": "Genèse 24:32",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ŋuti fàfa",
@@ -15982,7 +15982,7 @@
   "exemple": "wɔ̀ ŋuzḭzḭ na Yesù",
   "trad": "fit pitié à Jésus",
   "ref": "Marc 1:41",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ò … ò",
@@ -16045,7 +16045,7 @@
   "exemple": "sɔ̀gbè pɛpɛpɛ",
   "trad": "est tout à fait juste",
   "ref": "Marc 7:6",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "plè",
@@ -16279,7 +16279,7 @@
       "ref": "Marc 10:17"
      }
     ],
-    "var": "púdjù"
+    "lome": "púdjù"
    }
   ]
  },
@@ -16689,7 +16689,7 @@
   "exemple": "la kpɔ sìtu xɔ̀",
   "trad": "recevront la bénédiction",
   "ref": "Genèse 12:3",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "sìtuɖèɖe",
@@ -18258,7 +18258,7 @@
       "ref": "Marc 7:33"
      }
     ],
-    "var": "tsú"
+    "lome": "tsú"
    }
   ]
  },
@@ -18280,7 +18280,7 @@
       "ref": "Marc 14:58"
      }
     ],
-    "var": "tsù"
+    "lome": "tsù"
    }
   ]
  },
@@ -18311,7 +18311,7 @@
       "ref": "Cantique des cantiques 5:9"
      }
     ],
-    "var": "tsùgbɛ̀djɛ́"
+    "lome": "tsùgbɛ̀djɛ́"
    }
   ]
  },
@@ -18349,7 +18349,7 @@
   "exemple": "tùtà woa gbɔ",
   "trad": "vers eux",
   "ref": "Marc 6:48",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "tutu",
@@ -18369,7 +18369,7 @@
       "ref": "Genèse 6:7"
      }
     ],
-    "var": "tsùtsù"
+    "lome": "tsùtsù"
    }
   ]
  },
@@ -18391,7 +18391,7 @@
       "ref": "Marc 9:22"
      }
     ],
-    "var": "tsùtsù"
+    "lome": "tsùtsù"
    }
   ]
  },
@@ -20307,7 +20307,7 @@
   "exemple": "ɖo funua ye Mawu ze ɖo e dji",
   "trad": "car c'est là que Dieu lui était apparu",
   "ref": "Genèse 35:7",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "zè ètɔ̰",
@@ -20922,7 +20922,7 @@
   "exemple": "",
   "trad": "",
   "ref": "usage de Lomé",
-  "statut": "usage"
+  "statut": "confirmé"
  },
  {
   "mot": "xɔ́gá̰mè",
@@ -21422,5 +21422,1731 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "èla̰ha",
+  "cat": "nom",
+  "sens": "troupeau",
+  "exemple": "àlɛ̰awo, yebe èla̰ha kpata",
+  "trad": "ses moutons, tout son bétail",
+  "ref": "Genèse 36:6",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "hṵ djo",
+  "cat": "expression",
+  "sens": "partir, lever le camp",
+  "exemple": "e yomè a e hṵ djo",
+  "trad": "puis il leva le camp, partit",
+  "ref": "Genèse 36:6",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "sù na",
+  "cat": "expression",
+  "sens": "suffire à",
+  "exemple": "mu gbà sù na woabe hia̰hia̰wo ò",
+  "trad": "ne suffisait plus à leurs besoins",
+  "ref": "Genèse 36:7",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kɔ̀ta",
+  "cat": "nom",
+  "sens": "clan, tribu",
+  "exemple": "lè woabe kɔ̀tawo mè",
+  "trad": "selon leurs clans, dans leurs tribus",
+  "ref": "Genèse 36:30",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖùfìɔ",
+  "cat": "verbe",
+  "sens": "régner",
+  "exemple": "ɖùfìɔ lè Edɔ̀m be ànyigba̰ dji",
+  "trad": "régna au pays d'Édom",
+  "ref": "Genèse 36:32",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èdùga̰",
+  "cat": "nom",
+  "sens": "grande ville, capitale",
+  "exemple": "eye yebe èdùga̰ be nyikɔ ye nyi Dinabà",
+  "trad": "et sa capitale s'appelait Dinaba",
+  "ref": "Genèse 36:32",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ènuɖùgbe",
+  "cat": "nom",
+  "sens": "pâturage",
+  "exemple": "yì ènuɖùgbea",
+  "trad": "au pâturage",
+  "ref": "Genèse 36:24",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ku èdrɔ̰",
+  "cat": "syntagme verbal",
+  "sens": "rêver",
+  "exemple": "ku èdrɔ̰ lè èza̰ ɖèka ke mè",
+  "trad": "firent un rêve la même nuit",
+  "ref": "Genèse 40:5",
+  "statut": "confirmé",
+  "verbe": "ku",
+  "nom": "èdrɔ̰"
+ },
+ {
+  "mot": "ɖè … gblɔ̰",
+  "cat": "expression",
+  "sens": "raconter, exposer",
+  "exemple": "eye e ɖè è gblɔ̰ na fòfoawo",
+  "trad": "et il le raconta à ses frères",
+  "ref": "Genèse 37:5",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gbe ènyà na",
+  "cat": "syntagme verbal",
+  "sens": "réprimander",
+  "exemple": "kè e sèa, ètɔa gbe ènyà na ɛ̀",
+  "trad": "quand il l'entendit, son père le réprimanda",
+  "ref": "Genèse 37:10",
+  "statut": "confirmé",
+  "verbe": "gbe",
+  "nom": "ènyà",
+  "suite": "na"
+ },
+ {
+  "mot": "ègbàdji",
+  "cat": "nom",
+  "sens": "région, contrée",
+  "exemple": "Fòfoawo djo yì Sikɛ̀m be ègbàdji",
+  "trad": "ses frères partirent dans la région de Sichem",
+  "ref": "Genèse 37:12",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èdrɔ̰kutɔ",
+  "cat": "nom",
+  "sens": "rêveur",
+  "exemple": "Kpɔ èdrɔ̰kutɔa gba̰nà",
+  "trad": "voici le rêveur qui arrive",
+  "ref": "Genèse 37:19",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èsìdo",
+  "cat": "nom",
+  "sens": "puits, citerne",
+  "exemple": "èsìdo kèa mè pu",
+  "trad": "ce puits était à sec",
+  "ref": "Genèse 37:24",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ènutrenu",
+  "cat": "nom",
+  "sens": "baume, résine (litt. « chose qui colle »)",
+  "exemple": "ènutrenu ku làdanùm be àgba̰",
+  "trad": "une charge de résine et de ladanum",
+  "ref": "Genèse 37:25",
+  "statut": "attesté"
+ },
+ {
+  "mot": "do àgba̰ na",
+  "cat": "syntagme verbal",
+  "sens": "charger (une bête)",
+  "exemple": "Wo do àgblèmènuku be àgba̰ na woabe èsɔ àkɛtɛawo",
+  "trad": "ils chargèrent le grain sur leurs ânes",
+  "ref": "Genèse 42:26",
+  "statut": "confirmé",
+  "verbe": "do",
+  "nom": "àgba̰",
+  "suite": "na"
+ },
+ {
+  "mot": "àsìsàtɔ",
+  "cat": "nom",
+  "sens": "marchand",
+  "exemple": "Madìan be àsìsàtɔ kèwo va le yìa",
+  "trad": "des marchands de Madian qui passaient",
+  "ref": "Genèse 37:28",
+  "statut": "attesté"
+ },
+ {
+  "mot": "nyrɔ̰",
+  "cat": "verbe",
+  "sens": "tremper",
+  "exemple": "sɔ nyrɔ̰ ɖo ègbɔsu kè wo wùa be èhṵ mè",
+  "trad": "et la trempèrent dans le sang d'un bouc qu'ils avaient tué",
+  "ref": "Genèse 37:31",
+  "statut": "attesté"
+ },
+ {
+  "mot": "zɛ̰ àwù lè èkɔ̀",
+  "cat": "expression",
+  "sens": "déchirer son vêtement",
+  "exemple": "Yakɔb zɛ̰ yebe àwù lè èkɔ̀",
+  "trad": "Jacob déchira son vêtement au cou",
+  "ref": "Genèse 37:34",
+  "statut": "attesté"
+ },
+ {
+  "mot": "lòfṵ",
+  "cat": "verbe",
+  "sens": "porter le deuil",
+  "exemple": "eye e lòfṵ na èvia",
+  "trad": "et il porta le deuil de son fils",
+  "ref": "Genèse 37:34",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "fakɔ na",
+  "cat": "expression",
+  "sens": "consoler",
+  "exemple": "be yèwoa fakɔ na ɛ̀a",
+  "trad": "pour le consoler",
+  "ref": "Genèse 37:35",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kobonɔ̀",
+  "cat": "nom",
+  "sens": "officier, haut fonctionnaire",
+  "exemple": "Potifàr kè nyi Faraɔ̀n be kobonɔ̀a",
+  "trad": "Potifar, qui était un officier du Pharaon",
+  "ref": "Genèse 37:36",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èfìɔsa",
+  "cat": "nom",
+  "sens": "palais",
+  "exemple": "nyi èfìɔsa dji kpɔtɔwo be èga",
+  "trad": "était le chef des gardes du palais",
+  "ref": "Genèse 37:36",
+  "statut": "attesté"
+ },
+ {
+  "mot": "Kanàntɔ",
+  "cat": "nom",
+  "sens": "Cananéen",
+  "exemple": "Kanàntɔ kè wo yɔna be Tsuà",
+  "trad": "un Cananéen qu'on appelait Choua",
+  "ref": "Genèse 38:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "lè funu",
+  "cat": "expression",
+  "sens": "là",
+  "exemple": "Lè funua",
+  "trad": "là",
+  "ref": "Genèse 38:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dɔ̰ kudo",
+  "cat": "expression",
+  "sens": "coucher avec",
+  "exemple": "eye be dɔ̰ kudo è",
+  "trad": "et il coucha avec elle",
+  "ref": "Genèse 38:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àhò",
+  "cat": "nom",
+  "sens": "veuve",
+  "exemple": "e trɔ sɔ àhò be àwùa do",
+  "trad": "elle remit son habit de veuve",
+  "ref": "Genèse 38:19",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àhòvɔ",
+  "cat": "nom",
+  "sens": "veuvage",
+  "exemple": "E ɖè yebe àhòvɔa dà ɖɛ",
+  "trad": "elle ôta et rejeta ses habits de veuve",
+  "ref": "Genèse 38:14",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èfukpàtɔ",
+  "cat": "nom",
+  "sens": "tondeur",
+  "exemple": "lè yebe èla̰ha be èfukpàtɔwo gbɔ",
+  "trad": "auprès des tondeurs de son troupeau",
+  "ref": "Genèse 38:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èfukpàkpa",
+  "cat": "nom",
+  "sens": "tonte",
+  "exemple": "ne yebe èla̰ha be èfukpàkpa",
+  "trad": "pour la tonte de son troupeau",
+  "ref": "Genèse 38:13",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ŋùmèxenu",
+  "cat": "nom",
+  "sens": "voile",
+  "exemple": "eye e sɔ ŋùmèxenu tsɔ̰ ŋùkumè",
+  "trad": "et elle se couvrit le visage d'un voile",
+  "ref": "Genèse 38:14",
+  "statut": "attesté"
+ },
+ {
+  "mot": "wɔ̀ àhasì",
+  "cat": "syntagme verbal",
+  "sens": "commettre l'adultère, se prostituer",
+  "exemple": "Tamàr, ètoyɔvi wòa yì wɔ̀ àhasì",
+  "trad": "Tamar, ta belle-fille, s'est prostituée",
+  "ref": "Genèse 38:24",
+  "statut": "attesté",
+  "verbe": "wɔ̀",
+  "nom": "àhasì"
+ },
+ {
+  "mot": "wɔ̀ ànùku",
+  "cat": "expression",
+  "sens": "agir avec droiture",
+  "exemple": "eye e gblɔ̰ be: E wɔ̀ ànùkua wu mù",
+  "trad": "et il dit : elle a été plus juste que moi",
+  "ref": "Genèse 38:26",
+  "statut": "attesté"
+ },
+ {
+  "mot": "vènàvi",
+  "cat": "nom",
+  "sens": "jumeau",
+  "exemple": "wo kpɔ be vènàvi ye be le dja djì",
+  "trad": "on vit que c'étaient des jumeaux qu'elle allait mettre au monde",
+  "ref": "Genèse 38:27",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ènudjikpɔtɔ",
+  "cat": "nom",
+  "sens": "gardien, garde",
+  "exemple": "Yosɛ̀f gblɔ̰ na yebe ènudjikpɔtɔ be",
+  "trad": "Joseph dit à son intendant",
+  "ref": "Genèse 43:16",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ènunɔ̀amèsi",
+  "cat": "nom",
+  "sens": "biens, possessions",
+  "exemple": "ku yebe ènunɔ̀amèsiwo",
+  "trad": "et ses biens, ses possessions",
+  "ref": "Genèse 39:4",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àlɔ̀do",
+  "cat": "nom",
+  "sens": "aide, secours",
+  "exemple": "le biɔ àlɔ̀doa",
+  "trad": "en demandant de l'aide, en appelant au secours",
+  "ref": "Genèse 39:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àxàdamè",
+  "cat": "postposition",
+  "sens": "à côté de",
+  "exemple": "gble yebe àwùa ɖo àxàdamè na mù",
+  "trad": "en laissant son vêtement à côté de moi",
+  "ref": "Genèse 39:15",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èkluvi",
+  "cat": "nom",
+  "sens": "esclave",
+  "exemple": "èkluvi, Hebrù kè wò kplɔ̀ va na mia",
+  "trad": "l'esclave, l'Hébreu que tu nous as amené",
+  "ref": "Genèse 39:17",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àgbògbò",
+  "cat": "nom",
+  "sens": "forteresse",
+  "exemple": "lè àgbògbòa mè",
+  "trad": "dans la forteresse",
+  "ref": "Genèse 39:20",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àmègbɔnɔ̀vi",
+  "cat": "nom",
+  "sens": "domestique",
+  "exemple": "e yɔ yebe àmègbɔnɔ̀viwo",
+  "trad": "elle appela ses domestiques, les gens de sa maison",
+  "ref": "Genèse 39:14",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àhàkùtɔ",
+  "cat": "nom",
+  "sens": "échanson",
+  "exemple": "Edjiptè be èfìɔa be àhàkùtɔa",
+  "trad": "l'échanson du roi d'Égypte",
+  "ref": "Genèse 40:1",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "kpɔ̰nɔnatɔ",
+  "cat": "nom",
+  "sens": "boulanger",
+  "exemple": "ènyè ku kpɔ̰nɔnatɔ ga̰a",
+  "trad": "moi et le grand boulanger",
+  "ref": "Genèse 41:10",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "do ègà",
+  "cat": "syntagme verbal",
+  "sens": "mettre aux fers, emprisonner",
+  "exemple": "eye e do wo ègà",
+  "trad": "et il les mit aux fers",
+  "ref": "Genèse 40:3",
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "ègà"
+ },
+ {
+  "mot": "gɔ̰mèsèse",
+  "cat": "nom",
+  "sens": "sens, signification",
+  "exemple": "gbà ɖo gɔ̰mèsèse na ɛ̀ àmètɔ̀-àmètɔ̀",
+  "trad": "avait aussi son sens, propre à chacun",
+  "ref": "Genèse 40:5",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "gɔ̰mèɖèɖe",
+  "cat": "nom",
+  "sens": "interprétation",
+  "exemple": "Sè yebe gɔ̰mèɖèɖe",
+  "trad": "écoute son interprétation, son explication",
+  "ref": "Genèse 40:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tsi siayi",
+  "cat": "expression",
+  "sens": "être abattu, triste",
+  "exemple": "mì tsi siayi egbèa",
+  "trad": "vous êtes tristes, abattus aujourd'hui",
+  "ref": "Genèse 40:7",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "vɛ̰ti",
+  "cat": "nom",
+  "sens": "vigne",
+  "exemple": "vɛ̰ti ɖe tɔtè lè ŋùkɔ̀ na mù",
+  "trad": "une vigne se tenait devant moi",
+  "ref": "Genèse 40:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "pò nupo so … ŋuti",
+  "cat": "expression",
+  "sens": "parler de",
+  "exemple": "ne wòa pò nupo so ŋuti nyè na Faraɔ̀n",
+  "trad": "que tu parles de moi au Pharaon",
+  "ref": "Genèse 40:14",
+  "statut": "attesté"
+ },
+ {
+  "mot": "sò èta na",
+  "cat": "syntagme verbal",
+  "sens": "couper la tête à",
+  "exemple": "eye Faraɔ̀n la sò èta na wò",
+  "trad": "et le Pharaon te fera couper la tête",
+  "ref": "Genèse 40:19",
+  "statut": "attesté",
+  "verbe": "sò",
+  "nom": "èta",
+  "suite": "na"
+ },
+ {
+  "mot": "do èkà èkɔ̀ na",
+  "cat": "expression",
+  "sens": "pendre (litt. « mettre la corde au cou »)",
+  "exemple": "eye e do èkà èkɔ̀ na kpɔ̰nɔnatɔ ga̰ ya",
+  "trad": "mais quant au grand boulanger, il le fit pendre",
+  "ref": "Genèse 40:22",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖìkù",
+  "cat": "adjectif",
+  "sens": "maigre, chétif",
+  "exemple": "ènyìnɔ adrɛ̰ bu kèwo ɖìkù",
+  "trad": "sept autres vaches chétives, maigres",
+  "ref": "Genèse 41:3",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èlùtikpe",
+  "cat": "nom",
+  "sens": "épi",
+  "exemple": "e kpɔ èlùtikpe adrɛ̰ kèwo nya kpɔ eye wo lòlòa",
+  "trad": "il vit sept épis beaux et gros",
+  "ref": "Genèse 41:5",
+  "statut": "attesté"
+ },
+ {
+  "mot": "titɔ",
+  "cat": "verbe",
+  "sens": "troubler",
+  "exemple": "yebe susu titɔ",
+  "trad": "son esprit se troubla",
+  "ref": "Genèse 41:8",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "hṵbonɔ",
+  "cat": "nom",
+  "sens": "prêtre, devin",
+  "exemple": "Faraɔ̀n na wo yɔ hṵbonɔwo ku ènunyatɔwo kpata",
+  "trad": "le Pharaon fit appeler tous les prêtres-devins et les sages",
+  "ref": "Genèse 41:8",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ègàkpadjikpɔtɔ",
+  "cat": "nom",
+  "sens": "gardien de prison",
+  "exemple": "e le nyi ègàkpadjikpɔtɔa be kluvi",
+  "trad": "il était l'esclave du gardien de la prison",
+  "ref": "Genèse 41:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ŋùda̰tɔ̀",
+  "cat": "adjectif",
+  "sens": "étonnant",
+  "exemple": "Vɔ̀, ŋùda̰tɔ̀a",
+  "trad": "or, chose étonnante",
+  "ref": "Genèse 41:13",
+  "statut": "attesté"
+ },
+ {
+  "mot": "plɔ",
+  "cat": "verbe",
+  "sens": "raser",
+  "exemple": "Wo plɔ ègɛ̰ na ɛ̀",
+  "trad": "on lui rasa la barbe",
+  "ref": "Genèse 41:14",
+  "statut": "attesté"
+ },
+ {
+  "mot": "sè so … ŋuti",
+  "cat": "expression",
+  "sens": "entendre parler de",
+  "exemple": "Vɔ̀ mù sè so ŋuti wò be",
+  "trad": "mais j'ai entendu dire de toi que",
+  "ref": "Genèse 41:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "pupu",
+  "cat": "adjectif",
+  "sens": "desséché",
+  "exemple": "Èlùtikpe pupuawo",
+  "trad": "les épis desséchés",
+  "ref": "Genèse 41:24",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àgblèmènuku",
+  "cat": "nom",
+  "sens": "céréales (litt. « grain du champ »)",
+  "exemple": "ne mìa yì plè àgblèmènuku va",
+  "trad": "pour aller acheter des céréales et revenir",
+  "ref": "Genèse 43:2",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àɖàŋù",
+  "cat": "nom",
+  "sens": "conseil, sagesse",
+  "exemple": "Àɖàŋù kèa djè e dji na Faraɔ̀n",
+  "trad": "ce conseil plut au Pharaon",
+  "ref": "Genèse 41:37",
+  "statut": "attesté"
+ },
+ {
+  "mot": "djiɖùɖu",
+  "cat": "nom",
+  "sens": "règne, autorité",
+  "exemple": "Faraɔ̀n be djiɖùɖu gɔ̰mè",
+  "trad": "sous l'autorité du Pharaon",
+  "ref": "Genèse 41:35",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èdɔdjikpɔtɔ",
+  "cat": "nom",
+  "sens": "intendant",
+  "exemple": "Èwò ye la nyi àpe èdɔdjikpɔtɔ ga̰",
+  "trad": "c'est toi qui seras mon intendant en chef",
+  "ref": "Genèse 41:40",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ègbèɖèɖe",
+  "cat": "nom",
+  "sens": "ordre, autorisation",
+  "exemple": "Dùkɔ̰ nyèa kpata la nɔ̀ àpo ègbèɖèɖe gɔ̰mè",
+  "trad": "tout mon peuple sera sous tes ordres",
+  "ref": "Genèse 41:40",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èfìɔzìkpe",
+  "cat": "nom",
+  "sens": "trône",
+  "exemple": "èfìɔzìkpea ɖèka kpò",
+  "trad": "seul le trône",
+  "ref": "Genèse 41:40",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àhùakèkevi",
+  "cat": "nom",
+  "sens": "char (de guerre)",
+  "exemple": "Yosɛ̀f tsa̰ sɔ yebe àhùakèkevia",
+  "trad": "Joseph, lui aussi, prit son char",
+  "ref": "Genèse 46:29",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àgbèhlùɛ̰tɔ",
+  "cat": "nom",
+  "sens": "sauveur",
+  "exemple": "kè gɔ̰mè ye nyi àmèwo be àgbèhlùɛ̰tɔ",
+  "trad": "qui signifie « sauveur de la vie des gens »",
+  "ref": "Genèse 41:45",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖo èpè",
+  "cat": "syntagme verbal",
+  "sens": "avoir … ans",
+  "exemple": "Yosɛ̀f ɖo èpè ègba̰",
+  "trad": "Joseph avait trente ans",
+  "ref": "Genèse 41:46",
+  "statut": "attesté",
+  "verbe": "ɖo",
+  "nom": "èpè"
+ },
+ {
+  "mot": "sa̰ to",
+  "cat": "expression",
+  "sens": "parcourir",
+  "exemple": "yì sa̰ to Edjiptè-nyigba̰ kpata dji",
+  "trad": "et parcourut tout le pays d'Égypte",
+  "ref": "Genèse 41:46",
+  "statut": "attesté"
+ },
+ {
+  "mot": "keŋu gbɔ̀xue",
+  "cat": "conjonction",
+  "sens": "avant que",
+  "exemple": "eye keŋu gbɔ̀xue wo la djoa",
+  "trad": "et avant même qu'ils partent",
+  "ref": "Genèse 45:24",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "tu èfɛ̰",
+  "cat": "syntagme verbal",
+  "sens": "payer, dédommager",
+  "exemple": "eye wòa sɔ àgblèmènukuwo sɔ tu èfɛ̰a",
+  "trad": "et paie avec les céréales",
+  "ref": "Genèse 47:19",
+  "statut": "confirmé",
+  "verbe": "tu",
+  "nom": "èfɛ̰"
+ },
+ {
+  "mot": "djè … gɔ̰mè",
+  "cat": "expression",
+  "sens": "commencer",
+  "exemple": "eye àdɔ̀toto be èpèawo djè e gɔ̰mè",
+  "trad": "et les années de famine commencèrent",
+  "ref": "Genèse 41:54",
+  "statut": "attesté"
+ },
+ {
+  "mot": "djɔ̀gbè vuɛ̰",
+  "cat": "expression",
+  "sens": "malheur",
+  "exemple": "Djɔ̀gbè vuɛ̰ ɖe teŋu va djò ɖo e dji",
+  "trad": "un malheur pourrait lui arriver",
+  "ref": "Genèse 42:4",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖùtɔ",
+  "cat": "nom",
+  "sens": "dirigeant",
+  "exemple": "Yosɛ̀f ye nyi Edjiptè-nyigba̰ dji ɖùtɔ ga̰",
+  "trad": "c'est Joseph qui gouvernait le pays d'Égypte",
+  "ref": "Genèse 42:6",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖoŋù … dji",
+  "cat": "expression",
+  "sens": "se souvenir de",
+  "exemple": "Yosɛ̀f ɖoŋù … dji",
+  "trad": "Joseph se souvint de …",
+  "ref": "Genèse 42:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gba̰gba̰pe",
+  "cat": "nom",
+  "sens": "point faible, endroit brisé",
+  "exemple": "eye mì va la kpɔ èdùa be gba̰gba̰pewo",
+  "trad": "et vous êtes venus voir les points faibles du pays",
+  "ref": "Genèse 42:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ka̰ ɖo … dji",
+  "cat": "expression",
+  "sens": "se fier à, croire",
+  "exemple": "ka̰ ɖo mia dji",
+  "trad": "fie-toi à nous, crois-nous",
+  "ref": "Genèse 42:11",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "dɛ̰",
+  "cat": "verbe",
+  "sens": "disparaître, s'épuiser, manquer",
+  "exemple": "eye àmè ɖèka dɛ̰",
+  "trad": "et l'un a disparu",
+  "ref": "Genèse 42:13",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "do … kpɔ",
+  "cat": "expression",
+  "sens": "mettre à l'épreuve",
+  "exemple": "Ekèa ye mù la sɔ do mì kpɔ",
+  "trad": "voici comment je vais vous éprouver",
+  "ref": "Genèse 42:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ku àdɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "mourir de faim",
+  "exemple": "na mìabe àmè kèwo le ku àdɔ̀a",
+  "trad": "à vos gens qui meurent de faim",
+  "ref": "Genèse 42:19",
+  "statut": "attesté",
+  "verbe": "ku",
+  "nom": "àdɔ̀"
+ },
+ {
+  "mot": "ètodɔ̰",
+  "cat": "nom",
+  "sens": "châtiment, malheur",
+  "exemple": "Mi le xɔ̀ mia nɔ̀via be ètodɔ̰",
+  "trad": "nous recevons le châtiment de notre frère",
+  "ref": "Genèse 42:21",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ègbègɔ̰mèɖètɔ",
+  "cat": "nom",
+  "sens": "interprète",
+  "exemple": "ɖo e kplɔ̀ ègbègɔ̰mèɖètɔ ɖo ŋuti",
+  "trad": "car il avait un interprète à ses côtés",
+  "ref": "Genèse 42:23",
+  "statut": "attesté"
+ },
+ {
+  "mot": "zɔ̰ èmɔ̰",
+  "cat": "syntagme verbal",
+  "sens": "voyager",
+  "exemple": "eye woa gbà na wo nuɖùɖu sɔ zɔ̰ èmɔ̰",
+  "trad": "et qu'on leur donne de la nourriture pour la route",
+  "ref": "Genèse 42:25",
+  "statut": "attesté",
+  "verbe": "zɔ̰",
+  "nom": "èmɔ̰"
+ },
+ {
+  "mot": "ègàkpɛtɛvi",
+  "cat": "nom",
+  "sens": "bourse",
+  "exemple": "wo kpɔ ègàkpɛtɛvi",
+  "trad": "ils trouvèrent une bourse",
+  "ref": "Genèse 42:35",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ègàkpɛtɛ",
+  "cat": "nom",
+  "sens": "sac d'argent",
+  "exemple": "wo sɔ ègàkpɛtɛ èvèawo",
+  "trad": "ils prirent les deux sacs d'argent",
+  "ref": "Genèse 43:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àdɔ̀mlɛ̰vi",
+  "cat": "nom",
+  "sens": "dernier-né",
+  "exemple": "Ne nyè mu trɔ kplɔ̀ àdɔ̀mlɛ̰via va na wòa",
+  "trad": "si je ne te ramène pas le dernier-né",
+  "ref": "Genèse 42:37",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èkuwode",
+  "cat": "nom",
+  "sens": "séjour des morts",
+  "exemple": "ma sɔ vève sèse yì èkuwode",
+  "trad": "je descendrais avec douleur au séjour des morts",
+  "ref": "Genèse 42:38",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "lɔ̰ be",
+  "cat": "expression",
+  "sens": "accepter que",
+  "exemple": "mù lɔ̰ be ma ku",
+  "trad": "j'accepte de mourir",
+  "ref": "Genèse 46:30",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àwòba",
+  "cat": "nom",
+  "sens": "gage",
+  "exemple": "Mù sɔ ɖokoe nyè le do àwòba",
+  "trad": "je me porte garant, je me mets en gage",
+  "ref": "Genèse 43:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kplɔ̀ … gbɔ̀ va",
+  "cat": "expression",
+  "sens": "ramener",
+  "exemple": "ne nyè mu kplɔ̀ ɛ̀ gbɔ̀ va na wò òa",
+  "trad": "si je ne te le ramène pas",
+  "ref": "Genèse 43:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àgba̰mèka̰nu",
+  "cat": "nom",
+  "sens": "cadeau",
+  "exemple": "Mì sɔ mia de be àgba̰mèka̰nuwo",
+  "trad": "prenez des produits de chez nous en cadeau",
+  "ref": "Genèse 43:11",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àŋɔ̀rɔbà",
+  "cat": "nom",
+  "sens": "gomme",
+  "exemple": "àŋɔ̀rɔbà ku làdanɔ̀mrɔbà",
+  "trad": "de la gomme et du ladanum",
+  "ref": "Genèse 43:11",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "xɔ̀ … nyuɛ̰ ɖe",
+  "cat": "expression",
+  "sens": "bien accueillir",
+  "exemple": "ne bèa xɔ̀ mì nyuɛ̰ ɖe",
+  "trad": "pour qu'il vous reçoive bien",
+  "ref": "Genèse 43:14",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gà woèvè",
+  "cat": "expression",
+  "sens": "midi (litt. « douze heures »)",
+  "exemple": "Ɖo ŋusù kèawo la ɖùnu ku mù gà woèvè mè",
+  "trad": "car ces hommes mangeront avec moi à midi",
+  "ref": "Genèse 43:16",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dɔ̰ èto na",
+  "cat": "syntagme verbal",
+  "sens": "punir, maltraiter",
+  "exemple": "eye woa dɔ̰ èto na mi",
+  "trad": "et nous maltraiter, nous punir",
+  "ref": "Genèse 43:18",
+  "statut": "confirmé",
+  "verbe": "dɔ̰",
+  "nom": "èto",
+  "suite": "na"
+ },
+ {
+  "mot": "dɔ̰ gogo",
+  "cat": "expression",
+  "sens": "s'approcher",
+  "exemple": "Wo dɔ̰ gogo Yosɛ̀f be ènudjikpɔtɔa",
+  "trad": "ils s'approchèrent de l'intendant de Joseph",
+  "ref": "Genèse 43:19",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àdɔ̀kù",
+  "cat": "nom",
+  "sens": "richesse, trésor",
+  "exemple": "sɔ àdɔ̀kù kèa do àkpɛtɛawo mè",
+  "trad": "qui a mis ce trésor dans les sacs",
+  "ref": "Genèse 43:23",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èfɛ̰tu",
+  "cat": "nom",
+  "sens": "paiement",
+  "exemple": "Ɖo mù xɔ̀ mìabe èfɛ̰tua xoxo",
+  "trad": "car j'ai déjà reçu votre paiement",
+  "ref": "Genèse 43:23",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gɛ̰ ɖo … mè",
+  "cat": "expression",
+  "sens": "entrer dans",
+  "exemple": "E gɛ̰ ɖo yebe èxɔ̀ dɔ̰me mè",
+  "trad": "il entra dans sa chambre à coucher",
+  "ref": "Genèse 43:30",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gbɔ̀gbɔ",
+  "cat": "nom",
+  "sens": "retour",
+  "exemple": "le tɔtè kpɔ Yosɛ̀f be gbɔ̀gbɔ lè gà woèvè mè",
+  "trad": "en attendant le retour de Joseph à midi",
+  "ref": "Genèse 43:25",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kpɔ ŋùmè na",
+  "cat": "syntagme verbal",
+  "sens": "regarder au visage",
+  "exemple": "eye wo le kpɔ ŋùmè na woa nɔ̀nɔwo ku vɔ̰vɔ̰",
+  "trad": "et ils se regardaient les uns les autres avec crainte",
+  "ref": "Genèse 43:33",
+  "statut": "attesté",
+  "verbe": "kpɔ",
+  "nom": "ŋùmè",
+  "suite": "na"
+ },
+ {
+  "mot": "ànyisì",
+  "cat": "nom",
+  "sens": "miel",
+  "exemple": "ànyisì",
+  "trad": "miel",
+  "ref": "Genèse 43:11",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖè … ɖo àma",
+  "cat": "expression",
+  "sens": "mettre à nu, dévoiler",
+  "exemple": "Mawu ye ɖè sumɔ̰vi wòwo be àgɔ̀djèdje ɖo àma",
+  "trad": "c'est Dieu qui a mis à nu la faute de tes serviteurs",
+  "ref": "Genèse 44:16",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tɔ̀wòdjɔ̀",
+  "cat": "interjection",
+  "sens": "je t'en prie, par pitié",
+  "exemple": "Àpetɔ nyè, tɔ̀wòdjɔ̀ !",
+  "trad": "mon maître, je t'en prie !",
+  "ref": "Genèse 44:18",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖè èmɔ̰ na",
+  "cat": "syntagme verbal",
+  "sens": "permettre à",
+  "exemple": "Ɖè èmɔ̰ na sumɔ̰vi wò",
+  "trad": "permets à ton serviteur",
+  "ref": "Genèse 44:18",
+  "statut": "attesté",
+  "verbe": "ɖè",
+  "nom": "èmɔ̰",
+  "suite": "na"
+ },
+ {
+  "mot": "kebe na",
+  "cat": "expression",
+  "sens": "chérir",
+  "exemple": "eye ètɔa kebe na ɛ̀",
+  "trad": "et son père le chérit",
+  "ref": "Genèse 44:20",
+  "statut": "attesté"
+ },
+ {
+  "mot": "mu gbà … gbèɖe ò",
+  "cat": "expression",
+  "sens": "plus jamais",
+  "exemple": "nyè mu gbà la xɔ̀ mì gbèɖe ò",
+  "trad": "je ne vous recevrai plus jamais",
+  "ref": "Genèse 44:23",
+  "statut": "attesté"
+ },
+ {
+  "mot": "wɔ̀ àda̰",
+  "cat": "expression",
+  "sens": "être féroce",
+  "exemple": "èla̰ wɔ̀ àda̰ ɖe vṵvṵ ì na mù",
+  "trad": "une bête féroce me l'a dévoré",
+  "ref": "Genèse 44:28",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ènuhàha",
+  "cat": "nom",
+  "sens": "détresse, tristesse",
+  "exemple": "lè ènuhàha mè",
+  "trad": "dans la tristesse, la détresse",
+  "ref": "Genèse 44:31",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "tɛ̀gbɛ̀dò",
+  "cat": "adverbe",
+  "sens": "pour toujours",
+  "exemple": "mù la nyi àgɔ̀djètɔ tɛ̀gbɛ̀dò lè ètɔ nyè be ŋùmè",
+  "trad": "je serai coupable pour toujours devant mon père",
+  "ref": "Genèse 44:32",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖù ye ɖokoe dji",
+  "cat": "expression",
+  "sens": "se dominer",
+  "exemple": "Yosɛ̀f mu teŋu ɖù ye ɖokoe dji … ò",
+  "trad": "Joseph ne put se maîtriser",
+  "ref": "Genèse 45:1",
+  "statut": "attesté"
+ },
+ {
+  "mot": "do hèhè",
+  "cat": "expression",
+  "sens": "sangloter",
+  "exemple": "E le do hèhè",
+  "trad": "il sanglotait, pleurait à grands cris",
+  "ref": "Genèse 45:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ètɔvi",
+  "cat": "nom",
+  "sens": "frère de même père",
+  "exemple": "Yosɛ̀f gblɔ̰ na ètɔviawo be",
+  "trad": "Joseph dit à ses frères",
+  "ref": "Genèse 45:4",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dɔ̰va",
+  "cat": "verbe",
+  "sens": "s'avancer, s'approcher",
+  "exemple": "Eye wo dɔ̰va e gbɔ",
+  "trad": "et ils s'avancèrent vers lui",
+  "ref": "Genèse 45:4",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ku ɖì",
+  "cat": "expression",
+  "sens": "tarir, s'épuiser",
+  "exemple": "Ègà plènu be ku ɖì lè Edjiptè",
+  "trad": "l'argent pour acheter s'épuisa en Égypte",
+  "ref": "Genèse 47:15",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "tɔgbeyɔvi",
+  "cat": "nom",
+  "sens": "petit-enfant",
+  "exemple": "èwò, èvi wòwo ku tɔgbeyɔvi wòwo",
+  "trad": "toi, tes enfants et tes petits-enfants",
+  "ref": "Genèse 45:10",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àlɛ̰ha",
+  "cat": "nom",
+  "sens": "troupeau (de moutons)",
+  "exemple": "àlɛ̰ha wò ku ènyì wòwo",
+  "trad": "ton troupeau de moutons et tes bœufs",
+  "ref": "Genèse 45:10",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àsì xɔ̀xɔ",
+  "cat": "expression",
+  "sens": "valeur, prestige",
+  "exemple": "Mì yì gblɔ̰ àsì xɔ̀xɔ kè mù ɖo",
+  "trad": "allez dire l'honneur que j'ai",
+  "ref": "Genèse 45:13",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kù kpla",
+  "cat": "expression",
+  "sens": "enlacer",
+  "exemple": "eye Bɛnyamìn tsa̰ le fa̰ àvi kù kpla fòfoa",
+  "trad": "et Benjamin aussi pleurait, enlaçant son aîné",
+  "ref": "Genèse 45:14",
+  "statut": "attesté"
+ },
+ {
+  "mot": "sè vivi",
+  "cat": "expression",
+  "sens": "savourer",
+  "exemple": "eye ne mìa sè èdùa be vivi",
+  "trad": "et que vous goûtiez la douceur du pays",
+  "ref": "Genèse 45:18",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àgblèkèke",
+  "cat": "nom",
+  "sens": "chariot",
+  "exemple": "ɖo àgblèkèke kèwo Faraɔ̀n na",
+  "trad": "dans les chariots que le Pharaon avait donnés",
+  "ref": "Genèse 46:5",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "xɔ̀asì",
+  "cat": "adjectif",
+  "sens": "précieux",
+  "exemple": "E na àmè sia àmè àwù xɔ̀asì yeye",
+  "trad": "il donna à chacun un vêtement neuf de valeur",
+  "ref": "Genèse 45:22",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èmɔ̰zɔ̰nu",
+  "cat": "nom",
+  "sens": "provisions de route",
+  "exemple": "ènuɖùɖuwo ku èmɔ̰zɔ̰nuwo",
+  "trad": "de la nourriture et des provisions de route",
+  "ref": "Genèse 45:23",
+  "statut": "attesté"
+ },
+ {
+  "mot": "hɛ̰ ènyà",
+  "cat": "syntagme verbal",
+  "sens": "se disputer",
+  "exemple": "Mì mu gbà hɛ̰ ènyà lè èmɔ̰a dji ò",
+  "trad": "ne vous disputez pas en chemin",
+  "ref": "Genèse 45:24",
+  "statut": "attesté",
+  "verbe": "hɛ̰",
+  "nom": "ènyà"
+ },
+ {
+  "mot": "so djè èmɔ̰",
+  "cat": "expression",
+  "sens": "se mettre en route",
+  "exemple": "Izràɛl, Yakɔb so djè èmɔ̰",
+  "trad": "Israël, Jacob, se mit en route",
+  "ref": "Genèse 46:1",
+  "statut": "attesté"
+ },
+ {
+  "mot": "wɔ̀ vɔsa",
+  "cat": "syntagme verbal",
+  "sens": "offrir un sacrifice",
+  "exemple": "eye e wɔ̀ vɔsa na ètɔa Izàk be Mawu",
+  "trad": "et il offrit un sacrifice au Dieu de son père Isaac",
+  "ref": "Genèse 46:1",
+  "statut": "attesté",
+  "verbe": "wɔ̀",
+  "nom": "vɔsa"
+ },
+ {
+  "mot": "hɛ̰hlɛ̰",
+  "cat": "nom",
+  "sens": "nombre, compte",
+  "exemple": "Èvia ŋusù ku nyɔ̰nùawo kpata be hɛ̰hlɛ̰ mè",
+  "trad": "le nombre de tous ses fils et filles",
+  "ref": "Genèse 46:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tìkpo",
+  "cat": "verbe",
+  "sens": "sauter à bas",
+  "exemple": "Yosɛ̀f tìkpo djè ànyi",
+  "trad": "Joseph sauta à terre",
+  "ref": "Genèse 46:29",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èla̰nyìtɔ",
+  "cat": "nom",
+  "sens": "éleveur",
+  "exemple": "àpo sumɔ̰vi wòwo nyi èla̰ nyìtɔwo",
+  "trad": "tes serviteurs sont éleveurs",
+  "ref": "Genèse 46:34",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tɛ ɖo … dji",
+  "cat": "expression",
+  "sens": "appuyer sur, peser sur",
+  "exemple": "eye àdɔ̀totoa tɛ ɖo Kanàn be èdùa dji ŋutɔ",
+  "trad": "et la famine pèse beaucoup sur le pays de Canaan",
+  "ref": "Genèse 47:4",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖɔ̀hṵi",
+  "cat": "adjectif",
+  "sens": "compétent, habile",
+  "exemple": "àmè ɖɔ̀hṵi ɖewo lè woa mèa",
+  "trad": "il y a parmi eux des gens capables",
+  "ref": "Genèse 47:6",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ènuɖùnu",
+  "cat": "nom",
+  "sens": "bouche à nourrir",
+  "exemple": "lè ènuɖùnuwo kpata be ɖoɖonu",
+  "trad": "selon toutes les bouches à nourrir",
+  "ref": "Genèse 47:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kɔ̀ ɖo … gbɔ",
+  "cat": "expression",
+  "sens": "affluer chez",
+  "exemple": "Eye Edjiptètɔwo kpata va kɔ̀ ɖo Yosɛ̀f gbɔ",
+  "trad": "et tous les Égyptiens affluèrent chez Joseph",
+  "ref": "Genèse 47:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "sɛ̰ku",
+  "cat": "verbe",
+  "sens": "porter du fruit",
+  "exemple": "eye ànyigba̰ tsa̰ la sɛ̰ku yeye",
+  "trad": "et la terre aussi portera de nouveau du fruit",
+  "ref": "Genèse 47:19",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ga̰kea",
+  "cat": "conjonction",
+  "sens": "cependant",
+  "exemple": "Ga̰kea Yosɛ̀f mu plè hṵbonɔawo be ànyigba̰ ò",
+  "trad": "mais Joseph n'acheta pas la terre des prêtres",
+  "ref": "Genèse 47:22",
+  "statut": "attesté"
+ },
+ {
+  "mot": "le èdɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "être malade",
+  "exemple": "Kpɔ, ètɔ wò le le èdɔ̀",
+  "trad": "vois, ton père est malade",
+  "ref": "Genèse 48:1",
+  "statut": "attesté",
+  "verbe": "le",
+  "nom": "èdɔ̀"
+ },
+ {
+  "mot": "ètsrɔ̰",
+  "cat": "nom",
+  "sens": "héritage",
+  "exemple": "eye woa fòfoawo be ètsrɔ̰ nyigba̰ mè ye",
+  "trad": "et c'est dans la terre d'héritage de leurs aînés",
+  "ref": "Genèse 48:6",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "tɔgbe kuku",
+  "cat": "expression",
+  "sens": "vieillesse",
+  "exemple": "Yakɔb be tɔgbe kukua",
+  "trad": "la vieillesse de Jacob",
+  "ref": "Genèse 48:10",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kpɔɖa",
+  "cat": "interjection",
+  "sens": "voici",
+  "exemple": "eye kpɔɖa fifìa",
+  "trad": "et voici que maintenant",
+  "ref": "Genèse 48:11",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖo àsi èta na",
+  "cat": "expression",
+  "sens": "poser la main sur la tête de",
+  "exemple": "ne bèa ɖo àsi èta na wo",
+  "trad": "pour qu'il leur impose les mains",
+  "ref": "Genèse 48:13",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "gbèŋua̰gbè",
+  "cat": "adverbe",
+  "sens": "ce jour-là",
+  "exemple": "E tu sì na wo gbèŋua̰gbè",
+  "trad": "il les bénit ce jour-là",
+  "ref": "Genèse 48:20",
+  "statut": "attesté"
+ },
+ {
+  "mot": "to dji wò",
+  "cat": "expression",
+  "sens": "par toi",
+  "exemple": "To dji wòa, Izràɛl la gblɔ̰ sìtunya kèa",
+  "trad": "par toi, Israël dira cette bénédiction",
+  "ref": "Genèse 48:20",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kplɔ̀ … trɔ va",
+  "cat": "expression",
+  "sens": "ramener",
+  "exemple": "eye be la kplɔ̀ mì trɔ va",
+  "trad": "et il vous ramènera",
+  "ref": "Genèse 48:21",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èdunɔ̀nɔ",
+  "cat": "nom",
+  "sens": "réunion",
+  "exemple": "woabe èdunɔ̀nɔ",
+  "trad": "leur réunion",
+  "ref": "Genèse 49:6",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dja̰ŋùta",
+  "cat": "nom",
+  "sens": "lion",
+  "exemple": "sìgbè dja̰ŋùta-su nène",
+  "trad": "comme un lion",
+  "ref": "Genèse 49:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dja̰ŋùtavi",
+  "cat": "nom",
+  "sens": "lionceau",
+  "exemple": "Oò Yudà, dja̰ŋùtavi ye wò nyi",
+  "trad": "ô Juda, tu es un jeune lion",
+  "ref": "Genèse 49:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ŋɛ̰ èklò",
+  "cat": "expression",
+  "sens": "plier le genou",
+  "exemple": "E ŋɛ̰ èklò",
+  "trad": "il plie les genoux",
+  "ref": "Genèse 49:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èfìɔtikplɔ",
+  "cat": "nom",
+  "sens": "sceptre",
+  "exemple": "eye èfìɔtikplɔ la nɔ̀ yebe djìdjimèviwo si",
+  "trad": "et le sceptre restera aux mains de ses descendants",
+  "ref": "Genèse 49:10",
+  "statut": "attesté"
+ },
+ {
+  "mot": "do èkà … ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "attacher à",
+  "exemple": "eye be do èkà yebe èsɔàkɛtɛvi ɖo àlɔ̀zɛ̰a ŋutia",
+  "trad": "et qui attache son ânon à la branche",
+  "ref": "Genèse 49:11",
+  "statut": "attesté"
+ },
+ {
+  "mot": "vɛ̰ kpò",
+  "cat": "expression",
+  "sens": "grappe de raisin",
+  "exemple": "eye yebe àwù ga̰a, lè vɛ̰ kpòwo be èhṵ mè",
+  "trad": "et son grand habit dans le sang des grappes",
+  "ref": "Genèse 49:11",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ènyìnɔsi",
+  "cat": "nom",
+  "sens": "lait de vache",
+  "exemple": "eye yebe àɖuwo ɣe sìgbè ènyìnɔsi nène",
+  "trad": "et ses dents sont blanches comme le lait",
+  "ref": "Genèse 49:12",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àpùdjihṵ",
+  "cat": "nom",
+  "sens": "bateau",
+  "exemple": "E ya, la bɔ̀ àpùdjihṵwo ɖo àgo",
+  "trad": "lui, il rassemblera les bateaux sur la rive",
+  "ref": "Genèse 49:13",
+  "statut": "attesté"
+ },
+ {
+  "mot": "djɛ̰gbɔ̰gbɔ̰",
+  "cat": "nom",
+  "sens": "repos",
+  "exemple": "E kpɔ be djɛ̰gbɔ̰gbɔ̰ nyɔ",
+  "trad": "il a vu que le repos est bon",
+  "ref": "Genèse 49:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èsɔ kùtɔ",
+  "cat": "expression",
+  "sens": "cavalier",
+  "exemple": "eye èsɔ kùtɔa la gɛ̰, sɔ èkpomè tù ànyi",
+  "trad": "et le cavalier tombera, le dos contre terre",
+  "ref": "Genèse 49:17",
+  "statut": "attesté"
+ },
+ {
+  "mot": "hlùɛ̰ga̰",
+  "cat": "nom",
+  "sens": "salut",
+  "exemple": "Lè àpo hlùɛ̰ga̰ mèa",
+  "trad": "dans ton salut",
+  "ref": "Genèse 49:18",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ŋùɖo",
+  "cat": "nom",
+  "sens": "attente, espoir",
+  "exemple": "Oò Tɔhonɔ̀ mù lè ŋùɖo mè !",
+  "trad": "ô Seigneur, je suis dans l'attente, j'espère !",
+  "ref": "Genèse 49:18",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àdjòha",
+  "cat": "nom",
+  "sens": "bande de pillards",
+  "exemple": "Na Gad, àmèwo la nɔ̀ àdjòha mè na ɛ̀",
+  "trad": "quant à Gad, des gens l'attaqueront en bande",
+  "ref": "Genèse 49:19",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àvṵgbɛ",
+  "cat": "nom",
+  "sens": "gazelle",
+  "exemple": "Nɛftalì nyi vòvo be àvṵgbɛ",
+  "trad": "Neftali est une gazelle en liberté",
+  "ref": "Genèse 49:21",
+  "statut": "attesté"
+ },
+ {
+  "mot": "fla",
+  "cat": "verbe",
+  "sens": "franchir",
+  "exemple": "eye yebe àlɔ̀zɛ̰wo fla èkpa djè e godo",
+  "trad": "et ses branches franchissent la clôture",
+  "ref": "Genèse 49:22",
+  "statut": "attesté"
+ },
+ {
+  "mot": "wɔ̀ àdjrè",
+  "cat": "syntagme verbal",
+  "sens": "se disputer",
+  "exemple": "wo wɔ̀ àdjrè ku do è",
+  "trad": "on s'est disputé avec lui",
+  "ref": "Genèse 49:23",
+  "statut": "attesté",
+  "verbe": "wɔ̀",
+  "nom": "àdjrè"
+ },
+ {
+  "mot": "dji ènyà",
+  "cat": "expression",
+  "sens": "chercher querelle",
+  "exemple": "Wo dji ènyà lè e ŋuti",
+  "trad": "on lui a cherché querelle",
+  "ref": "Genèse 49:23",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àŋùtidàtɔ",
+  "cat": "nom",
+  "sens": "archer",
+  "exemple": "àŋùtidàtɔwo wɔ̀ àhùa ku do è",
+  "trad": "les archers lui ont fait la guerre",
+  "ref": "Genèse 49:23",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gbète",
+  "cat": "nom",
+  "sens": "loup",
+  "exemple": "Bɛnyamìn nyi gbète trɛ̰ ènu",
+  "trad": "Benjamin est un loup qui déchire sa proie",
+  "ref": "Genèse 49:27",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ŋùdekɛ̰nyɛ̰",
+  "cat": "nom",
+  "sens": "matin",
+  "exemple": "ŋùdekɛ̰nyɛ̰a e gbà kpɔ̀tɔ̀ le ɖù ènu",
+  "trad": "le matin, il est encore en train de manger",
+  "ref": "Genèse 49:27",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àmɔ̀nyɔ̀nu",
+  "cat": "nom",
+  "sens": "butin",
+  "exemple": "eye lè fìɛ̰sia e ma̰ àmɔ̀nyɔ̀nu a",
+  "trad": "et le soir il partage le butin",
+  "ref": "Genèse 49:27",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àkpa̰do",
+  "cat": "nom",
+  "sens": "grotte",
+  "exemple": "lè àkpa̰do kè lè Hitìtɔ Efrɔ̀n be àgblèa mè",
+  "trad": "dans la grotte du champ d'Éfron le Hittite",
+  "ref": "Genèse 49:29",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kpa̰ŋùkɔ̀",
+  "cat": "verbe",
+  "sens": "faire face à",
+  "exemple": "kè kpa̰ŋùkɔ̀ Màmrà",
+  "trad": "qui fait face à Mamré",
+  "ref": "Genèse 49:30",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àmèɖìpe",
+  "cat": "nom",
+  "sens": "cimetière",
+  "exemple": "eye be sɔ wɔ̀ àmèɖìpe a",
+  "trad": "et dont il fit un cimetière",
+  "ref": "Genèse 49:30",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èdɔ̀dàtɔ",
+  "cat": "nom",
+  "sens": "médecin",
+  "exemple": "e ɖè ègbè na yebe èdɔ̀dàtɔwo",
+  "trad": "il ordonna à ses médecins",
+  "ref": "Genèse 50:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tà ènu",
+  "cat": "expression",
+  "sens": "jurer",
+  "exemple": "Ètɔ nyè na ye mù tà ènu ɖo dji be",
+  "trad": "mon père m'a fait jurer que",
+  "ref": "Genèse 50:5",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tsa̰mì",
+  "cat": "nom",
+  "sens": "ministre, dignitaire",
+  "exemple": "Faraɔ̀n be tsa̰mìwo ku yebe sumɔ̰viwo",
+  "trad": "les dignitaires du Pharaon et ses serviteurs",
+  "ref": "Genèse 50:7",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èfṵ lòvɔ",
+  "cat": "expression",
+  "sens": "deuil",
+  "exemple": "Yosɛ̀f nɔ̀ èfṵ lòvɔ mè na ètɔa",
+  "trad": "Joseph resta en deuil de son père",
+  "ref": "Genèse 50:10",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖo tèpe na",
+  "cat": "expression",
+  "sens": "rendre la pareille à",
+  "exemple": "Ne Yosɛ̀f be ye à ɖo e tèpe na mi … ɖe !",
+  "trad": "et si Joseph voulait nous le rendre !",
+  "ref": "Genèse 50:15",
+  "statut": "attesté"
+ },
+ {
+  "mot": "djè èklò na",
+  "cat": "syntagme verbal",
+  "sens": "s'agenouiller devant",
+  "exemple": "Ètɔviawo ŋutɔ yì djè èklò na ɛ̀",
+  "trad": "ses frères eux-mêmes allèrent s'agenouiller devant lui",
+  "ref": "Genèse 50:18",
+  "statut": "attesté",
+  "verbe": "djè",
+  "nom": "èklò",
+  "suite": "na"
+ },
+ {
+  "mot": "lɔ … djo",
+  "cat": "expression",
+  "sens": "ramasser et emporter",
+  "exemple": "mì la lɔ àpe èpuwo djo lè fikèa",
+  "trad": "vous emporterez mes os d'ici",
+  "ref": "Genèse 50:25",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àmè kukuɖaka",
+  "cat": "expression",
+  "sens": "cercueil",
+  "exemple": "sɔ ɛ̀ yì mlɔ̰ àmè kukuɖaka mè",
+  "trad": "on le coucha dans un cercueil",
+  "ref": "Genèse 50:26",
+  "statut": "attesté"
+ },
+ {
+  "mot": "djè … ŋùmè",
+  "cat": "expression",
+  "sens": "plaire à, trouver grâce devant",
+  "exemple": "Ne mù teŋu djè mìabe ŋùmèa",
+  "trad": "si je peux vous plaire",
+  "ref": "Genèse 50:4",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tso",
+  "cat": "conjonction",
+  "sens": "et pourtant",
+  "exemple": "tso mu gbà do àdɔ̀mèze na wò ò !",
+  "trad": "et pourtant que cela ne te mette pas en colère !",
+  "ref": "Genèse 44:18",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "sɔ̀ … gbɔ",
+  "cat": "expression",
+  "sens": "être proche de",
+  "exemple": "eye wò la sɔ̀ gbɔ nyè",
+  "trad": "et tu seras tout près de moi",
+  "ref": "Genèse 45:10",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "tu … ɖo",
+  "cat": "expression",
+  "sens": "enfermer dans",
+  "exemple": "eye be sɔ mù tu ɖo ègàkpamè",
+  "trad": "et m'enferma en prison",
+  "ref": "Genèse 41:10",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "do … djèsìdo",
+  "cat": "expression",
+  "sens": "reconnaître",
+  "exemple": "Mi do è djèsìdo be mia ŋutɔ be ègà",
+  "trad": "nous avons reconnu que c'était notre propre argent",
+  "ref": "Genèse 43:21",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "kù ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "dépendre de, être lié à",
+  "exemple": "yebe àgbèa kù ɖo ɖèvia tɔ̀ ŋuti",
+  "trad": "sa vie est accrochée à celle de l'enfant",
+  "ref": "Genèse 44:30",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "zɛ̰ … gbɔ",
+  "cat": "expression",
+  "sens": "loger chez",
+  "exemple": "mia va zɛ̰ mìa gbɔ",
+  "trad": "nous sommes venus loger chez vous",
+  "ref": "Genèse 47:4",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "nyɔ lè … ŋùmè",
+  "cat": "expression",
+  "sens": "plaire à (litt. « être bon aux yeux de »)",
+  "exemple": "ne mia nyɔ lè mia àpetɔ be ŋùmè",
+  "trad": "que nous plaisions à notre maître",
+  "ref": "Genèse 47:25",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "sɛ̰",
+  "cat": "verbe",
+  "sens": "adorer",
+  "exemple": "wo le sɛ̰ ètɔ wò be Mawu",
+  "trad": "ils adorent le Dieu de ton père",
+  "ref": "Genèse 50:17",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "tètè",
+  "cat": "verbe",
+  "sens": "se déplacer, bouger",
+  "exemple": "Mì tètè gogo mù nyuɛ̰ ɖe",
+  "trad": "approchez-vous bien de moi",
+  "ref": "Genèse 45:4",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "miɔ̰",
+  "cat": "verbe",
+  "sens": "fermer",
+  "exemple": "Yosɛ̀f ye la miɔ̰ ŋùkuviwo na wò",
+  "trad": "c'est Joseph qui te fermera les yeux",
+  "ref": "Genèse 46:4",
+  "statut": "confirmé"
  }
 ]
