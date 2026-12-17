@@ -1,6 +1,6 @@
 # Petit dictionnaire mina – français
 
-Site : https://akossakossiwa9-lang.github.io/dictionnaire-mina/
+Site : https://miss-mina-ewe.github.io/dictionnaire-mina/
 
 ## Auteur et licence
 - © 2026 Miss Mina Éwé. Licence CC BY-NC-SA 4.0 (voir `LICENSE`) : citer l'autrice, pas d'usage commercial, partage sous la même licence.

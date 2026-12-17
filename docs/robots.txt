@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://akossakossiwa9-lang.github.io/dictionnaire-mina/sitemap.xml
+Sitemap: https://miss-mina-ewe.github.io/dictionnaire-mina/sitemap.xml
